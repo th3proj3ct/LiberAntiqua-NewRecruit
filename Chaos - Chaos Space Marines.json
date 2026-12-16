@@ -1,0 +1,2328 @@
+{
+  "catalogue": {
+    "name": "Chaos - Chaos Space Marines",
+    "id": "2d11-8839-7579-1f35",
+    "revision": 16,
+    "battleScribeVersion": 2.03,
+    "gameSystemId": "sys-whf0-0000-0000-0002",
+    "gameSystemRevision": 41,
+    "authorName": "",
+    "library": false,
+    "type": "catalogue",
+    "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
+    "catalogueLinks": [
+      {
+        "name": "Library - Weapons",
+        "id": "0eab-3daf-2381-5e3c",
+        "targetId": "0887-5494-3657-3904",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "name": "Library - Chaos Space Marines",
+        "id": "f188-0a23-f4d5-0442",
+        "targetId": "9500-be64-5bbf-82ef",
+        "type": "catalogue",
+        "importRootEntries": false
+      }
+    ],
+    "categoryEntries": [
+      {
+        "name": "Warband: Black Legion",
+        "id": "4ded-5870-ab04-77f4",
+        "hidden": false
+      },
+      {
+        "name": "Warband: Creations of Bile",
+        "id": "75d8-6426-9653-186e",
+        "hidden": false
+      },
+      {
+        "name": "Warband: Red Corsairs",
+        "id": "01f5-f8ae-70c6-50bc",
+        "hidden": false
+      }
+    ],
+    "selectionEntries": [
+      {
+        "type": "upgrade",
+        "import": true,
+        "name": "Warband",
+        "id": "ac71-665d-c54e-9b87",
+        "hidden": false,
+        "categoryLinks": [
+          {
+            "name": "Sub-faction",
+            "id": "1e17-e48b-4316-3278",
+            "hidden": false,
+            "targetId": "3905-624b-3ea7-dd81",
+            "primary": true
+          }
+        ],
+        "constraints": [
+          {
+            "id": "7421-f28e-57de-fe1d",
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildSelections": true,
+            "type": "min",
+            "value": 0
+          },
+          {
+            "id": "3759-bf1a-f0ec-1567",
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildSelections": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Warband",
+            "id": "4a60-3aed-1070-a95e",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "42c2-bfbc-0708-880e",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "5802-f022-c55c-ebf0",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Black Legion",
+                "id": "4ec7-8fdc-ed70-344d",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "1ada-444e-2d19-d909",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Warband: Black Legion",
+                    "id": "b821-bced-0239-34b7",
+                    "hidden": false,
+                    "targetId": "4ded-5870-ab04-77f4",
+                    "primary": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Black Legion",
+                    "id": "2eef-56b6-5e13-7dbf",
+                    "hidden": false,
+                    "targetId": "6621-9737-71d9-8e14",
+                    "type": "rule"
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Creations of Bile",
+                "id": "fed4-6b28-28c1-9712",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "0f7e-e6a0-b2d8-cba9",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Warband: Creations of Bile",
+                    "id": "1e50-3bec-1a14-f168",
+                    "hidden": false,
+                    "targetId": "75d8-6426-9653-186e",
+                    "primary": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Creations of Bile",
+                    "id": "0fb3-9087-f015-6522",
+                    "hidden": false,
+                    "targetId": "4790-edee-86d1-6897",
+                    "type": "rule"
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Red Corsairs",
+                "id": "e33b-17a0-4ab7-22ff",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "215a-6af3-be52-4543",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Warband: Red Corsairs",
+                    "id": "4533-6651-a160-f095",
+                    "hidden": false,
+                    "targetId": "01f5-f8ae-70c6-50bc",
+                    "primary": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Red Corsairs",
+                    "id": "74b4-ef96-ea4f-76e2",
+                    "hidden": false,
+                    "targetId": "d9e1-59a9-f495-b5cf",
+                    "type": "rule"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "costs": [
+          {
+            "name": "Points",
+            "typeId": "3eeb-bbbf-81ad-cd76",
+            "value": 0
+          }
+        ]
+      }
+    ],
+    "entryLinks": [
+      {
+        "name": "Abaddon, The Despoiler",
+        "id": "24c4-469d-20d8-63b4",
+        "hidden": false,
+        "import": true,
+        "targetId": "a93d-ae82-098e-37d3",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "b656-00e0-f34d-cc72",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "b94c-f6cb-da84-9174",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "a81d-0589-b79a-99d0",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "fed4-6b28-28c1-9712",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "e33b-17a0-4ab7-22ff",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Arquitor Bombard",
+        "id": "b452-28cf-2937-ab14",
+        "hidden": false,
+        "import": true,
+        "targetId": "e23a-38e1-3642-dadf",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "a71f-e05b-2046-68d4",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "a0a6-2aa5-0925-fec1",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Castraferrum Dreadnought",
+        "id": "adc8-04db-0ca1-008d",
+        "hidden": false,
+        "import": true,
+        "targetId": "28f2-d3e4-4159-bfab",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "3c1e-b384-8ab4-c91f",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "8986-bd4c-f5f5-4a7c",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Cerberus",
+        "id": "6022-997d-fbbb-1b08",
+        "hidden": false,
+        "import": true,
+        "targetId": "dfd6-8c21-951f-699b",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "1951-ea4a-6f02-43b1",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "b098-b2f6-91d1-5444",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Chaos Bike Squad",
+        "id": "1e18-f2e6-674e-a2d2",
+        "hidden": false,
+        "import": true,
+        "targetId": "639a-bf24-1936-17fa",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "616d-1fa4-9ce8-2464",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "83ac-3045-0fcb-8f9d",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Chaos Champion",
+        "id": "c2bf-e428-b3f9-a5e2",
+        "hidden": false,
+        "import": true,
+        "targetId": "ebe1-3119-7f63-4ab1",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "HQ",
+            "id": "9b31-cb48-7f37-395d",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "684c-5974-24ef-74e5",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Sorcerer",
+        "id": "7df6-a689-f35d-7e59",
+        "hidden": false,
+        "import": true,
+        "targetId": "3e21-e97b-9748-d772",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Support",
+            "id": "db39-98ba-8cbc-e9b6",
+            "hidden": false,
+            "targetId": "9d1b-9a9f-8e2d-4197",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "5d73-e8bc-715e-1290",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Dark Apostle",
+        "id": "756f-840d-a4f1-75bb",
+        "hidden": false,
+        "import": true,
+        "targetId": "ab67-95c9-0654-5450",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Support",
+            "id": "8726-7d5c-cf98-4907",
+            "hidden": false,
+            "targetId": "9d1b-9a9f-8e2d-4197",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "409c-627d-644d-073a",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Warpsmith",
+        "id": "2bcf-6edb-cf11-a77a",
+        "hidden": false,
+        "import": true,
+        "targetId": "f603-8e1b-406e-f925",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Support",
+            "id": "6811-e59a-a8fa-b144",
+            "hidden": false,
+            "targetId": "9d1b-9a9f-8e2d-4197",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "34a2-5573-a78f-f8a4",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Master of Executions",
+        "id": "cffa-1847-26e3-2bfb",
+        "hidden": false,
+        "import": true,
+        "targetId": "d401-32c9-dd5e-83ee",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Support",
+            "id": "fa33-f7f2-b4db-ff09",
+            "hidden": false,
+            "targetId": "9d1b-9a9f-8e2d-4197",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "fc5c-a737-eb4b-54c6",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Chaos Lord",
+        "id": "ff62-ee13-f0b1-b016",
+        "hidden": false,
+        "import": true,
+        "targetId": "8c24-47eb-c08a-32a1",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "HQ",
+            "id": "ac05-2403-1441-4461",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "5852-7227-444a-ecde",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Sorcerer Lord",
+        "id": "50bb-907d-d515-8874",
+        "hidden": false,
+        "import": true,
+        "targetId": "a04b-e419-576e-1b55",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "HQ",
+            "id": "3079-7987-6856-ac31",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "bdfa-bbc9-e32b-e2f8",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Master of Possessions",
+        "id": "f00f-8368-41a7-22e8",
+        "hidden": false,
+        "import": true,
+        "targetId": "b442-b31b-512b-fba8",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "HQ",
+            "id": "7414-4c19-5500-5504",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "d037-3fa5-c68c-1ec5",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Lord Discordant",
+        "id": "b6ad-35ae-e7c6-6e8f",
+        "hidden": false,
+        "import": true,
+        "targetId": "6001-77a7-bef5-9d5a",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "HQ",
+            "id": "a6c7-7a2f-c935-9582",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "aff7-5470-bc17-e9c9",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Chaos Spawn",
+        "id": "f55c-ab39-b17b-941a",
+        "hidden": false,
+        "import": true,
+        "targetId": "a341-3842-3644-baaa",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "ebd9-1251-5c12-e9d3",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "a0f0-17f7-83ea-33b4",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Chosen",
+        "id": "0072-9491-88f0-1c49",
+        "hidden": false,
+        "import": true,
+        "targetId": "0f79-e811-612b-db46",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "5d95-f12a-2a90-5256",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "3865-5fc0-92d6-ab52",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "0d48-3d09-7de2-9549",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chaos Terminators",
+        "id": "8be2-518c-84af-9db6",
+        "hidden": false,
+        "import": true,
+        "targetId": "4683-f6c1-136b-50fe",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "1087-7a1a-3892-50f1",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "8092-1ef7-8202-4843",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "0d48-3d09-7de2-9549",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Contemptor Dreadnought",
+        "id": "9917-3fd3-e921-a700",
+        "hidden": false,
+        "import": true,
+        "targetId": "d87e-1151-6b8c-acf5",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "260e-52d6-e64d-1aff",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "7e76-e4b3-3ea8-f584",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "0d48-3d09-7de2-9549",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cypher",
+        "id": "a0ed-3337-6d95-6e25",
+        "hidden": false,
+        "import": true,
+        "targetId": "5464-0700-a8aa-5447",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "5064-7df1-4fef-b2cc",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "e2b4-9dd4-c1f9-cb9f",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "dd23-4d1b-ca42-3bbc",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Daemon Prince",
+        "id": "d988-478e-467e-2976",
+        "hidden": false,
+        "import": true,
+        "targetId": "5a98-1539-3d69-b004",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "HQ",
+            "id": "c0f8-cb38-bf10-91bb",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "788f-7b7d-2057-1c90",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Defiler",
+        "id": "b060-9c63-5989-e9ba",
+        "hidden": false,
+        "import": true,
+        "targetId": "9f4c-f41a-a951-dd02",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "7d2e-5fef-8bc3-0ef1",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "47f1-4098-dc5a-65c8",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Deredeo Dreadnought",
+        "id": "61fc-7f18-ef6a-9c0f",
+        "hidden": false,
+        "import": true,
+        "targetId": "cf02-1f20-f63e-7f06",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "4105-862d-b572-f987",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "a8db-12ef-c4fc-ec05",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "0d48-3d09-7de2-9549",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dreadclaw Drop Pod",
+        "id": "494b-d7ab-131e-7781",
+        "hidden": false,
+        "import": true,
+        "targetId": "3ae0-06ef-c58f-6c3b",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Dedicated Transport",
+            "id": "7006-2c94-b8a9-b8b3",
+            "hidden": false,
+            "targetId": "ba2d-b54a-608e-f5d1",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "e2f1-76ee-c884-2d44",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Fabius Bile",
+        "id": "a428-73d5-9696-ce66",
+        "hidden": false,
+        "import": true,
+        "targetId": "f168-cf46-8ed6-b159",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "2477-0af9-5c39-23fa",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "279b-83c0-f145-e22f",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "60fc-debf-274c-9fa3",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "4ec7-8fdc-ed70-344d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "e33b-17a0-4ab7-22ff",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Falchion",
+        "id": "a537-aca0-1113-de2c",
+        "hidden": false,
+        "import": true,
+        "targetId": "1fbe-d045-27bf-f717",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "0867-dc1b-8111-93e0",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "e73b-c7a8-84d7-485d",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Fellblade",
+        "id": "cda2-7e8a-1d5a-ee88",
+        "hidden": false,
+        "import": true,
+        "targetId": "a00e-036f-e874-9ab1",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "8c12-d42b-ccd0-472f",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "4b8d-577d-9054-c72f",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Fiend Pack",
+        "id": "959b-2176-a230-19a6",
+        "hidden": false,
+        "import": true,
+        "targetId": "057b-7996-9d6b-5215",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "7295-678c-f327-6289",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "3161-7dad-12f9-e684",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "25ea-a802-f14c-23a7",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "57ec-6c17-6a72-168d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fire Raptor Gunship",
+        "id": "9cad-53c5-d5a0-adef",
+        "hidden": false,
+        "import": true,
+        "targetId": "1c32-1807-575c-23c4",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "d90c-f38b-23db-25ec",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "40b0-dd82-e40f-62fc",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Haarken World Claimer",
+        "id": "d16b-3b1a-9332-0832",
+        "hidden": false,
+        "import": true,
+        "targetId": "7f19-b303-32aa-d029",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "d7cb-14fb-deac-9ac8",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "cd76-1895-6392-910f",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "23a3-6099-e075-ca41",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "fed4-6b28-28c1-9712",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "e33b-17a0-4ab7-22ff",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hammerfall Bunker",
+        "id": "2d17-c30a-403c-99d0",
+        "hidden": false,
+        "import": true,
+        "targetId": "224c-ea23-6045-7de1",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fortification",
+            "id": "f1fb-3391-b7fa-c5ac",
+            "hidden": false,
+            "targetId": "a68d-99a7-27bb-13d4",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "3332-7450-ce73-50ff",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Havocs",
+        "id": "dd92-050c-5340-ed32",
+        "hidden": false,
+        "import": true,
+        "targetId": "8a7a-33e4-2165-6b73",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "87eb-2bb0-8121-19cf",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "c876-a89a-380a-d7d3",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Heldrake",
+        "id": "5ea3-aeb0-949b-b68d",
+        "hidden": false,
+        "import": true,
+        "targetId": "80bd-e134-9762-6002",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "16bb-16ce-855f-2266",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "e238-322a-14ae-0bec",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "da69-58f7-8176-ffbf",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "77c8-ffff-1669-34b8",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hell Blade",
+        "id": "50b3-8781-e9d7-88ea",
+        "hidden": false,
+        "import": true,
+        "targetId": "2a86-91db-9b6d-6834",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "c741-8fe7-d26c-25af",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "a6d8-0ead-1b10-33fa",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "e16c-39a9-b051-4972",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "77c8-ffff-1669-34b8",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hell Talon",
+        "id": "5d48-048e-1192-e7a0",
+        "hidden": false,
+        "import": true,
+        "targetId": "01c2-62e0-70dd-e4ad",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "ebce-068b-1a60-796d",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "32b8-6702-b479-4122",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Huron Blackheart",
+        "id": "e984-0b0e-1500-7a62",
+        "hidden": false,
+        "import": true,
+        "targetId": "b0b7-4695-b012-1670",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "dba8-fb9d-e9e7-2103",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "1672-8471-c22d-d29e",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "fb70-d665-4ebf-80dd",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "4ec7-8fdc-ed70-344d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "fed4-6b28-28c1-9712",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inductii Squad",
+        "id": "33f4-4f49-6727-7dc2",
+        "hidden": false,
+        "import": true,
+        "targetId": "7d77-9c96-13d6-dc10",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Troops",
+            "id": "6c99-c898-c1b3-cc34",
+            "hidden": false,
+            "targetId": "eb75-d18d-dcd3-4ee8",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "d2eb-44c2-9c13-e753",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Javelin Attack Speeder",
+        "id": "eab0-8c77-59e6-77c9",
+        "hidden": false,
+        "import": true,
+        "targetId": "4608-4fb4-dc87-f407",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "d6b5-7140-9571-5874",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "1afa-7ce8-5f9b-af65",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Kharybdis Assault Claw",
+        "id": "1ef8-a09f-3d7b-3c28",
+        "hidden": false,
+        "import": true,
+        "targetId": "d680-456e-767f-01e0",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Dedicated Transport",
+            "id": "4ef1-a381-3080-4ae6",
+            "hidden": false,
+            "targetId": "ba2d-b54a-608e-f5d1",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "6495-4a87-227e-2e86",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Kratos Super Heavy Tank",
+        "id": "35ff-9e1c-d8a0-db16",
+        "hidden": false,
+        "import": true,
+        "targetId": "7eb8-3158-7f37-a7c8",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "67ef-804f-b385-2729",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "ddf1-e495-51e2-76f8",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Land Raider",
+        "id": "1841-c54c-9b7f-861a",
+        "hidden": false,
+        "import": true,
+        "targetId": "8e37-e1d8-a804-b7dd",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Dedicated Transport",
+            "id": "3702-7f02-af44-89eb",
+            "hidden": false,
+            "targetId": "ba2d-b54a-608e-f5d1",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "e83c-680a-f3db-b68e",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ],
+        "constraints": [
+          {
+            "id": "88bd-4422-5018-123f",
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildSelections": true,
+            "type": "min",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "88bd-4422-5018-123f",
+            "value": 1,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "ae98-c9a4-c9c2-6724",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Legionnaire Squad",
+        "id": "08fe-1ecc-a11d-f250",
+        "hidden": false,
+        "import": true,
+        "targetId": "5bcb-94a5-de9d-ab5e",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Troops",
+            "id": "0a2f-868d-e60c-a736",
+            "hidden": false,
+            "targetId": "eb75-d18d-dcd3-4ee8",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "8f28-b5bf-ebd3-8232",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Leviathan Dreadnought",
+        "id": "89f4-9e4d-af0f-4b66",
+        "hidden": false,
+        "import": true,
+        "targetId": "e00b-1939-d6f4-c933",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "eb2f-8467-ddd8-eee7",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "f66e-45c5-63e9-1f63",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Mastodon",
+        "id": "52bf-e410-fa75-f4f1",
+        "hidden": false,
+        "import": true,
+        "targetId": "febb-d9a3-4c14-f346",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "231b-8812-e4f0-2f6f",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "5c23-cc48-c902-bc47",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Mutilators",
+        "id": "4298-4327-f9fd-02b5",
+        "hidden": false,
+        "import": true,
+        "targetId": "0634-cae0-51b4-da2e",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "f4a6-de7a-dbc9-6776",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "cdab-6e83-86af-4acc",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Noctolith Crown",
+        "id": "5f9b-8bdf-495f-dcdd",
+        "hidden": false,
+        "import": true,
+        "targetId": "026e-1854-e92f-eec9",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fortification",
+            "id": "ea5c-2461-0bcf-5ce7",
+            "hidden": false,
+            "targetId": "a68d-99a7-27bb-13d4",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "7d94-2dbd-f4d6-a59d",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Obliterators",
+        "id": "70b0-97fd-27ce-33cd",
+        "hidden": false,
+        "import": true,
+        "targetId": "23e6-def9-30ef-02b7",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "3754-8623-258c-9efd",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "0cbf-b66a-6065-24cc",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Possessed",
+        "id": "df7b-6e77-e741-98c8",
+        "hidden": false,
+        "import": true,
+        "targetId": "2cb4-9ca2-7355-2815",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "322e-bc73-5910-0c1b",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "e200-2682-67a9-bfdd",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ],
+        "constraints": [
+          {
+            "id": "7aa8-8777-9436-551e",
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildSelections": true,
+            "type": "min",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "86f9-8bb7-1a8a-5907",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "7aa8-8777-9436-551e",
+            "value": 2,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "86f9-8bb7-1a8a-5907",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Predator MBT",
+        "id": "cdf6-768e-1a4d-b529",
+        "hidden": false,
+        "import": true,
+        "targetId": "9b15-b565-0f23-ca8a",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "8295-91d6-97fa-15b6",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "ec2f-5e74-c7df-fc20",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Proteus Land Speeder",
+        "id": "5825-ab92-e536-d36b",
+        "hidden": false,
+        "import": true,
+        "targetId": "c206-3b98-88e1-9b8b",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "d876-fa62-f9b9-83bd",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "b8ee-e7df-dc00-cf8a",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Rapier Battery",
+        "id": "cf12-c43b-a6fb-f3b3",
+        "hidden": false,
+        "import": true,
+        "targetId": "c736-d799-cb52-36bc",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "e5dc-36a4-4a9c-46df",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "804c-3fdd-4c60-c2a5",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Raptors",
+        "id": "867f-3b7a-dbec-a6f1",
+        "hidden": false,
+        "import": true,
+        "targetId": "631c-d8c3-ceac-e94e",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "9d73-7313-199f-08c7",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "370b-37a8-da13-9bb5",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ],
+        "constraints": [
+          {
+            "id": "f655-4431-eb38-052f",
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildSelections": true,
+            "type": "min",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "77c8-ffff-1669-34b8",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "f655-4431-eb38-052f",
+            "value": 2,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "77c8-ffff-1669-34b8",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rhino APC",
+        "id": "2c05-795d-5b59-ecc6",
+        "hidden": false,
+        "import": true,
+        "targetId": "7fd4-2db3-497c-9762",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Dedicated Transport",
+            "id": "7c54-3e6d-ea12-65ed",
+            "hidden": false,
+            "targetId": "ba2d-b54a-608e-f5d1",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "6c8c-2675-aac5-9f76",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Sabre Strike Tank",
+        "id": "c1b1-de0e-4e68-e6de",
+        "hidden": false,
+        "import": true,
+        "targetId": "91c4-e422-c11f-d73d",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "a6eb-9792-560b-6de4",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "9d5d-037e-7edb-308f",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Sicaran Heavy Tank",
+        "id": "0a57-5bc2-5903-4d55",
+        "hidden": false,
+        "import": true,
+        "targetId": "4bee-fe1f-0630-f8f6",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "6edb-3918-76a5-60f7",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "450e-3a1f-2745-59e0",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Spartan Assault Tank",
+        "id": "f8fc-f5da-e843-e45e",
+        "hidden": false,
+        "import": true,
+        "targetId": "8d8c-678a-9ed1-b3ea",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "d3f4-8656-34d1-4aaa",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "fc21-1968-798a-3228",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Storm Eagle Gunship",
+        "id": "75dc-0328-17b0-f15b",
+        "hidden": false,
+        "import": true,
+        "targetId": "f4f4-dee3-a50d-d2aa",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "40fd-e592-4a7b-3137",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "1cf2-c27d-a878-a8ff",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Termite Assault Drill",
+        "id": "d04f-743f-2b56-cb89",
+        "hidden": false,
+        "import": true,
+        "targetId": "3d1c-e907-2259-6033",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Dedicated Transport",
+            "id": "b9ac-5ef6-de43-bfd9",
+            "hidden": false,
+            "targetId": "ba2d-b54a-608e-f5d1",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "6966-b2c1-d0ef-a08a",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Thunderhawk Gunship",
+        "id": "afb4-90e7-a690-3068",
+        "hidden": false,
+        "import": true,
+        "targetId": "ded5-0c10-f021-a972",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "f188-2ad1-8ef3-ee82",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "822d-6be2-1440-d156",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Typhon Siege Tank",
+        "id": "d0b6-9b12-130a-ba54",
+        "hidden": false,
+        "import": true,
+        "targetId": "484e-8bed-7b86-d3f7",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "16ba-4b1c-5e32-785f",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "fb90-a350-9e25-e5c9",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Venom Crawler",
+        "id": "5a3c-ee1d-4004-0cb0",
+        "hidden": false,
+        "import": true,
+        "targetId": "45d4-416f-04b9-a34f",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "91bc-3076-eca1-7f1c",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "c689-e9fe-1e8a-8684",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "57ec-6c17-6a72-168d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vindicator Laser Destroyer",
+        "id": "b7f5-66c6-8b33-81ea",
+        "hidden": false,
+        "import": true,
+        "targetId": "d5ab-0e1d-d11b-595b",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "f68b-f6e2-278a-23ea",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "3311-8917-022b-1f33",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Vindicator Siege Tank",
+        "id": "742d-7078-8d3c-782a",
+        "hidden": false,
+        "import": true,
+        "targetId": "d3a7-7b52-7173-213b",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "7df3-f84b-1175-ad92",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "0889-e60a-fa4d-7366",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Warp Talons",
+        "id": "c6e0-50c2-1c80-a5f9",
+        "hidden": false,
+        "import": true,
+        "targetId": "e30c-5dca-6348-8712",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "dc61-46b3-9930-5f04",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "2077-056e-35da-c3bb",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "25ea-a802-f14c-23a7",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "86f9-8bb7-1a8a-5907",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Xiphon Interceptor",
+        "id": "e2d0-ef7d-2f66-4d9a",
+        "hidden": false,
+        "import": true,
+        "targetId": "98eb-51f9-6113-2283",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "06a3-3cfc-ee3b-90c8",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "8057-7cc4-5ee0-37e9",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Cultists",
+        "id": "9af6-021d-7367-c697",
+        "hidden": false,
+        "import": true,
+        "targetId": "219b-6cf8-020d-e1c5",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Troops",
+            "id": "2b0d-0f96-c41b-0ac8",
+            "hidden": false,
+            "targetId": "eb75-d18d-dcd3-4ee8",
+            "primary": true
+          },
+          {
+            "name": "Faction: Heretic Astartes",
+            "id": "48e2-1330-357d-da7d",
+            "hidden": false,
+            "targetId": "c121-c168-2c44-ded9",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Chosen Host",
+        "id": "bbdb-95fc-da73-8cfb",
+        "hidden": false,
+        "import": true,
+        "targetId": "0d48-3d09-7de2-9549",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Rite of War",
+            "id": "3c67-bd95-df16-9b90",
+            "hidden": false,
+            "targetId": "b494-2527-14e0-c820",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "name": "Daemonkin Host",
+        "id": "35e5-1c0b-f73b-907b",
+        "hidden": false,
+        "import": true,
+        "targetId": "86f9-8bb7-1a8a-5907",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Rite of War",
+            "id": "8d47-b3e0-6563-e134",
+            "hidden": false,
+            "targetId": "b494-2527-14e0-c820",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "name": "Engine Horde",
+        "id": "42b1-cdd5-e0c9-9d6b",
+        "hidden": false,
+        "import": true,
+        "targetId": "57ec-6c17-6a72-168d",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Rite of War",
+            "id": "6cef-c47c-1c6a-e208",
+            "hidden": false,
+            "targetId": "b494-2527-14e0-c820",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "name": "Heavy Mechanized Assault",
+        "id": "6039-8eb1-b056-b4de",
+        "hidden": false,
+        "import": true,
+        "targetId": "ae98-c9a4-c9c2-6724",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Rite of War",
+            "id": "fc88-34c7-2148-474a",
+            "hidden": false,
+            "targetId": "b494-2527-14e0-c820",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "name": "Raptor Assault",
+        "id": "7906-93f8-6f04-8bac",
+        "hidden": false,
+        "import": true,
+        "targetId": "77c8-ffff-1669-34b8",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Rite of War",
+            "id": "1a7e-6d2d-78fd-d396",
+            "hidden": false,
+            "targetId": "b494-2527-14e0-c820",
+            "primary": true
+          }
+        ]
+      }
+    ]
+  }
+}

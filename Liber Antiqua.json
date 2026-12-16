@@ -1,0 +1,4219 @@
+{
+  "gameSystem": {
+    "name": "Liber Antiqua",
+    "id": "sys-whf0-0000-0000-0002",
+    "authorName": "",
+    "authorUrl": "",
+    "authorContact": "",
+    "battleScribeVersion": 2.03,
+    "revision": 41,
+    "readme": "Liber Antiqua: every Warhammer faction from The Long War, played with Horus Heresy 3.0's rules and stat scale, HH 1.0/2.0 force organisation and Rites of War, and The Long War's psychic rules.",
+    "type": "gameSystem",
+    "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
+    "costTypes": [
+      {
+        "name": "Points",
+        "id": "3eeb-bbbf-81ad-cd76",
+        "defaultCostLimit": -1
+      }
+    ],
+    "profileTypes": [
+      {
+        "name": "Model",
+        "id": "a5c3-1153-c322-6e7c",
+        "hidden": false,
+        "sortIndex": 1,
+        "characteristicTypes": [
+          {
+            "name": "Type",
+            "id": "eca0-201e-b729-2e3c"
+          },
+          {
+            "name": "M",
+            "id": "06e2-e756-5432-e9ba"
+          },
+          {
+            "name": "WS",
+            "id": "c5cf-fa53-3752-defb"
+          },
+          {
+            "name": "BS",
+            "id": "5a8c-6055-2a7d-596c"
+          },
+          {
+            "name": "S",
+            "id": "79e8-4593-a64d-d4cf"
+          },
+          {
+            "name": "T",
+            "id": "1f6d-78eb-2fc6-5eb0"
+          },
+          {
+            "name": "W",
+            "id": "3610-a7ea-5bf1-5dd9"
+          },
+          {
+            "name": "I",
+            "id": "079a-37ec-3dad-5abf"
+          },
+          {
+            "name": "A",
+            "id": "e82c-52ce-4a2e-ef93"
+          },
+          {
+            "name": "LD",
+            "id": "391c-abc1-247f-ae05"
+          },
+          {
+            "name": "CL",
+            "id": "9f2d-e4f5-05e9-26ce"
+          },
+          {
+            "name": "WP",
+            "id": "617a-2273-b8d6-9c77"
+          },
+          {
+            "name": "IN",
+            "id": "c27c-500d-5944-3a8f"
+          },
+          {
+            "name": "SAV",
+            "id": "e9aa-6c4f-bb1a-6e63"
+          },
+          {
+            "name": "INV",
+            "id": "98cf-9ee6-70e0-343c"
+          },
+          {
+            "name": "OC",
+            "id": "1751-d1b7-d248-8236"
+          }
+        ]
+      },
+      {
+        "name": "Vehicle",
+        "id": "b2cf-ff66-0c8f-2cbe",
+        "hidden": false,
+        "sortIndex": 2,
+        "characteristicTypes": [
+          {
+            "name": "Type",
+            "id": "2ec1-2b94-0fca-cd73"
+          },
+          {
+            "name": "M",
+            "id": "4e30-86c6-1307-4ff1"
+          },
+          {
+            "name": "BS",
+            "id": "48a6-9a36-d19a-9a97"
+          },
+          {
+            "name": "Front",
+            "id": "97b2-1b31-c4e0-bac5"
+          },
+          {
+            "name": "Side",
+            "id": "b976-4e68-2add-93fc"
+          },
+          {
+            "name": "Rear",
+            "id": "7825-ccbb-15c1-e678"
+          },
+          {
+            "name": "HP",
+            "id": "5613-ec6e-6d79-c899"
+          },
+          {
+            "name": "Transport Capacity",
+            "id": "b092-391d-dd39-7a76"
+          },
+          {
+            "name": "Access Points",
+            "id": "1b9c-40a6-bc87-2212"
+          },
+          {
+            "name": "OC",
+            "id": "7a2c-5a28-dc22-847f"
+          }
+        ]
+      },
+      {
+        "name": "Knight",
+        "id": "6607-5358-76ca-081b",
+        "hidden": false,
+        "sortIndex": 3,
+        "characteristicTypes": [
+          {
+            "name": "Type",
+            "id": "1f09-1ffd-d48e-7af8"
+          },
+          {
+            "name": "M",
+            "id": "253d-2778-5305-d5cc"
+          },
+          {
+            "name": "WS",
+            "id": "dae7-a7cd-dd64-893a"
+          },
+          {
+            "name": "BS",
+            "id": "ad72-33be-ddd7-2a0b"
+          },
+          {
+            "name": "S",
+            "id": "b467-0496-4912-bc09"
+          },
+          {
+            "name": "Front",
+            "id": "e051-fd56-8d4c-453d"
+          },
+          {
+            "name": "Rear",
+            "id": "190d-f0ab-28c2-2fee"
+          },
+          {
+            "name": "I",
+            "id": "3313-320e-3cf8-6acf"
+          },
+          {
+            "name": "A",
+            "id": "a5ad-1282-7c54-4c88"
+          },
+          {
+            "name": "HP",
+            "id": "27d8-0f71-f729-f2b8"
+          },
+          {
+            "name": "OC",
+            "id": "154f-3f25-77d0-cda9"
+          }
+        ]
+      },
+      {
+        "name": "Fortification",
+        "id": "1295-4e97-3bd2-dca2",
+        "hidden": false,
+        "sortIndex": 4,
+        "characteristicTypes": [
+          {
+            "name": "Type",
+            "id": "b3e0-365f-c256-37dc"
+          },
+          {
+            "name": "Armour",
+            "id": "db8e-a6ab-2d39-9129"
+          },
+          {
+            "name": "BS",
+            "id": "e57c-e151-eb12-714f"
+          },
+          {
+            "name": "HP",
+            "id": "8dc6-0ca1-fe6c-a4a5"
+          },
+          {
+            "name": "Transport Capacity",
+            "id": "70bc-f93d-a5ba-28a7"
+          },
+          {
+            "name": "Access Points",
+            "id": "8dfc-169c-a63f-6da8"
+          },
+          {
+            "name": "Fire Points",
+            "id": "0818-80b6-aed4-6a31"
+          }
+        ]
+      },
+      {
+        "name": "Ranged Weapon",
+        "id": "58cd-f0de-b2df-250b",
+        "hidden": false,
+        "sortIndex": 5,
+        "characteristicTypes": [
+          {
+            "name": "R",
+            "id": "0302-7c60-ddb0-0705"
+          },
+          {
+            "name": "A",
+            "id": "2766-08cc-4e12-7cbd"
+          },
+          {
+            "name": "S",
+            "id": "406e-4e7b-a00f-c71d"
+          },
+          {
+            "name": "AP",
+            "id": "b310-b3df-464e-2cdc"
+          },
+          {
+            "name": "D",
+            "id": "a4fd-5d10-337c-20ca"
+          },
+          {
+            "name": "Keywords",
+            "id": "a7c4-65da-cf1a-5ace"
+          },
+          {
+            "name": "Traits",
+            "id": "3594-1953-72e3-a720"
+          }
+        ]
+      },
+      {
+        "name": "Melee Weapon",
+        "id": "760e-472b-c603-7745",
+        "hidden": false,
+        "sortIndex": 6,
+        "characteristicTypes": [
+          {
+            "name": "IM",
+            "id": "e539-b35d-767c-9991"
+          },
+          {
+            "name": "AM",
+            "id": "717d-b9fe-219e-7894"
+          },
+          {
+            "name": "SM",
+            "id": "c100-7b21-1039-c035"
+          },
+          {
+            "name": "AP",
+            "id": "4371-68fc-c40e-5638"
+          },
+          {
+            "name": "D",
+            "id": "7e53-8959-6a40-6231"
+          },
+          {
+            "name": "Keywords",
+            "id": "f53c-a569-107d-19cb"
+          },
+          {
+            "name": "Traits",
+            "id": "6d32-9016-c13f-959a"
+          }
+        ]
+      },
+      {
+        "name": "Wargear",
+        "id": "efcf-5efa-7e75-dab5",
+        "hidden": false,
+        "sortIndex": 7,
+        "characteristicTypes": [
+          {
+            "name": "Description",
+            "id": "0848-2579-01a2-b0e3"
+          }
+        ]
+      },
+      {
+        "name": "Warlord Trait",
+        "id": "c51b-5847-a020-35f0",
+        "hidden": false,
+        "sortIndex": 8,
+        "characteristicTypes": [
+          {
+            "name": "Description",
+            "id": "b45c-9def-fe56-4843"
+          }
+        ]
+      },
+      {
+        "name": "Rite of War",
+        "id": "ea02-7731-f1d6-929f",
+        "hidden": false,
+        "sortIndex": 9,
+        "characteristicTypes": [
+          {
+            "name": "Requirement",
+            "id": "0b8d-76ba-ceb2-25d1"
+          },
+          {
+            "name": "Benefits",
+            "id": "4308-8d48-d7e7-26e8"
+          },
+          {
+            "name": "Restrictions",
+            "id": "264f-ac21-4168-06d1"
+          },
+          {
+            "name": "Chart Changes",
+            "id": "11da-7d48-3e11-3b1e"
+          }
+        ]
+      },
+      {
+        "name": "Army Option",
+        "id": "04df-f7d4-7c3f-ea33",
+        "hidden": false,
+        "sortIndex": 10,
+        "characteristicTypes": [
+          {
+            "name": "Description",
+            "id": "e0c0-c7dd-5450-7050"
+          }
+        ]
+      },
+      {
+        "name": "Psychic Power",
+        "id": "cbb5-373e-0620-e642",
+        "hidden": false,
+        "sortIndex": 11,
+        "characteristicTypes": [
+          {
+            "name": "Discipline",
+            "id": "b5c0-c9fc-4b3c-7039"
+          },
+          {
+            "name": "Effect",
+            "id": "ddff-f6f9-46a6-2cf2"
+          }
+        ]
+      },
+      {
+        "name": "Prayer",
+        "id": "efd4-135a-1e10-ffc8",
+        "hidden": false,
+        "sortIndex": 12,
+        "characteristicTypes": [
+          {
+            "name": "Effect",
+            "id": "3320-1a6b-0983-4673"
+          }
+        ]
+      },
+      {
+        "name": "Machine Rite",
+        "id": "5c15-2179-7975-5177",
+        "hidden": false,
+        "sortIndex": 13,
+        "characteristicTypes": [
+          {
+            "name": "Effect",
+            "id": "7768-bb15-dd70-ccf8"
+          }
+        ]
+      }
+    ],
+    "categoryEntries": [
+      {
+        "name": "Epic Hero",
+        "id": "61c7-8cd3-c16c-d860",
+        "hidden": false
+      },
+      {
+        "name": "HQ",
+        "id": "ab52-9756-be22-17cd",
+        "hidden": false
+      },
+      {
+        "name": "Support",
+        "id": "9d1b-9a9f-8e2d-4197",
+        "hidden": false
+      },
+      {
+        "name": "Troops",
+        "id": "eb75-d18d-dcd3-4ee8",
+        "hidden": false
+      },
+      {
+        "name": "Elites",
+        "id": "25ea-a802-f14c-23a7",
+        "hidden": false
+      },
+      {
+        "name": "Fast Attack",
+        "id": "e16c-39a9-b051-4972",
+        "hidden": false
+      },
+      {
+        "name": "Heavy Support",
+        "id": "da69-58f7-8176-ffbf",
+        "hidden": false
+      },
+      {
+        "name": "Lord of War",
+        "id": "7504-4272-7d72-ae69",
+        "hidden": false
+      },
+      {
+        "name": "Fortification",
+        "id": "a68d-99a7-27bb-13d4",
+        "hidden": false
+      },
+      {
+        "name": "Dedicated Transport",
+        "id": "ba2d-b54a-608e-f5d1",
+        "hidden": false
+      },
+      {
+        "name": "Allegiance",
+        "id": "4905-065f-b612-5207",
+        "hidden": false
+      },
+      {
+        "name": "Sub-faction",
+        "id": "3905-624b-3ea7-dd81",
+        "hidden": false
+      },
+      {
+        "name": "Rite of War",
+        "id": "b494-2527-14e0-c820",
+        "hidden": false
+      },
+      {
+        "name": "Army Option",
+        "id": "6378-0c52-8e8d-f7ba",
+        "hidden": false
+      },
+      {
+        "name": "Warlord",
+        "id": "50b7-2925-59d1-2fd2",
+        "hidden": false
+      },
+      {
+        "name": "Infantry",
+        "id": "5f7d-5664-3dc8-824e",
+        "hidden": false
+      },
+      {
+        "name": "Cavalry",
+        "id": "6a2c-a6e6-d93c-9f08",
+        "hidden": false
+      },
+      {
+        "name": "Walker",
+        "id": "0515-fc0d-2c5e-f5d3",
+        "hidden": false
+      },
+      {
+        "name": "Paragon",
+        "id": "c672-7a8a-713e-ea66",
+        "hidden": false
+      },
+      {
+        "name": "Automata",
+        "id": "1163-d671-3ecb-b36b",
+        "hidden": false
+      },
+      {
+        "name": "Monster",
+        "id": "0402-fa07-1e3a-0a07",
+        "hidden": false
+      },
+      {
+        "name": "Vehicle",
+        "id": "09f2-8e2b-1fd4-f13e",
+        "hidden": false
+      },
+      {
+        "name": "Knight",
+        "id": "8fec-3508-da12-ce18",
+        "hidden": false
+      },
+      {
+        "name": "Battlesuit",
+        "id": "bc66-ff2d-32d7-5613",
+        "hidden": false
+      },
+      {
+        "name": "Drone",
+        "id": "482a-24f4-70a4-d2bf",
+        "hidden": false
+      },
+      {
+        "name": "Swarm",
+        "id": "92d9-580d-efef-e652",
+        "hidden": false
+      },
+      {
+        "name": "Titan",
+        "id": "ac0a-c858-0418-32e2",
+        "hidden": false
+      },
+      {
+        "name": "Character",
+        "id": "87d2-bd52-def0-fbd8",
+        "hidden": false
+      },
+      {
+        "name": "Independent Character",
+        "id": "3d46-4cbf-167c-3bf9",
+        "hidden": false
+      },
+      {
+        "name": "Command",
+        "id": "5cad-5832-151a-e2b1",
+        "hidden": false
+      },
+      {
+        "name": "Unique",
+        "id": "a223-24cc-296e-864c",
+        "hidden": false
+      },
+      {
+        "name": "Sergeant",
+        "id": "014d-c250-c8fe-0199",
+        "hidden": false
+      },
+      {
+        "name": "Heavy",
+        "id": "f723-f6be-3ca1-ff26",
+        "hidden": false
+      },
+      {
+        "name": "Skirmish",
+        "id": "9b0a-e5d0-311d-8d98",
+        "hidden": false
+      },
+      {
+        "name": "Transport",
+        "id": "ec0c-b482-9dbb-b05d",
+        "hidden": false
+      },
+      {
+        "name": "Tank",
+        "id": "9a8c-90ef-42b8-62ac",
+        "hidden": false
+      },
+      {
+        "name": "Flyer",
+        "id": "92c9-7948-1515-5e94",
+        "hidden": false
+      },
+      {
+        "name": "Skimmer",
+        "id": "1c33-4323-6b21-3239",
+        "hidden": false
+      },
+      {
+        "name": "Super-heavy",
+        "id": "d45f-2613-fecf-fe9c",
+        "hidden": false
+      },
+      {
+        "name": "Immobile",
+        "id": "feae-f940-224e-0f92",
+        "hidden": false
+      },
+      {
+        "name": "Drop Pod",
+        "id": "4b07-7202-fe51-5733",
+        "hidden": false
+      },
+      {
+        "name": "Artillery",
+        "id": "d6d2-f88b-256f-ffc5",
+        "hidden": false
+      },
+      {
+        "name": "Deep Strike",
+        "id": "1f69-055b-29ea-c19a",
+        "hidden": false
+      },
+      {
+        "name": "Psyker",
+        "id": "86da-03f2-d504-a190",
+        "hidden": false
+      },
+      {
+        "name": "Antigrav",
+        "id": "67ad-38bc-78a1-a61f",
+        "hidden": false
+      },
+      {
+        "name": "Light",
+        "id": "c86a-a9a7-1624-cd15",
+        "hidden": false
+      },
+      {
+        "name": "Specialist",
+        "id": "0cc8-9079-8740-63ff",
+        "hidden": false
+      },
+      {
+        "name": "Stable",
+        "id": "d45f-128e-aa94-5fc2",
+        "hidden": false
+      },
+      {
+        "name": "Rapid",
+        "id": "a79e-6f86-ac9d-0521",
+        "hidden": false
+      },
+      {
+        "name": "Champion",
+        "id": "81fb-80dc-73ac-d579",
+        "hidden": false
+      },
+      {
+        "name": "Malefic",
+        "id": "d2a4-6a2c-26d0-87fc",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Adepta Sororitas",
+        "id": "8ca9-b992-3854-d461",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Adeptus Astartes",
+        "id": "bc23-3fe1-7b72-15cc",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Adeptus Custodes",
+        "id": "0b1f-8170-6c1e-4bf4",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Adeptus Mechanicus",
+        "id": "0f97-faf9-2510-7f22",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Agents of the Imperium",
+        "id": "93b9-23a9-ccf9-e7e6",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Astra Militarum",
+        "id": "1c2e-e6cb-959c-2572",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Grey Knights",
+        "id": "d032-1a08-646c-af73",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Imperial Knights",
+        "id": "1afd-cc6e-9724-e4ee",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Heretic Astartes",
+        "id": "c121-c168-2c44-ded9",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Chaos Knights",
+        "id": "6acc-df81-af71-ac08",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Death Guard",
+        "id": "eb88-97f4-c283-1c49",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Emperor's Children",
+        "id": "e531-e5cd-43dc-a3b5",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Thousand Sons",
+        "id": "cfd8-fa68-9859-363b",
+        "hidden": false
+      },
+      {
+        "name": "Faction: World Eaters",
+        "id": "b1c5-4248-bb61-bca2",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Legiones Daemonica",
+        "id": "d24a-27a4-29e3-c8c3",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Renegades and Heretics",
+        "id": "c670-f87d-173a-9e86",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Asuryani",
+        "id": "70f3-524f-d18e-c949",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Drukhari",
+        "id": "b5e3-23f8-19c3-a569",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Harlequins",
+        "id": "011e-9ab0-f1b5-b822",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Ynnari",
+        "id": "dad9-9a12-970e-3951",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Genestealer Cults",
+        "id": "0461-cade-15d0-077f",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Leagues of Votann",
+        "id": "967a-e44e-adfc-37da",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Necrons",
+        "id": "5dea-ee67-64a9-e308",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Orks",
+        "id": "dc14-1340-2ace-11f8",
+        "hidden": false
+      },
+      {
+        "name": "Faction: T'au Empire",
+        "id": "d921-3447-c26d-4e19",
+        "hidden": false
+      },
+      {
+        "name": "Faction: Tyranids",
+        "id": "f2d8-2b5e-8d95-5b7c",
+        "hidden": false
+      },
+      {
+        "name": "Chart: HQ max +1",
+        "id": "0368-cc67-e0fd-636d",
+        "hidden": false
+      },
+      {
+        "name": "Chart: HQ max -1",
+        "id": "93e5-768c-cdb3-0081",
+        "hidden": false
+      },
+      {
+        "name": "Chart: HQ min +1",
+        "id": "5e1e-e870-378f-9e55",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No HQ",
+        "id": "63a3-aa4a-0fdb-e2d1",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Troops max +1",
+        "id": "2e97-7dd7-5c17-ca19",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Troops max -1",
+        "id": "472d-1c51-5185-6ec3",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Troops min +1",
+        "id": "ed06-91ad-9b65-5d8a",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Troops",
+        "id": "7a11-142e-a4ef-8879",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Elites max +1",
+        "id": "a86c-59dc-68df-25db",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Elites max -1",
+        "id": "3f25-a926-049e-1d05",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Elites min +1",
+        "id": "ea6a-12e0-af8f-6769",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Elites",
+        "id": "f6f0-a506-92c2-5d9d",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Fast Attack max +1",
+        "id": "d4c4-5486-3d15-4e1b",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Fast Attack max -1",
+        "id": "fef5-5570-1980-835e",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Fast Attack min +1",
+        "id": "4df9-f7c9-e7ed-3829",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Fast Attack",
+        "id": "df03-06c7-bc1d-8934",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Heavy Support max +1",
+        "id": "038c-a66b-922f-a150",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Heavy Support max -1",
+        "id": "519a-025e-3679-a17f",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Heavy Support min +1",
+        "id": "37fc-d2f8-de43-fb96",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Heavy Support",
+        "id": "51df-7c57-df2e-62be",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Support max +1",
+        "id": "1b24-ef87-9f4c-7282",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Support max -1",
+        "id": "7256-5a27-4732-233d",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Support min +1",
+        "id": "a85f-15fc-1b36-de50",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Support",
+        "id": "2255-a917-e953-2745",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Lord of War max +1",
+        "id": "9f88-a1ce-23ed-7150",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Lord of War max -1",
+        "id": "cbc2-79b4-01b0-eb2a",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Lord of War min +1",
+        "id": "b63e-730a-b2b9-428b",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Lord of War",
+        "id": "51ad-097f-3cb6-3852",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Fortification max +1",
+        "id": "fc0c-793e-7920-b7cd",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Fortification max -1",
+        "id": "2db9-a3cd-10f9-d603",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Fortification min +1",
+        "id": "3736-41a8-64d3-2c5d",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Fortification",
+        "id": "b6e7-5557-9239-4bb6",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Infantry",
+        "id": "d4f6-16e1-e091-d4bd",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Requires Infantry",
+        "id": "544a-d8c8-b8c7-ac1f",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Walker",
+        "id": "14b5-1ea3-165d-9eb7",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Requires Walker",
+        "id": "1781-09d1-2952-b21d",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Vehicle",
+        "id": "a4ae-30bd-ad0f-c538",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Requires Vehicle",
+        "id": "7a1e-2512-da1c-fca8",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Tank",
+        "id": "e1b9-f8ed-155a-7cbd",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Requires Tank",
+        "id": "755a-beed-0aca-81d7",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Flyer",
+        "id": "5448-b6ee-dab8-8341",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Requires Flyer",
+        "id": "c421-388f-ff9d-cad9",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Drop Pod",
+        "id": "7501-07e9-bdff-de64",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Requires Drop Pod",
+        "id": "af02-aa4c-72c1-12b6",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Immobile",
+        "id": "ec67-9c0f-eae1-86db",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Requires Immobile",
+        "id": "f078-2f28-b3e0-9f3c",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Artillery",
+        "id": "b4de-ed21-458b-4529",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Requires Artillery",
+        "id": "7ffd-8a4c-1765-98f2",
+        "hidden": false
+      },
+      {
+        "name": "Chart: No Psyker",
+        "id": "1916-5c9d-d1e5-ec39",
+        "hidden": false
+      },
+      {
+        "name": "Chart: Requires Psyker",
+        "id": "f43f-5596-f132-a4c6",
+        "hidden": false
+      }
+    ],
+    "forceEntries": [
+      {
+        "name": "Crusade Force",
+        "id": "2122-c205-88dc-c0f1",
+        "hidden": false,
+        "sortIndex": 1,
+        "categoryLinks": [
+          {
+            "name": "Allegiance",
+            "id": "1828-f3aa-97cd-494e",
+            "hidden": false,
+            "targetId": "4905-065f-b612-5207",
+            "constraints": [
+              {
+                "id": "22e1-708c-fdec-2a8b",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "893e-cf73-4c77-651d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Sub-faction",
+            "id": "ad84-6424-33f8-0c76",
+            "hidden": false,
+            "targetId": "3905-624b-3ea7-dd81",
+            "constraints": [
+              {
+                "id": "04c6-ca97-c377-000f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "c834-4ad6-a431-9a11",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Rite of War",
+            "id": "6862-758f-07b4-e9a0",
+            "hidden": false,
+            "targetId": "b494-2527-14e0-c820",
+            "constraints": [
+              {
+                "id": "86f2-234c-e475-6d6f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "f84b-1d9a-24da-27c7",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Army Option",
+            "id": "bde1-cea9-a259-8ad5",
+            "hidden": false,
+            "targetId": "6378-0c52-8e8d-f7ba",
+            "constraints": [
+              {
+                "id": "6823-a092-cb7c-e6d2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "c2dc-a19b-5152-f316",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": -1
+              }
+            ]
+          },
+          {
+            "name": "Epic Hero",
+            "id": "41c0-8ea5-5dd0-f883",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "constraints": [
+              {
+                "id": "da06-6d7a-4088-5c00",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "e145-fa81-0da1-59c5",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": -1
+              }
+            ]
+          },
+          {
+            "name": "HQ",
+            "id": "e245-d03f-b1e2-2b33",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "constraints": [
+              {
+                "id": "720f-ca28-bc2d-e6c6",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "6aef-ae9d-890e-a7b6",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 3
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "increment",
+                "field": "6aef-ae9d-890e-a7b6",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "0368-cc67-e0fd-636d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "decrement",
+                "field": "6aef-ae9d-890e-a7b6",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "93e5-768c-cdb3-0081",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "increment",
+                "field": "720f-ca28-bc2d-e6c6",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "5e1e-e870-378f-9e55",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "6aef-ae9d-890e-a7b6",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "63a3-aa4a-0fdb-e2d1",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Support",
+            "id": "2805-c530-590b-2ec2",
+            "hidden": false,
+            "targetId": "9d1b-9a9f-8e2d-4197",
+            "constraints": [
+              {
+                "id": "3013-5dce-0688-f0b6",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "4504-b718-a22b-76c0",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 6
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "increment",
+                "field": "4504-b718-a22b-76c0",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1b24-ef87-9f4c-7282",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "decrement",
+                "field": "4504-b718-a22b-76c0",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "7256-5a27-4732-233d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "increment",
+                "field": "3013-5dce-0688-f0b6",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "a85f-15fc-1b36-de50",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "4504-b718-a22b-76c0",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "2255-a917-e953-2745",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Troops",
+            "id": "a458-4dd9-a4b4-ae8a",
+            "hidden": false,
+            "targetId": "eb75-d18d-dcd3-4ee8",
+            "constraints": [
+              {
+                "id": "bc25-aa01-3ebd-add8",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 2
+              },
+              {
+                "id": "8748-7d02-df04-4f13",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 6
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "increment",
+                "field": "8748-7d02-df04-4f13",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "2e97-7dd7-5c17-ca19",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "decrement",
+                "field": "8748-7d02-df04-4f13",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "472d-1c51-5185-6ec3",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "increment",
+                "field": "bc25-aa01-3ebd-add8",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "ed06-91ad-9b65-5d8a",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "8748-7d02-df04-4f13",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "7a11-142e-a4ef-8879",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Elites",
+            "id": "da2a-8be2-1a4c-6067",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "constraints": [
+              {
+                "id": "ff33-0f57-f79d-f8b9",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "3489-2190-b698-6e2b",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 4
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "increment",
+                "field": "3489-2190-b698-6e2b",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "a86c-59dc-68df-25db",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "decrement",
+                "field": "3489-2190-b698-6e2b",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "3f25-a926-049e-1d05",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "increment",
+                "field": "ff33-0f57-f79d-f8b9",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "ea6a-12e0-af8f-6769",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "3489-2190-b698-6e2b",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f6f0-a506-92c2-5d9d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Fast Attack",
+            "id": "0eb7-1c71-3599-93ab",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "constraints": [
+              {
+                "id": "91b8-25fe-5633-e421",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "444a-0af4-b910-6ff8",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 3
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "increment",
+                "field": "444a-0af4-b910-6ff8",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "d4c4-5486-3d15-4e1b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "decrement",
+                "field": "444a-0af4-b910-6ff8",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "fef5-5570-1980-835e",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "increment",
+                "field": "91b8-25fe-5633-e421",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "4df9-f7c9-e7ed-3829",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "444a-0af4-b910-6ff8",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "df03-06c7-bc1d-8934",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Heavy Support",
+            "id": "d296-7eee-e48b-03d5",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "constraints": [
+              {
+                "id": "4914-b3a2-2ec8-c826",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "68cb-6256-b0d4-8702",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 3
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "increment",
+                "field": "68cb-6256-b0d4-8702",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "038c-a66b-922f-a150",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "decrement",
+                "field": "68cb-6256-b0d4-8702",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "519a-025e-3679-a17f",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "increment",
+                "field": "4914-b3a2-2ec8-c826",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "37fc-d2f8-de43-fb96",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "68cb-6256-b0d4-8702",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "51df-7c57-df2e-62be",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Lord of War",
+            "id": "85d3-219a-ca11-057f",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "constraints": [
+              {
+                "id": "28ea-b780-e23b-a6e5",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "0a0e-2556-0a40-8a9d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              },
+              {
+                "id": "3f02-9e40-1e46-e13e",
+                "field": "3eeb-bbbf-81ad-cd76",
+                "scope": "roster",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 25,
+                "percentValue": true,
+                "includeChildForces": true
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "increment",
+                "field": "0a0e-2556-0a40-8a9d",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "9f88-a1ce-23ed-7150",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "decrement",
+                "field": "0a0e-2556-0a40-8a9d",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "cbc2-79b4-01b0-eb2a",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "increment",
+                "field": "28ea-b780-e23b-a6e5",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "b63e-730a-b2b9-428b",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "0a0e-2556-0a40-8a9d",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "51ad-097f-3cb6-3852",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Fortification",
+            "id": "ad81-cf12-2a54-8fb5",
+            "hidden": false,
+            "targetId": "a68d-99a7-27bb-13d4",
+            "constraints": [
+              {
+                "id": "94df-c625-6315-81cd",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "7c05-0552-e8bd-98d0",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "increment",
+                "field": "7c05-0552-e8bd-98d0",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "fc0c-793e-7920-b7cd",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "decrement",
+                "field": "7c05-0552-e8bd-98d0",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "2db9-a3cd-10f9-d603",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "increment",
+                "field": "94df-c625-6315-81cd",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "3736-41a8-64d3-2c5d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "7c05-0552-e8bd-98d0",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "b6e7-5557-9239-4bb6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dedicated Transport",
+            "id": "6188-dc80-5b14-21a6",
+            "hidden": false,
+            "targetId": "ba2d-b54a-608e-f5d1",
+            "constraints": [
+              {
+                "id": "877d-9675-5872-eb4e",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "f8cc-4023-3136-2269",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": -1
+              }
+            ]
+          },
+          {
+            "name": "Infantry",
+            "id": "52ed-db7f-71aa-a42b",
+            "hidden": false,
+            "targetId": "5f7d-5664-3dc8-824e",
+            "constraints": [
+              {
+                "id": "818e-71d4-a644-a151",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "7df1-f7a3-48da-0e66",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": -1
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "7df1-f7a3-48da-0e66",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "d4f6-16e1-e091-d4bd",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "818e-71d4-a644-a151",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "544a-d8c8-b8c7-ac1f",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Walker",
+            "id": "502a-a02d-9ba5-7f70",
+            "hidden": false,
+            "targetId": "0515-fc0d-2c5e-f5d3",
+            "constraints": [
+              {
+                "id": "d5b0-93fa-4555-a581",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "75d3-9f3d-28ac-8c16",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": -1
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "75d3-9f3d-28ac-8c16",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "14b5-1ea3-165d-9eb7",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "d5b0-93fa-4555-a581",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1781-09d1-2952-b21d",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Vehicle",
+            "id": "c760-b17a-dd6f-ee7b",
+            "hidden": false,
+            "targetId": "09f2-8e2b-1fd4-f13e",
+            "constraints": [
+              {
+                "id": "43c6-e6dd-364a-1b43",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "072e-edf9-4c3f-b9b1",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": -1
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "072e-edf9-4c3f-b9b1",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "a4ae-30bd-ad0f-c538",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "43c6-e6dd-364a-1b43",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "7a1e-2512-da1c-fca8",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Tank",
+            "id": "f8d1-b7a5-39c5-9d43",
+            "hidden": false,
+            "targetId": "9a8c-90ef-42b8-62ac",
+            "constraints": [
+              {
+                "id": "e060-9ad9-5d1a-63a5",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "9d47-7698-4d54-b204",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": -1
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "9d47-7698-4d54-b204",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "e1b9-f8ed-155a-7cbd",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e060-9ad9-5d1a-63a5",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "755a-beed-0aca-81d7",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Flyer",
+            "id": "f62e-a861-bff2-032d",
+            "hidden": false,
+            "targetId": "92c9-7948-1515-5e94",
+            "constraints": [
+              {
+                "id": "5573-4f23-68b6-e7da",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "9f1f-c5a8-3346-7c44",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": -1
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "9f1f-c5a8-3346-7c44",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "5448-b6ee-dab8-8341",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "5573-4f23-68b6-e7da",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "c421-388f-ff9d-cad9",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Drop Pod",
+            "id": "83cc-655c-0a5a-fabd",
+            "hidden": false,
+            "targetId": "4b07-7202-fe51-5733",
+            "constraints": [
+              {
+                "id": "c7fc-ed79-4a77-4163",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "4399-090a-699d-f44c",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": -1
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "4399-090a-699d-f44c",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "7501-07e9-bdff-de64",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "c7fc-ed79-4a77-4163",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "af02-aa4c-72c1-12b6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Immobile",
+            "id": "5015-78b7-f2cf-a263",
+            "hidden": false,
+            "targetId": "feae-f940-224e-0f92",
+            "constraints": [
+              {
+                "id": "4086-ea69-17a5-68cb",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "5fd5-c52b-3889-11a2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": -1
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "5fd5-c52b-3889-11a2",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "ec67-9c0f-eae1-86db",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "4086-ea69-17a5-68cb",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f078-2f28-b3e0-9f3c",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Artillery",
+            "id": "9da1-dc31-2653-916d",
+            "hidden": false,
+            "targetId": "d6d2-f88b-256f-ffc5",
+            "constraints": [
+              {
+                "id": "e9ba-f4b7-7d8a-fa6f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "5fb1-3bb1-0e2e-3932",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": -1
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "5fb1-3bb1-0e2e-3932",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "b4de-ed21-458b-4529",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "e9ba-f4b7-7d8a-fa6f",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "7ffd-8a4c-1765-98f2",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Psyker",
+            "id": "a958-1991-ad2f-1aec",
+            "hidden": false,
+            "targetId": "86da-03f2-d504-a190",
+            "constraints": [
+              {
+                "id": "0e1c-3feb-48e1-5bba",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "0f4e-340b-da85-2d6f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": -1
+              }
+            ],
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "0f4e-340b-da85-2d6f",
+                "value": 0,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "1916-5c9d-d1e5-ec39",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              },
+              {
+                "type": "set",
+                "field": "0e1c-3feb-48e1-5bba",
+                "value": 1,
+                "conditions": [
+                  {
+                    "field": "selections",
+                    "scope": "force",
+                    "childId": "f43f-5596-f132-a4c6",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "greaterThan",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "id": "ded2-5967-68cc-8c2d",
+            "field": "forces",
+            "scope": "roster",
+            "shared": true,
+            "includeChildSelections": false,
+            "type": "max",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Allied Detachment",
+        "id": "075a-ab82-8a1b-5346",
+        "hidden": false,
+        "sortIndex": 2,
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "258f-6ca6-ce28-7314",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860"
+          },
+          {
+            "name": "HQ",
+            "id": "ef20-4cb7-ea05-94b0",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "constraints": [
+              {
+                "id": "8fcb-55e2-bffb-83b4",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "bad8-425b-2d28-1faa",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Support",
+            "id": "dc9a-636b-83ec-5300",
+            "hidden": false,
+            "targetId": "9d1b-9a9f-8e2d-4197",
+            "constraints": [
+              {
+                "id": "e035-805b-8c9d-639c",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 3
+              }
+            ]
+          },
+          {
+            "name": "Troops",
+            "id": "92ad-d47e-fcc0-922f",
+            "hidden": false,
+            "targetId": "eb75-d18d-dcd3-4ee8",
+            "constraints": [
+              {
+                "id": "3886-c2a6-cdc5-c944",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f7c1-f56a-586c-937c",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "name": "Elites",
+            "id": "399c-d113-7b02-5281",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "constraints": [
+              {
+                "id": "cd18-2246-47f2-ac0b",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Fast Attack",
+            "id": "0fd6-d10f-8cd3-a8f3",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "constraints": [
+              {
+                "id": "6b04-c8b1-89ac-e3d1",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Heavy Support",
+            "id": "1342-645d-1749-6ff4",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "constraints": [
+              {
+                "id": "eae6-886b-36cf-c80d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Dedicated Transport",
+            "id": "fe44-fcfc-05e9-bf94",
+            "hidden": false,
+            "targetId": "ba2d-b54a-608e-f5d1"
+          }
+        ],
+        "constraints": [
+          {
+            "id": "cc6c-8ddd-3992-8048",
+            "field": "forces",
+            "scope": "roster",
+            "shared": true,
+            "includeChildSelections": false,
+            "type": "max",
+            "value": 1
+          }
+        ]
+      }
+    ],
+    "selectionEntries": [
+      {
+        "type": "upgrade",
+        "import": true,
+        "name": "Allegiance",
+        "id": "780f-48a8-f7e4-e087",
+        "hidden": false,
+        "categoryLinks": [
+          {
+            "name": "Allegiance",
+            "id": "ca5f-7e03-9100-6f5d",
+            "targetId": "4905-065f-b612-5207",
+            "primary": true,
+            "hidden": false
+          }
+        ],
+        "constraints": [
+          {
+            "id": "bbb6-c768-7c98-e7c1",
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildSelections": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Allegiance",
+            "id": "ef2a-08e9-374d-d652",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "0c5b-5bb5-0d22-1d1d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "0d22-b4e8-3cd7-a565",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Loyalist",
+                "id": "407e-1eda-e3c1-6627",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "9d51-df4a-f55d-7e82",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "field": "hidden",
+                    "value": true,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "f212-938c-ed07-fae0",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "7cbb-03d0-5dde-bcde",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "2d11-8839-7579-1f35",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "eb18-d775-5668-fe6d",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "6600-9702-0094-07db",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "55fd-e4b5-b2b9-287f",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "2f4e-2254-7ffe-da8c",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "cbf0-38ef-ff80-e1ff",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "8150-9e9a-e307-b17f",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "18ce-d623-6dd6-9a5f",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "aea9-135b-15e9-b401",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Traitor",
+                "id": "f146-17f7-bb2d-d18c",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "2388-27af-8b2b-d0c2",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "field": "hidden",
+                    "value": true,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "3e9a-d4f4-e656-98d4",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "b4ce-19b4-db80-2f16",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "bd96-43c0-a604-1deb",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "f6e3-f4ec-ca4d-375a",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "038e-4fda-cf5c-9386",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "d963-3ff2-a40c-be24",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "7ed0-cc87-c396-3f41",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "b3f5-69b5-cfc5-b1e8",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "3d63-a327-1d41-d22e",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "2d40-f4cd-2bf0-ffdf",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "0c32-f0fc-c05c-265e",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "3661-606e-31ff-7c49",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "e070-62d2-5c1c-4aa5",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "cfce-4ce9-c055-d12d",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "ab26-c729-1608-9dff",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "4172-649a-52db-b476",
+                            "field": "selections",
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedRules": [
+      {
+        "name": "Turn Sequence",
+        "id": "16ea-1892-05d4-9cdf",
+        "hidden": false,
+        "description": "Each player turn is made up of four phases, in this order:\n\n1. **Command phase** (from 40k 11th edition): rules that take effect \"in your Command phase\" are resolved, in any order the player chooses.\n2. **Movement phase**\n3. **Shooting phase**\n4. **Assault phase**\n\nThere are no Reactions: nothing is spent or declared in the opponent's turn unless a rule says so."
+      },
+      {
+        "name": "Psychic Powers",
+        "id": "da05-d991-bf48-b5fa",
+        "hidden": false,
+        "description": "Psykers manifest Psychic Powers and Psychic Weapons in their own Shooting phase. The powers a Psyker can use are listed in its army's rules.\n\nTo manifest a power, the Psyker's unit takes a Psychic test: a Willpower check. If the check is passed, the power takes effect, or the Psychic Weapon may make its attack. If it is failed, the power is not manifested. A unit with more than one Psyker manifests from one of them, and measures the power from that model.\n\nA unit may attempt up to X powers each phase, from its Psyker (X) rule, and may not attempt the same power more than once per phase unless a rule says otherwise.\n\nIf the dice rolled for a Psychic test show a double 1 or a double 6, the Psyker suffers Perils of the Warp (see below) after the power or weapon is resolved, whether or not the test was passed."
+      },
+      {
+        "name": "Perils of the Warp",
+        "id": "9175-a8ed-6dcf-4e1e",
+        "hidden": false,
+        "description": "Roll a D6 for the Psyker:\n\n| D6 | Result |\n| --- | --- |\n| 1 | Nothing happens, for now. |\n| 2 | The Psyker suffers 1 wound with no saves allowed. |\n| 3 | The Psyker suffers D3 wounds with no saves allowed. |\n| 4 | The Psyker cannot manifest any more powers this phase. |\n| 5 | The Psyker is empowered: +1 Strength and Toughness until the end of the battle round. |\n| 6 | The Psyker is dragged into the warp and slain. Remove it from the battlefield. |"
+      },
+      {
+        "name": "Psyker (X)",
+        "id": "a510-b62d-6f9f-eb0c",
+        "hidden": false,
+        "description": "The model can manifest Psychic Powers and Psychic Weapons (see Psychic Powers). X is how many it may attempt each phase."
+      },
+      {
+        "name": "Psychic Weapon",
+        "id": "d73a-7b43-970b-c7df",
+        "hidden": false,
+        "description": "The weapon counts as a Psychic Power for every rule that affects Psychic Powers. To attack with it, the bearer must first pass a Psychic test; if the test is failed, the bearer cannot attack with this weapon that phase. Each attempt counts towards the bearer's Psyker (X) limit, and the test can cause Perils of the Warp as normal."
+      },
+      {
+        "name": "Objective Control",
+        "id": "71ba-449e-b84f-f1bc",
+        "hidden": false,
+        "description": "Works as in 40k 11th edition. Every model has an Objective Control (OC) characteristic. A model is within range of an objective marker while it is within 3\" of it. At the end of each phase and each turn, a player controls an objective marker if the combined OC of their models within range of it is greater than the combined OC of their opponent's models within range.\n\nWhile a unit is Routed, the OC of every model in it is 0."
+      },
+      {
+        "name": "Vehicle Damage Table",
+        "id": "e89e-b6ed-0322-2d17",
+        "hidden": false,
+        "description": "Each time a Vehicle, Knight, Titan or Fortification suffers a penetrating hit, after it loses its Hull Points, roll a D6 and apply the result below. Modify the roll by the AP of the attack (these stack with modifiers from other effects and special rules):\n\n- AP -: -1\n- AP 3-6: +0\n- AP 2: +1\n- AP 1: +2\n\n| D6 | Result |\n| --- | --- |\n| 1 | **Superficial damage:** the attack bounces off or only does superficial damage. |\n| 2-3 | **Crew shaken or injured:** the model becomes Pinned. No check is taken. |\n| 4-5 | **Weapon destroyed:** a Battle Weapon on the model, chosen by its controlling player, is destroyed and can't be used for the rest of the battle unless repaired. If it has no Battle Weapons left, all of its Defensive Weapons are destroyed instead; if it has none of those either, this is an Immobilised result. |\n| 6 | **Immobilised:** the model can no longer move in the Movement phase, charge, pile in or make a Sweeping Advance unless repaired. If it is already Immobilised, this is a Weapon destroyed result instead; if it is Immobilised and has no weapons left, it is Crippled. A Flyer that is Immobilised Explodes instead. |\n| 7 or more | **Critical hit:** add 2D3 to the Damage characteristic of the attack. If the model falls to 0 HP, roll a D3 on the table below. |\n\n| D3 | Critical hit |\n| --- | --- |\n| 1 | **Crippled:** the model is a wreck. It stays on the battlefield as terrain, is no longer a unit and counts as having been slain. |\n| 2 | **Explodes:** every model within 5\" of it suffers 1 hit at S 5, AP 5. It is then a wreck. Flyers measure the explosion from their base. |\n| 3 | **Out of Control:** unless it is Immobilised, its controlling player moves it D6\" in any direction, as far as it can go; then every model within 5\" of it suffers 1 hit at S 5, AP 5 and it is a wreck. Flyers measure the explosion from their base. |\n\nA Fortification can only be Crippled or Explode on a Critical hit; an Out of Control result Cripples it instead. A model that has no weapons left and is already Immobilised is Crippled. A model with no Hull Points left is a wreck too (see Core Rules 8.5.7). Wrecks are Difficult Terrain."
+      },
+      {
+        "name": "Cover Saves",
+        "id": "9cc8-9efe-a8ca-28a3",
+        "hidden": false,
+        "description": "Based on Horus Heresy 2nd edition.\n\n**Being in cover.** A model is in cover if more than 25% of it is hidden from the firing model by terrain, or if it is inside area terrain. For a Vehicle, more than 25% of the facing being shot at must be hidden. For Blast and Barrage weapons, work out cover from the centre of the marker instead of from the firing model.\n\n**Taking a cover save.** A model in cover may take a cover save against each wound (or, for a Vehicle, each glancing or penetrating hit) caused by a shooting attack. A model makes only one save per wound: it chooses its armour, invulnerable or cover save. Cover saves cannot be taken against melee attacks, or against weapons with Ignores Cover.\n\n**Cover values.** If a model is in cover from more than one source, use the best.\n\n| Cover | Save |\n| --- | --- |\n| Ruins | 5+ |\n| Barricades and walls | 5+ |\n| Woods and jungle | 6+ |\n| Craters and battlefield debris | 6+ |\n\nIntervening models give no cover. Skirmish units improve cover saves from terrain by 1 (see Skirmish)."
+      },
+      {
+        "name": "Mortal Wounds",
+        "id": "0b8d-5064-ffca-dc9c",
+        "hidden": false,
+        "description": "As in 40k 11th edition. Each mortal wound inflicts 1 damage on the target unit. No saves of any kind (armour, invulnerable or cover) can be taken against mortal wounds, but damage mitigation rolls (Feel No Pain, Shrouded) can.\n\nMortal wounds are allocated one at a time, like other damage. Unlike an attack's damage, any left over after a model is destroyed is not lost: it carries over to the next model in the unit.\n\nAgainst a Vehicle, each mortal wound removes 1 Hull Point, unless a rule says otherwise."
+      },
+      {
+        "name": "Snap Shots",
+        "id": "371a-4606-5fcf-8c8a",
+        "hidden": false,
+        "description": "As in Horus Heresy 3rd edition. A model firing Snap Shots uses this row instead of the hit chart (see Core Rules 8.5) to find what it needs to hit:\n\n| BS | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10+ |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Snap Shot hits on | - | 6+ | 6+ | 5+ | 5+ | 4+ | 4+ | 3+ | 3+ | 2+ |\n\nA model with BS 1 can't hit with Snap Shots: no dice are rolled and its attacks miss. Modifiers to BS apply as normal, and re-rolls are allowed. A model or weapon that can't fire Snap Shots can't attack when it is made to fire them."
+      },
+      {
+        "name": "Statuses",
+        "id": "5103-e3af-5e54-db18",
+        "hidden": false,
+        "description": "Keywords, failed checks and some powers give units statuses. A status applies to every model in the unit. A unit can have several different statuses at once; gaining a status it already has has no further effect.\n\n| Status | Effect |\n| --- | --- |\n| Pinned | The unit may not move, Run or declare a charge. It may still shoot and fight. |\n| Suppressed | The unit may only fire Snap Shots. |\n| Stunned | Its models strike at Initiative 1 in melee and subtract 1 from their WS and BS. |\n| Routed | The unit must Fall Back (see below), may not declare charges, may only fire Snap Shots, and its OC is 0. |\n\n**Falling Back.** At the start of its Movement phase, a Routed unit moves its full M directly toward its own battlefield edge, taking the shortest route around impassable terrain and enemy models. If any model reaches the edge, the whole unit is destroyed. A Routed unit that is engaged in combat Falls Back out of it.\n\n**Spreading panic.** If a Routed unit ends a Fall Back move within 2\" of a friendly unit that is Pinned, Suppressed or Stunned, that unit takes a Leadership check. If it fails, it becomes Routed too.\n\n**Recovering.** At the end of its own turn, each unit with a status may try to remove one of them. To remove Pinned, Suppressed or Stunned, it takes a Cool check; to remove Routed, it takes a Leadership check. If the check is passed, that status is removed. A Vehicle has no Cool or Leadership, so it removes one status automatically instead."
+      },
+      {
+        "name": "Ignores Cover",
+        "id": "1005-8f71-bbfe-68a2",
+        "hidden": false,
+        "description": "Cover saves and Shrouded rolls cannot be taken against wounds or Hull Point damage caused by this weapon, whatever grants them. From Horus Heresy 2nd edition."
+      },
+      {
+        "name": "Assault",
+        "id": "b633-c7a3-46d6-0b72",
+        "hidden": false,
+        "description": "Assault weapons either fire so rapidly or indiscriminately that they can be fired while a warrior is moving.\n\nA model attacking with an Assault weapon makes the number of Attacks indicated on its profile regardless of whether the bearer has moved or not. A model carrying an Assault weapon can make a Shooting Attack with it in the Shooting phase and still Charge in the Assault phase."
+      },
+      {
+        "name": "Rapid Fire (X)",
+        "id": "7527-2492-03d6-4466",
+        "hidden": false,
+        "description": "This ability always takes the form [RAPID FIRE X]. Each time you gather attack dice for a [RAPID FIRE] weapon, add X additional attack dice if the target unit was within half range of that weapon in the Select Targets step.\n\nExample: If a [RAPID FIRE 1] weapon with an A characteristic of 1 targets a unit that is within half range, you would gather one additional attack dice for that weapon (for a total of two for that weapon)."
+      },
+      {
+        "name": "Twin-Linked",
+        "id": "e8c9-0b19-3f9d-787b",
+        "hidden": false,
+        "description": "Each time an attack is made with this weapon, you can re-roll the hit roll. A Template weapon makes no hit rolls, so it can re-roll the wound roll instead."
+      },
+      {
+        "name": "Close Quarters",
+        "id": "fb12-ba7b-6add-973c",
+        "hidden": false,
+        "description": "Units containing one or more models with a [CLOSE-QUARTERS] weapon can shoot using close-quarters shooting.\n\nWhen using another shooting type, for each model in that unit (excluding MONSTER/VEHICLE models), you can only select one of the following to make attacks with:\n\n- One or more of its [CLOSE-QUARTERS] weapons.\n- One or more of its other ranged weapons."
+      },
+      {
+        "name": "Heavy (X)",
+        "id": "d907-c552-ee1e-a38c",
+        "hidden": false,
+        "description": "If the firing unit did not move this turn, increase the weapon's X characteristic by 1 (for example, Heavy (A) adds 1 to A)."
+      },
+      {
+        "name": "Blast (X)",
+        "id": "5b3b-f865-e08e-7305",
+        "hidden": false,
+        "description": "This weapon places a blast marker X\" across (see Core Rules 1.5.6) to find how many models it hits. As in Horus Heresy 3rd edition.\n\nFor each attack, before rolling to hit, place the marker with its centre hole entirely over the base of one model in the target unit. Then make one hit roll for the attack:\n\n- **If it hits**, every model in the target unit at least partly under the marker suffers 1 hit.\n- **If it misses**, make a scatter roll for the marker (see Core Rules 1.5.7). Once it has moved, each unit with models under the marker, friend or foe, suffers 1 hit for each of its models at least partly under it.\n\nHits on units other than the target are set aside and resolved as a separate shooting attack on each of those units once the attack on the target is complete."
+      },
+      {
+        "name": "Template",
+        "id": "c163-fe24-38d9-e594",
+        "hidden": false,
+        "description": "This weapon uses the flame template (see Core Rules 1.5.6) instead of hit rolls. As in Horus Heresy 3rd edition.\n\nPlace the template with its narrow end touching the attacking model's base (or hull), in any direction, so that at least one model of the target unit is under it and no friendly model is. If it can't be placed like this, the weapon can't attack. Every enemy model under the template suffers hits equal to the weapon's A (one template is placed, however many attacks the weapon has). Hits on units other than the target are resolved as a separate shooting attack once the attack on the target is complete. For armour penetration, use the facing the attacking model is on.\n\nThe attacking model itself is not hit, but other models in its unit are friendly models and must not be under the template.\n\nA Template weapon's Range is \"Template\", not 0 or \"-\". Where a rule needs a number, its Range is 8\"."
+      },
+      {
+        "name": "Barrage (X)",
+        "id": "1162-9ea9-c485-1419",
+        "hidden": false,
+        "description": "This weapon may attack a unit its firer can't see. As in Horus Heresy 3rd edition.\n\nA unit may choose a target it has no line of sight to if it has a weapon with this rule; it may then attack that target only with its Barrage weapons.\n\nWhen a weapon with this rule and Blast (X) attacks a target out of line of sight, it makes no hit roll. Instead, for each attack, place the blast marker as for Blast (X) and make an indirect scatter roll for it (see Core Rules 1.5.7), rolling X D6 for the distance (with Barrage (0), the marker does not move). Then each unit with models under the marker suffers hits as for a Blast (X) attack that missed.\n\nAgainst a target it can see, the weapon attacks as normal."
+      },
+      {
+        "name": "Ordnance (X)",
+        "id": "261f-368f-32d5-6e81",
+        "hidden": false,
+        "description": "Roll 2D6 for armour penetration and use the highest result. A model that fires an Ordnance weapon may fire no other weapon that turn, unless it is a Vehicle."
+      },
+      {
+        "name": "Overload (X)",
+        "id": "8fda-7e67-52d3-a56c",
+        "hidden": false,
+        "description": "Each hit roll of X or less, before modifiers, is a Misfire: it does not hit the target, and the firing model's unit suffers one hit from the weapon instead.\n\nA weapon that makes no hit rolls (for example a Template weapon) rolls one D6 for each point of its A after attacking; each roll of X or less is a Misfire."
+      },
+      {
+        "name": "Melta (X)",
+        "id": "9678-dbe4-f0ef-448c",
+        "hidden": false,
+        "description": "As in Horus Heresy 3rd edition. If the target unit includes at least one Vehicle within X\" of the firing model, the attack has Armourbane, and the Damage of each penetrating hit it causes is doubled.\n\nThe Melta trait on a weapon's profile refers to this rule."
+      },
+      {
+        "name": "Breaching (X)",
+        "id": "9a6d-9610-6c96-e931",
+        "hidden": false,
+        "description": "Each wound roll of X or more is resolved at AP 2."
+      },
+      {
+        "name": "Minor Breaching (X)",
+        "id": "5720-0b80-27f8-df5d",
+        "hidden": false,
+        "description": "For each wound roll of X or more, improve the AP of the weapon by 1 for that wound (for example, from AP 4 to AP 3)."
+      },
+      {
+        "name": "Rending (X)",
+        "id": "c160-c0da-13f7-c496",
+        "hidden": false,
+        "description": "Each hit roll of X or more wounds automatically and is resolved at AP 2. Against a Vehicle, add D3 to the armour penetration roll instead."
+      },
+      {
+        "name": "Critical Hit (X)",
+        "id": "57e2-2833-fb97-53f0",
+        "hidden": false,
+        "description": "Each hit roll of X or more wounds automatically and adds 1 to D."
+      },
+      {
+        "name": "Shred",
+        "id": "861c-2e2f-b5e5-0d33",
+        "hidden": false,
+        "description": "If a model has the Shred special rule, or is attacking with a Melee weapon that has the Shred rule, it re-rolls failed To Wound rolls in close combat.\n\nSimilarly, if a model makes a Shooting Attack with a weapon that has the Shred rule, it re-rolls its failed To Wound rolls."
+      },
+      {
+        "name": "Poisoned (X)",
+        "id": "d000-8318-6a2a-2d71",
+        "hidden": false,
+        "description": "Wounds on a roll of X or more, whatever the target's T. Has no effect on Vehicles."
+      },
+      {
+        "name": "Armourbane",
+        "id": "1556-99bf-d6c7-e3be",
+        "hidden": false,
+        "description": "As in Horus Heresy 3rd edition: this weapon counts glancing hits as penetrating hits. When its armour penetration roll equals or beats the target's Armour Value, it causes a penetrating hit. It can never cause a glancing hit; any rule that would make it do so causes a penetrating hit instead."
+      },
+      {
+        "name": "Precision (X)",
+        "id": "9e08-574a-da0a-4888",
+        "hidden": false,
+        "description": "For each hit roll of X or more, the attacker chooses which model in the target unit is allocated the wound."
+      },
+      {
+        "name": "Reaping Blow (X)",
+        "id": "fb6e-26cc-5284-6975",
+        "hidden": false,
+        "description": "While the bearer is engaged with two or more enemy models, add X to its Attacks."
+      },
+      {
+        "name": "Impact (X)",
+        "id": "9425-84d3-b005-755a",
+        "hidden": false,
+        "description": "In a turn in which the bearer charged, add 1 to its X characteristic (for example, Impact (S))."
+      },
+      {
+        "name": "Pinning (X)",
+        "id": "3083-55d8-4e0b-6f67",
+        "hidden": false,
+        "description": "If an attack with this weapon wounds the target unit, even if no damage is inflicted, that unit takes a Cool check at the end of the phase, subtracting X. If the check is failed, the unit becomes Pinned. A unit wounded by several Pinning weapons in one attack takes a single check, using the highest X."
+      },
+      {
+        "name": "Shock (X)",
+        "id": "7db5-ee64-3e58-2acb",
+        "hidden": false,
+        "description": "X names a status, such as Shock (Pinned). Each hit roll of 5 or 6, before modifiers, made against a unit that includes Vehicles or Walkers causes every Vehicle and Walker in that unit to gain that status once the attack is resolved, even if the hit fails to penetrate. If X names more than one status, the attacker chooses one."
+      },
+      {
+        "name": "Stun (X)",
+        "id": "ec9f-c58b-071c-8100",
+        "hidden": false,
+        "description": "If an attack with this weapon hits the target unit, that unit takes a Cool check at the end of the phase, subtracting X. If the check is failed, the unit becomes Stunned. A unit hit by several Stun weapons in one attack takes a single check, using the highest X."
+      },
+      {
+        "name": "Panic (X)",
+        "id": "f46a-413e-9115-d216",
+        "hidden": false,
+        "description": "If an attack with this weapon wounds the target unit, even if no damage is inflicted, that unit takes a Leadership check at the end of the phase, subtracting X. If the check is failed, the unit becomes Routed. A unit wounded by several Panic weapons in one attack takes a single check, using the highest X."
+      },
+      {
+        "name": "Skyfire",
+        "id": "cd60-90c4-a22f-3e64",
+        "hidden": false,
+        "description": "Fires at Flyers and Skimmers using full BS. Fires at all other targets as Snap Shots."
+      },
+      {
+        "name": "Limited (X)",
+        "id": "c279-f45d-768a-ba10",
+        "hidden": false,
+        "description": "This weapon may be fired X times per battle."
+      },
+      {
+        "name": "Force (X)",
+        "id": "d2f3-3b35-1849-7e4f",
+        "hidden": false,
+        "description": "If the bearer is a Psyker, it may take a Willpower check before making its attacks with this weapon. If the check is passed, add 1 to the weapon's X characteristic until the end of the phase (for example, Force (D) adds 1 to D). This check is not a Psychic Power, but it can cause Perils of the Warp."
+      },
+      {
+        "name": "Combi",
+        "id": "80bf-6001-38ae-c18a",
+        "hidden": false,
+        "description": "When a model fires a profile with Combi, it may also fire one other Combi profile of the same weapon as part of the same shooting attack. Limited (X) still applies to each profile."
+      },
+      {
+        "name": "Deflagrate (X)",
+        "id": "564f-664c-26d9-8fa9",
+        "hidden": false,
+        "description": "After saves are made, the target unit suffers one additional hit for each unsaved wound caused by this weapon. These hits are resolved at S X, AP -, D 1, and cannot themselves trigger Deflagrate."
+      },
+      {
+        "name": "Suppressive (X)",
+        "id": "d04a-cbbd-c61c-e830",
+        "hidden": false,
+        "description": "If an attack with this weapon hits the target unit, that unit takes a Cool check at the end of the phase, subtracting X. If the check is failed, the unit becomes Suppressed. A unit hit by several Suppressive weapons in one attack takes a single check, using the highest X."
+      },
+      {
+        "name": "Aflame (X)",
+        "id": "a902-dcbc-1673-5135",
+        "hidden": false,
+        "description": "If a melee attack with this weapon wounds the target unit, even if no damage is inflicted, that unit is Aflame until the end of the phase. While Aflame, it subtracts X from its Leadership for any check caused by that combat."
+      },
+      {
+        "name": "Phage (X)",
+        "id": "bd75-db9c-2e0b-0da5",
+        "hidden": false,
+        "description": "X names a characteristic, such as Phage (T). If this weapon causes one or more unsaved wounds, then once the attack is resolved, every remaining model in the target unit subtracts 1 from that characteristic for the rest of the battle. Phage can reduce each characteristic of a model by 1 at most, however many Phage wounds it suffers."
+      },
+      {
+        "name": "Armour-Breaker (X)",
+        "id": "858f-11af-a99f-2dc2",
+        "hidden": false,
+        "description": "Each time this weapon scores a penetrating hit, roll a D6. On X or more, add 1 to the D of that hit. Has no effect on wound rolls."
+      },
+      {
+        "name": "Detonation",
+        "id": "ddc2-fae9-4993-1259",
+        "hidden": false,
+        "description": "This weapon may only be used in a combat in which the bearer's unit is engaged only with Vehicles, Fortifications or models whose M is \"-\". It cannot be used against any other target."
+      },
+      {
+        "name": "Shot Selector",
+        "id": "dfad-2e1b-91bf-ad13",
+        "hidden": false,
+        "description": "At the start of each shooting attack, choose one of the following for this weapon to gain until the attack is resolved: Panic (1), Breaching (4+) or Suppressive (2)."
+      },
+      {
+        "name": "Deep Strike",
+        "id": "68e2-8731-ff0c-ec36",
+        "hidden": false,
+        "description": "During deployment, the unit may be placed in reserve (see Core Rules 3.1). At the start of any of your Movement phases, from the second battle round on, you may place it anywhere on the battlefield more than 3\" from every enemy model. Then roll a D6:\n\n- **1-2, Mishap:** the unit is taken off the battlefield and goes back into reserve. It counts as never having arrived (so it is not in Ongoing Reserves), and is destroyed if it has not arrived by the end of the fourth battle round.\n- **3-4, Minimal Deviation:** your opponent scatters the unit, moving it up to 5\" from where you placed it.\n- **5-6, Perfect Landing:** the unit arrives exactly where you placed it and does not scatter.\n\nIf a rule says the unit does not scatter when it arrives by Deep Strike, treat the roll as a 5+.\n\nIn the turn it arrives:\n\n- Place its models in coherency and in base contact with each other.\n- If it arrives within 1\" of an enemy unit or in terrain, it takes a Dangerous Terrain test for each of its models (see Core Rules 7.3.5).\n- It may not move in that Movement phase, and counts as having moved.\n- It may charge that turn.\n- If it is a Transport, units embarked on it may disembark in that Movement phase, but not from a Vehicle or a Flyer unless a rule says so (Drop Pod Assault, for example)."
+      },
+      {
+        "name": "Infiltrate (X)",
+        "id": "67db-7fee-52ff-5115",
+        "hidden": false,
+        "description": "The unit may deploy after both armies have deployed, anywhere more than X\" from any enemy unit."
+      },
+      {
+        "name": "Outflank",
+        "id": "4053-1847-6e26-f268",
+        "hidden": false,
+        "description": "During deployment, the unit may be placed in reserve (see Core Rules 3.1). At the start of each of your Movement phases, from the second battle round on, you may roll a D6 for it:\n\n- **1-2:** the unit stays in reserve.\n- **3+:** the unit arrives. Place it wholly within its M in inches of any battlefield edge, and more than 6\" from every enemy model.\n\nArriving counts as a Normal Move. The unit may not move again that turn, but it may charge."
+      },
+      {
+        "name": "Move Through Cover",
+        "id": "658e-8fe4-d0b4-97c9",
+        "hidden": false,
+        "description": "The unit ignores the movement penalty for difficult terrain."
+      },
+      {
+        "name": "Fast (X)",
+        "id": "069e-5e3f-b9b1-0db4",
+        "hidden": false,
+        "description": "Add X\" to the unit's M."
+      },
+      {
+        "name": "Feel No Pain (X)",
+        "id": "76bf-b283-6878-a689",
+        "hidden": false,
+        "description": "Each time a model in this unit would lose a wound, roll a D6. On X or more, the wound is ignored. This is a damage mitigation roll: a model may make only one per wound (see Shrouded)."
+      },
+      {
+        "name": "Eternal Warrior (X)",
+        "id": "1274-8e2d-161c-7f46",
+        "hidden": false,
+        "description": "Reduce the D of each unsaved wound allocated to this model by X, to a minimum of 1."
+      },
+      {
+        "name": "Fear (X)",
+        "id": "ec07-f188-f61c-da54",
+        "hidden": false,
+        "description": "\"Models near an enemy Model with the Fear (X) Special Rule must reduce their Advanced Characteristics.\"\n\nWhen any Model from a Unit is within 12\" of an enemy Model with the Fear (X) Special Rule, all Models in that Unit must reduce their Leadership, Willpower, Cool, and Intelligence Characteristics by the value of X. This negative modifier is removed as soon as no Models in a given Unit are within 12\" of any Model with the Fear (X) Special Rule. If a Unit would be affected by multiple instances of the Fear (X) Special Rule, the value of X is not stacked and instead the single highest value is used as a negative modifier."
+      },
+      {
+        "name": "Hatred (X)",
+        "id": "ae19-8c2d-5c64-5ec5",
+        "hidden": false,
+        "description": "In melee, the unit re-rolls failed hit rolls against units with the X keyword."
+      },
+      {
+        "name": "Bulky (X)",
+        "id": "d079-01ca-4f21-88de",
+        "hidden": false,
+        "description": "Each model counts as X models for Transport Capacity."
+      },
+      {
+        "name": "Slow and Purposeful",
+        "id": "aef4-4dec-1243-1eba",
+        "hidden": false,
+        "description": "The unit cannot Run, and fires Heavy weapons as if it had not moved."
+      },
+      {
+        "name": "Battlesmith (X)",
+        "id": "8663-6791-9d03-18ce",
+        "hidden": false,
+        "description": "At the end of its Movement phase, this model may repair one friendly Vehicle or Walker within 2\" of it that has lost Hull Points or wounds. Roll a D6: on a 3 or more, that model regains up to X lost Hull Points or wounds. Instead of regaining Hull Points, a Vehicle may remove one Weapon Destroyed or Immobilised result.\n\nIn its Shooting phase, instead of shooting, the model may attempt up to X Machine Rites (bought from its army's list), each by taking a Leadership check; if passed, the Machine Rite takes effect."
+      },
+      {
+        "name": "Medic (X)",
+        "id": "90ed-8b88-2085-5e28",
+        "hidden": false,
+        "description": "While this model is part of a unit, every model in that unit has Feel No Pain (X). Represents a narthecium, as in 7th edition and HH2."
+      },
+      {
+        "name": "Zealot",
+        "id": "7a41-2ecd-bdb2-315d",
+        "hidden": false,
+        "description": "While this model is part of a unit, that unit automatically passes Cool checks and cannot become Pinned, and its models re-roll failed hit rolls in melee in a turn in which they charged. Based on the 7th edition Zealot rule."
+      },
+      {
+        "name": "Shrouded (X)",
+        "id": "4740-f0b6-7690-5704",
+        "hidden": false,
+        "description": "From Horus Heresy 2nd edition. Each time a model with this rule suffers an unsaved wound, glancing hit or penetrating hit, roll a D6: on X or more, it is ignored. This is not a save, so it can be used against attacks that allow no saves of any kind. It cannot be used against melee attacks or against weapons with Ignores Cover. Shrouded with no value counts as Shrouded (6+).\n\nShrouded and Feel No Pain are both damage mitigation rolls: a model may make only one damage mitigation roll for any wound, glancing hit or penetrating hit."
+      },
+      {
+        "name": "Skirmish",
+        "id": "0017-9ea0-370b-98e0",
+        "hidden": false,
+        "description": "Works as the Skirmish sub-type in Horus Heresy 2nd edition. The following apply to a unit made up only of models with the Skirmish sub-type:\n\n- Its coherency range is 3\" instead of 2\".\n- Every cover save it gets from terrain is improved by 1 (for example, from 6+ to 5+). This only improves an existing cover save; it does not grant one where the terrain gives none, and cannot improve a cover save beyond 2+."
+      },
+      {
+        "name": "Scout (X)",
+        "id": "9a99-7f6b-2e59-2969",
+        "hidden": false,
+        "description": "After both armies have deployed and before the first turn, this unit may move up to X\". It must end that move more than 9\" from every enemy model."
+      },
+      {
+        "name": "Stealth",
+        "id": "3c5c-8535-997a-4c57",
+        "hidden": false,
+        "description": "Subtract 1 from hit rolls for ranged attacks that target this unit."
+      },
+      {
+        "name": "Independent Character",
+        "id": "326e-0e90-0928-e295",
+        "hidden": false,
+        "description": "The model may join another friendly unit during deployment or the Movement phase, and leave it in a later Movement phase."
+      },
+      {
+        "name": "Assault Vehicle",
+        "id": "44a9-fdac-e08b-f7ec",
+        "hidden": false,
+        "description": "Units that disembark from this Vehicle may charge in the same turn."
+      },
+      {
+        "name": "Auto-Repair (X)",
+        "id": "0a65-6cd5-d974-953f",
+        "hidden": false,
+        "description": "At the end of each of its turns, roll a D6 for this Vehicle. On X or more it regains 1 lost Hull Point."
+      },
+      {
+        "name": "Explodes (X)",
+        "id": "b5cb-2124-4fca-976a",
+        "hidden": false,
+        "description": "When this model is destroyed, roll a D6. On X or more, every unit within D6\" suffers D6 hits at S 4, AP -."
+      },
+      {
+        "name": "Monster",
+        "id": "eaba-6c11-4b7d-4de9",
+        "hidden": false,
+        "description": "A model type: large creatures such as greater daemons, Tyranid monsters and Daemon Princes. A Monster has:\n\n- Regeneration.\n- Hammer of Wrath (1).\n- Move Through Cover.\n- It may make Shooting Attacks with any of its weapons and still charge in the same turn."
+      },
+      {
+        "name": "Regeneration",
+        "id": "9f5f-04fa-cdc6-2428",
+        "hidden": false,
+        "description": "At the start of the controlling player's Movement phase, roll a D6. On a 5+, one model in the unit regains 1 lost wound."
+      },
+      {
+        "name": "Hammer of Wrath (X)",
+        "id": "8a39-d8a1-9576-4ae0",
+        "hidden": false,
+        "description": "In a turn in which the unit charged, each of its models in base contact with an enemy makes X extra attacks at the start of the first Fight, before any other attacks. These attacks use the model's Strength and AP 6; a Vehicle, Walker, Monster or Automata model with 4 or more Wounds makes them at AP 2. They are made only in the first round of a combat."
+      },
+      {
+        "name": "Vehicle Movement and Shooting",
+        "id": "e069-9191-d656-071e",
+        "hidden": false,
+        "description": "Works as in Horus Heresy 2nd edition, with HH3's Defensive and Battle Weapons. How far a Vehicle moved in its Movement phase decides what it may fire in the Shooting phase. Pivoting on the spot does not count as moving.\n\n| Speed | Moved | Shooting |\n| --- | --- | --- |\n| Stationary | Not at all | Every weapon, at full BS. The Vehicle counts as Stationary for Heavy (X) and Ordnance (X). |\n| Combat Speed | Up to half its M | Every weapon except Ordnance weapons, at full BS. It may fire one Ordnance weapon instead; if it does, every other weapon fires Snap Shots. |\n| Cruising Speed | More than half its M | One Battle Weapon at full BS, and every Defensive Weapon at full BS. Every other weapon fires Snap Shots. It may not fire Ordnance weapons. |\n\nA Vehicle that moved is not Stationary, so its weapons do not gain Heavy (X) or Ordnance (X).\n\nA Vehicle with Fast (X) counts any move up to its M as Combat Speed. Instead of moving normally, it may go Flat Out: it moves up to twice its M, may only fire Snap Shots that turn, and at the end of the move rolls a D6. On a 1 it loses 1 Hull Point and becomes Stunned.\n\n**Splitting fire.** A Vehicle may shoot at more than one unit in the same Shooting phase. If it does, every weapon that does not shoot at the first unit it chose fires Snap Shots, except Defensive Weapons."
+      },
+      {
+        "name": "Defensive Weapons",
+        "id": "259e-5321-2f34-6b25",
+        "hidden": false,
+        "description": "From Horus Heresy 3rd edition. Every weapon on a Vehicle with S 6 or less is a Defensive Weapon, as is any weapon that is Pintle Mounted or that its profile names as a Defensive Weapon. Defensive Weapons do not have to fire Snap Shots when the Vehicle shoots at more than one unit, and fire at full BS at Cruising Speed (see Vehicle Movement and Shooting)."
+      },
+      {
+        "name": "Battle Weapons",
+        "id": "853f-6a25-25aa-68c9",
+        "hidden": false,
+        "description": "From Horus Heresy 3rd edition. Every weapon on a Vehicle with S greater than 6 that is not Pintle Mounted or named as a Defensive Weapon is a Battle Weapon."
+      },
+      {
+        "name": "Pintle Mounted",
+        "id": "09d9-7109-325a-1bf1",
+        "hidden": false,
+        "description": "The weapon is fixed on top of the Vehicle. It is always a Defensive Weapon, whatever its Strength."
+      },
+      {
+        "name": "Checks",
+        "id": "11b5-257c-bdab-f2a7",
+        "hidden": false,
+        "description": "A Leadership, Cool, Willpower or Intelligence check is passed if 2D6 roll equal to or below the model's LD, CL, WP or IN (after modifiers). A unit uses the highest value among its models.\n\nA rule that names one of these tests means the check beside it:\n\n| A rule names | Check |\n| --- | --- |\n| Panic test, Leadership test, morale | Leadership check |\n| Pinning test, Fear | Cool check |\n| Psychic test | Willpower check |"
+      },
+      {
+        "name": "Relentless",
+        "id": "a6da-fa32-413a-1611",
+        "hidden": false,
+        "description": "The unit counts as Stationary for Heavy (X) and Ordnance (X) even if it moved, and it may declare a charge in a turn in which it shot."
+      },
+      {
+        "name": "Fleet",
+        "id": "0edf-6313-5f45-40ef",
+        "hidden": false,
+        "description": "The unit may Run and still declare a charge in the same turn."
+      },
+      {
+        "name": "Sprint (X)",
+        "id": "fab7-de1d-723f-323f",
+        "hidden": false,
+        "description": "Add X\" to the unit's Run moves and charge distances."
+      },
+      {
+        "name": "Fly",
+        "id": "fd7a-8ff2-5392-da4c",
+        "hidden": false,
+        "description": "When the unit moves, it ignores other models and terrain along the way, flying over them; a model that starts or ends a move on terrain may trace its move through the air. It may not end a move on top of another model, and may only end a move within 3\" of an enemy model when it charges. It is not slowed by difficult or dangerous terrain it passes over, but takes any test for dangerous terrain it ends its move in. It may charge Flyers."
+      },
+      {
+        "name": "Hover",
+        "id": "2cd4-818c-9096-3f8c",
+        "hidden": false,
+        "description": "At the start of its Movement phase, a Flyer with this rule declares whether it will Hover. While Hovering, its M is 12, it adds 1 to its BS, it counts as a Vehicle and not a Flyer, and it can be charged by units without Fly."
+      },
+      {
+        "name": "Firing Protocols (X)",
+        "id": "fed7-0814-c33e-fa94",
+        "hidden": false,
+        "description": "In the Shooting phase, each model in the unit may shoot with up to X of its weapons (\"All\": every weapon), and each weapon may target a different unit. On a Vehicle, Vehicle Movement and Shooting still decides which of those weapons fire at full BS."
+      },
+      {
+        "name": "Fade & Fire",
+        "id": "177d-060a-18c6-a635",
+        "hidden": false,
+        "description": "A unit with this rule that Retreats in the Movement phase (see Core Rules 6.2) shoots normally in that turn's Shooting phase: its attacks are not made as Snap Shots."
+      },
+      {
+        "name": "Super Heavy (X)",
+        "id": "312d-3f4e-8e9e-4ff5",
+        "hidden": false,
+        "description": "The model has X Structure Points.\n\n- Each time it suffers a Crippled, Explodes or Out of Control result on the Vehicle Damage Table, it loses 1 Structure Point instead and is not destroyed. With no Structure Points left, the result applies as normal.\n- When it explodes, every model within 10\" suffers a hit at S 6, AP 4, instead of the table's 5\" hit at S 5, AP 5.\n- A Walker with this rule explodes the same way when it loses its last wound.\n- It may fire Ordnance weapons at any speed.\n- An Immobilised result halves its M instead; a model with Battlesmith (X) can repair it."
+      },
+      {
+        "name": "Character",
+        "id": "9696-9852-5d6c-dded",
+        "hidden": false,
+        "description": "During deployment, the unit may be attached to another unit of the same type with 2 or more models. It is then part of that unit for every purpose, including moving, being targeted and having wounds allocated, and does not give that unit its own rules unless a rule says so. It cannot leave that unit until every model of it has been slain; it may then join another unit by ending its Movement phase in coherency with it.\n\nOnly one Character may be attached to a unit at a time. Vehicles, Knights, Titans, Flyers and Fortifications with this rule cannot join units. A unit with an attached Character may only use a deployment option (Deep Strike, Outflank and so on) if both have it."
+      },
+      {
+        "name": "Stubborn",
+        "id": "ce73-f053-8ef6-626c",
+        "hidden": false,
+        "description": "The unit's LD and CL are never reduced by modifiers."
+      },
+      {
+        "name": "Counter Attack",
+        "id": "1a29-de13-8881-990a",
+        "hidden": false,
+        "description": "When the unit is charged, add 1 to the A of its models until the end of that Assault phase."
+      },
+      {
+        "name": "Rage (X)",
+        "id": "c682-fbc6-1e66-c4dc",
+        "hidden": false,
+        "description": "At the start of each Fight, the unit may add X to the A of its models; if it does, they subtract 1 from their WS until the end of the phase."
+      },
+      {
+        "name": "Last Stand",
+        "id": "53f7-e8f3-6659-6b08",
+        "hidden": false,
+        "description": "A model in this unit that is slain before it strikes still fights, at Initiative 1, and is removed after it has done so."
+      },
+      {
+        "name": "Support Squad",
+        "id": "194f-8798-f904-2443",
+        "hidden": false,
+        "description": "The unit cannot fill a compulsory slot in its force organisation chart."
+      },
+      {
+        "name": "Fire Points (X)",
+        "id": "74a9-e793-20f9-7ff1",
+        "hidden": false,
+        "description": "Up to X models embarked on this Transport may shoot in the Shooting phase. They draw line of sight from the Transport's hull and count as Stationary."
+      },
+      {
+        "name": "Indomitable Spirit (X)",
+        "id": "e16c-6e2e-bbdc-d368",
+        "hidden": false,
+        "description": "The model has an invulnerable save of X against Psychic Weapons and Psychic Powers."
+      },
+      {
+        "name": "Adamantium Will",
+        "id": "274a-3e55-9688-0979",
+        "hidden": false,
+        "description": "Attacks against the unit from Psychic Weapons and Psychic Powers subtract 1 from their hit rolls and their wound rolls."
+      },
+      {
+        "name": "Siege Attackers",
+        "id": "0507-85f6-b215-d843",
+        "hidden": false,
+        "description": "The unit may re-roll armour penetration rolls against Fortifications."
+      },
+      {
+        "name": "Night Vision",
+        "id": "e748-530a-f2da-a3da",
+        "hidden": false,
+        "description": "The unit ignores the rules for Night Fighting."
+      },
+      {
+        "name": "Preferred Enemy (X)",
+        "id": "3b8e-63dc-dbe5-9cae",
+        "hidden": false,
+        "description": "The unit may re-roll hit rolls of 1 against units with the type or keyword X, or against every unit if no X is given."
+      },
+      {
+        "name": "Furious Charge",
+        "id": "60ad-bb84-3d0a-de6b",
+        "hidden": false,
+        "description": "In a turn in which the unit charged, add 1 to the S of its models."
+      },
+      {
+        "name": "Master-Crafted",
+        "id": "9a6c-2455-5276-2fac",
+        "hidden": false,
+        "description": "The bearer may re-roll one hit roll with this weapon in each phase; a Template weapon re-rolls one wound roll instead."
+      },
+      {
+        "name": "Bane (X)",
+        "id": "f61b-5eef-a138-b485",
+        "hidden": false,
+        "description": "Units with the type or keyword X may not take invulnerable saves against this weapon; with no X given, no unit may."
+      },
+      {
+        "name": "Macro",
+        "id": "5534-197b-431e-6617",
+        "hidden": false,
+        "description": "Add 2 to this weapon's rolls on the Vehicle Damage Table. A target's Super Heavy (X) Structure Points do not stop this weapon from destroying it."
+      },
+      {
+        "name": "Variable",
+        "id": "f359-2319-252d-b9bc",
+        "hidden": false,
+        "description": "Each time this weapon shoots, choose which of its profiles to use."
+      },
+      {
+        "name": "Bombing Run",
+        "id": "4692-add6-96fb-891b",
+        "hidden": false,
+        "description": "In the Shooting phase, this weapon may attack one enemy unit the bearer moved over in its Movement phase. It always hits a Vehicle's, Knight's or Titan's rear armour, and cannot attack units with Fly."
+      },
+      {
+        "name": "Sweeping (X)",
+        "id": "4b69-a839-cace-1562",
+        "hidden": false,
+        "description": "Against a unit of 3 or more models, the bearer makes X extra attacks with this weapon."
+      },
+      {
+        "name": "Blind",
+        "id": "6360-5149-f928-b097",
+        "hidden": false,
+        "description": "A unit hit by this weapon halves its WS and BS until the end of the next Assault phase. Vehicles, Fortifications, Flyers, Knights and Titans are not affected."
+      },
+      {
+        "name": "Arcing (X)",
+        "id": "5352-ddb7-7f8b-6f38",
+        "hidden": false,
+        "description": "Each hit roll of X or more scores 2 hits instead of 1. Resolve each hit separately."
+      },
+      {
+        "name": "Gauss",
+        "id": "5a5a-ace1-8b5a-5934",
+        "hidden": false,
+        "description": "Against a Vehicle, an armour penetration roll of 6 always penetrates, whatever its armour. Rolls on the Vehicle Damage Table for this weapon subtract 1, unless its AP is 2 or better."
+      },
+      {
+        "name": "Powered",
+        "id": "c714-1e3d-604e-48dc",
+        "hidden": false,
+        "description": "If the bearer did not move in its Movement phase, it may fire this weapon's High Power profile, but then fires no other weapon that phase."
+      },
+      {
+        "name": "Quake",
+        "id": "3049-d2c6-cced-1c48",
+        "hidden": false,
+        "description": "A unit hit by this weapon halves its M until the start of the attacking unit's next Shooting phase."
+      },
+      {
+        "name": "Exiled",
+        "id": "94cf-3cbe-daad-15c6",
+        "hidden": false,
+        "description": "Each unsaved wound from this weapon has D equal to the target model's remaining Wounds. Eternal Warrior (X) does not reduce it."
+      },
+      {
+        "name": "Expendable",
+        "id": "7eae-a357-f04d-5f36",
+        "hidden": false,
+        "description": "The unit's OC is 0 while an enemy model is within 6\" of the objective. It gives the opponent no Victory Points when destroyed."
+      },
+      {
+        "name": "Frenzy",
+        "id": "c932-607c-fb26-8014",
+        "hidden": false,
+        "description": "Once a model in the unit has lost a wound or been slain, for the rest of the battle its models add 1 to their A, and the unit must declare a charge whenever an enemy unit is within 12\" and it did not Run in its Movement phase."
+      },
+      {
+        "name": "Hit & Run",
+        "id": "7625-8775-97cb-8828",
+        "hidden": false,
+        "description": "At the end of a Fight, before combat results, the unit may take an Initiative check (a D6 equal to or below its I). If passed, it leaves the combat and moves up to its M; if failed, the Fight carries on as normal."
+      },
+      {
+        "name": "Sudden Strike (X)",
+        "id": "11fc-7098-5646-ede7",
+        "hidden": false,
+        "description": "In a turn in which the unit charged, add X to the I of its models, even if a weapon would otherwise set it to 1."
+      },
+      {
+        "name": "Priest (X)",
+        "id": "4bc0-a6e9-e0d3-81bb",
+        "hidden": false,
+        "description": "In its Shooting phase, the unit may attempt up to X Prayers (listed in its army's rules), each by taking a Leadership check; if passed, the Prayer takes effect. Only one model in a unit attempts each Prayer. A unit buys its Prayers from its army's list."
+      },
+      {
+        "name": "Cumbersome",
+        "id": "1cd9-bd5c-6ede-f6ed",
+        "hidden": false,
+        "description": "The bearer makes only one attack with this weapon in a Fight, whatever its A or other weapons, though it still gains any bonus for charging."
+      },
+      {
+        "name": "Monster Hunter",
+        "id": "da1a-c22c-24a3-fae7",
+        "hidden": false,
+        "description": "The unit may re-roll wound rolls against Monsters."
+      },
+      {
+        "name": "Parry",
+        "id": "136e-516f-e74c-90d4",
+        "hidden": false,
+        "description": "Enemy models attacking the bearer's unit in melee count the unit's WS as 1 higher when working out the hit roll they need."
+      },
+      {
+        "name": "Piercing",
+        "id": "d27a-43f3-5977-dd76",
+        "hidden": false,
+        "description": "In a turn in which the bearer charged, this weapon's Strength is doubled."
+      },
+      {
+        "name": "Stasis",
+        "id": "3fca-1e91-8784-1a5b",
+        "hidden": false,
+        "description": "A model hit by this weapon subtracts 1 from its WS and I until the start of the attacker's next Shooting phase."
+      },
+      {
+        "name": "Masterwork",
+        "id": "1d13-2373-5f03-b9d1",
+        "hidden": false,
+        "description": "The bearer may re-roll hit rolls of 1 with this weapon."
+      },
+      {
+        "name": "Skilled Rider",
+        "id": "4cdc-0198-cce0-715c",
+        "hidden": false,
+        "description": "The unit always counts as being in light cover, or heavy cover if it Ran in its last Movement phase."
+      },
+      {
+        "name": "Tank Hunters",
+        "id": "d731-4d9b-80d5-6962",
+        "hidden": false,
+        "description": "When the unit scores a penetrating hit, roll twice on the Vehicle Damage Table and choose which result applies."
+      },
+      {
+        "name": "Lance",
+        "id": "30d6-dddf-d298-0f34",
+        "hidden": false,
+        "description": "Against a Vehicle, Knight, Titan or Flyer, this weapon treats any armour value above 12 as 12."
+      },
+      {
+        "name": "Shadow in the Warp (X)",
+        "id": "129b-8bae-e634-a5b4",
+        "hidden": false,
+        "description": "Enemy Psykers within X\" of a model with this rule roll three dice for Willpower checks (including Psychic tests) and discard the lowest. A Psychic test still causes Perils of the Warp on a double 1 or double 6 among the two dice kept."
+      },
+      {
+        "name": "Instinctive Behaviour (X)",
+        "id": "80a2-1475-b93e-2df2",
+        "hidden": false,
+        "description": "X is Lurk or Feed. At the start of your Command phase, each unit with this rule that is not within range of a friendly unit's Synapse rule, is not engaged in combat and has no status takes a Leadership check. If it fails, until your next Command phase:\n\n- **Lurk:** the unit may not move or declare a charge, and in the Shooting phase it must shoot at the closest enemy unit it can target, if one is in range.\n- **Feed:** the unit may not shoot, must move its full M toward the closest enemy unit, and must declare a charge against the closest enemy unit it can charge, if one is in range.\n\nWhere two targets are equally close, the controlling player chooses."
+      },
+      {
+        "name": "Weapon Beast",
+        "id": "8e31-f0b0-6839-3e0f",
+        "hidden": false,
+        "description": "A model with this rule has +1 Attack while it is equipped with more than one melee weapon."
+      },
+      {
+        "name": "Bio-Ammo",
+        "id": "bf05-dbfa-eee4-7a8e",
+        "hidden": false,
+        "description": "When the army is built, choose one ammunition for the unit; every model in it uses the same one. Its shooting attacks, and hits from its explosions (Living Explosive, Explodes (X)), gain that rule:\n\n- **Toxin:** Phage (T).\n- **Bio-Acid:** Breaching (6+).\n- **Frag:** Shred.\n\nSpore Mines that a model with Bio-Ammo creates (Spore Burst) use the same ammunition."
+      },
+      {
+        "name": "Spore Burst",
+        "id": "8ecb-11e2-6ee4-ce43",
+        "hidden": false,
+        "description": "If a blast from this weapon scatters so that no model, friend or foe, is under the marker, place D3 Spore Mines under it, none within 1\" of an enemy model, a battlefield edge or impassable terrain (any that can't be placed are removed). They form a Spore Mine unit for the rest of the battle. It gives no Victory Points when destroyed and does not count as a unit for Last Man Standing."
+      },
+      {
+        "name": "Harpooned",
+        "id": "7783-c936-e4d1-df9f",
+        "hidden": false,
+        "description": "If a shooting attack with this weapon hits an enemy unit, the attacking unit may charge that unit in the same turn, rolling three dice for the charge and using the highest."
+      },
+      {
+        "name": "Psy-Shock",
+        "id": "be7d-9efd-26ba-50b3",
+        "hidden": false,
+        "description": "If an attack with this weapon wounds a unit containing a Psyker or a Malefic model, that unit suffers Perils of the Warp after the attack is resolved, whether or not the wound causes damage."
+      },
+      {
+        "name": "Psionic Strength",
+        "id": "3255-cfd3-5904-10ae",
+        "hidden": false,
+        "description": "This weapon's Strength is equal to the bearer's current Wounds."
+      },
+      {
+        "name": "Spine-maw Strike",
+        "id": "7668-56e1-12ff-561c",
+        "hidden": false,
+        "description": "Each unmodified hit roll of 6 with this weapon gives the bearer one extra attack with its Thorax spine-maw, made after its other attacks at the same Initiative step."
+      },
+      {
+        "name": "Digestion Spine",
+        "id": "bee6-7aa3-c8da-a5bb",
+        "hidden": false,
+        "description": "Each time a model is slain by this weapon, the bearer gains Plasm tokens equal to that model's Wounds. While the bearer has any Plasm tokens it has Feel No Pain (5+). At the end of each of your turns, it loses one Plasm token."
+      },
+      {
+        "name": "Tail Weapon",
+        "id": "4fe0-cfd6-4b2f-3ca7",
+        "hidden": false,
+        "description": "The bearer makes 1 attack with this weapon at Initiative step 1, after all other attacks and before combat is resolved. Wounds it causes count towards combat resolution."
+      },
+      {
+        "name": "Suicidal Explosive (X)",
+        "id": "802f-71ff-c067-8d5f",
+        "hidden": false,
+        "description": "When the bearer attacks with this weapon, it hits every model within X\" of it automatically. After the attack is resolved, the bearer is slain."
+      },
+      {
+        "name": "Hyper Sensory Array",
+        "id": "f38d-a62a-f7ee-1379",
+        "hidden": false,
+        "description": "A unit with at least one model with a Hyper Sensory Array may re-roll its charge roll in the turn it arrives by Deep Strike."
+      },
+      {
+        "name": "Pierce (X)",
+        "id": "0e2c-263b-bfb3-7e84",
+        "hidden": false,
+        "description": "Add X to each armour penetration roll made for this weapon."
+      },
+      {
+        "name": "Macro-auspex",
+        "id": "ed06-e148-4ee3-a87b",
+        "hidden": false,
+        "description": "Unless every model in the target unit is a Titan, a Knight, a Super-heavy or has 10 or more Wounds on its profile, this weapon's attacks are made as Snap Shots. As in Horus Heresy 3rd edition."
+      },
+      {
+        "name": "Subterranean",
+        "id": "bc3b-dcde-1687-4fe2",
+        "hidden": false,
+        "description": "This weapon's attacks travel beneath the ground. As in Horus Heresy 3rd edition:\n\n- Cover saves and Shrouded (X) rolls can't be made against its wounds or penetrating hits; armour and invulnerable saves can.\n- Its hits on a Vehicle always use the Side armour facing.\n- It can never target a Flyer.\n- Against a unit in terrain with several levels, its hits can only be allocated to models on the lowest level."
+      },
+      {
+        "name": "Icon of Authority",
+        "id": "bc88-372e-e05e-3270",
+        "hidden": false,
+        "description": "When the bearer is chosen to fight with this weapon, every model in its unit removes Pinned, Suppressed and Stunned. (Horus Heresy 3rd edition limits this to Skitarii; this game has no Skitarii.)"
+      },
+      {
+        "name": "Warpblaze",
+        "id": "684a-2bc2-56df-22d0",
+        "hidden": false,
+        "description": "Each unsaved wound from this weapon has D3 Damage instead of its D (roll for each). Eternal Warrior (X) reduces it as normal. As in Horus Heresy 3rd edition."
+      },
+      {
+        "name": "Warpdoom",
+        "id": "7625-81dd-72d5-03d2",
+        "hidden": false,
+        "description": "If an attack with this weapon reduces a model to 0 Wounds or 0 Hull Points, the model explodes before it is removed, as if it had Explodes (X) and passed the roll: every unit within D6\" suffers D6 hits at S 4, AP -. As in Horus Heresy 3rd edition."
+      },
+      {
+        "name": "Blood Hungry (Bloodfeeder)",
+        "id": "62b1-c76a-2305-0f02",
+        "hidden": false,
+        "description": "The bearer makes 2D6 attacks with this weapon instead of using its A. Extra attacks from other rules are added as normal."
+      },
+      {
+        "name": "Distorted Perfection",
+        "id": "d2eb-ff3f-9970-1719",
+        "hidden": false,
+        "description": "This weapon's S is equal to the bearer's LD."
+      },
+      {
+        "name": "Endless Rage",
+        "id": "1fc0-25a4-1a94-3a59",
+        "hidden": false,
+        "description": "The bearer of this weapon has Feel No Pain (6+) and Rage (1)."
+      },
+      {
+        "name": "Inferno Shells",
+        "id": "ae22-182e-8a18-c392",
+        "hidden": false,
+        "description": "In your Shooting phase, instead of manifesting a psychic power, the unit may take a Psychic test. If it is passed, its weapons with this rule have AP 3 until the start of your next Shooting phase."
+      },
+      {
+        "name": "Soulburn",
+        "id": "df78-501f-489a-149f",
+        "hidden": false,
+        "description": "In your Shooting phase, instead of manifesting a psychic power, the unit may take a Psychic test. If it is passed, its weapons with this rule have Shred until the start of your next Shooting phase."
+      },
+      {
+        "name": "Skewered",
+        "id": "ddb4-9acf-607c-2364",
+        "hidden": false,
+        "description": "After a shooting attack with this weapon, the bearer may move D6\" towards the target, and may end that move within 3\" of it. A Monster, Walker, Automata, Knight or Titan unit that suffers an unsaved wound from this weapon can't Retreat in its next Movement phase."
+      },
+      {
+        "name": "Pain Leech",
+        "id": "c161-765d-f9ac-1bb2",
+        "hidden": false,
+        "description": "Each time an enemy unit is hit by this weapon, its bearer heals 1 wound (see Core Rules 9.4)."
+      },
+      {
+        "name": "Only in Death",
+        "id": "c787-ca3c-ca92-a0d7",
+        "hidden": false,
+        "description": "The bearer of this weapon has the Last Stand special rule."
+      },
+      {
+        "name": "Salvo (X)",
+        "id": "0501-2056-94ac-3e17",
+        "hidden": false,
+        "description": "If any model in the target unit is within X\" of the attacker, this weapon's A is doubled."
+      },
+      {
+        "name": "Torment (X)",
+        "id": "8799-0f96-5531-e5ab",
+        "hidden": false,
+        "description": "X is a status. If any unmodified wound roll for this weapon is a 5 or 6, the target unit gains that status after the attack, whether or not damage was inflicted. Walkers and Gargantuan models are not affected."
+      },
+      {
+        "name": "Acid Shock (X)",
+        "id": "5b79-ca48-b7f8-2b65",
+        "hidden": false,
+        "description": "Subtract X from armour saves and Feel No Pain rolls made against wounds from this weapon (an unmodified roll of 1 still fails)."
+      },
+      {
+        "name": "Drain (X)",
+        "id": "60f7-80ef-3786-aeed",
+        "hidden": false,
+        "description": "When the bearer causes damage with this weapon, at the end of the attack it regains X lost wounds (the highest X among the Drain weapons it caused damage with that phase), up to its starting Wounds."
+      },
+      {
+        "name": "Ensnare (X)",
+        "id": "d162-2f3e-4856-f58c",
+        "hidden": false,
+        "description": "If a melee attack with this weapon wounds a unit, that unit moves X\" less when it Falls Back or moves out of the combat this turn (to a minimum of 0\"). Only the highest X counts."
+      },
+      {
+        "name": "Pain Amp",
+        "id": "36f5-2276-6ade-f8da",
+        "hidden": false,
+        "description": "Hits from this weapon on a unit with the Pinned, Suppressed, Stunned or Routed status have +1 Strength."
+      },
+      {
+        "name": "Silence",
+        "id": "8b78-2f58-e41c-99bc",
+        "hidden": false,
+        "description": "A unit hit by this weapon halves its LD until the end of the phase and loses Stubborn."
+      },
+      {
+        "name": "Sorrow",
+        "id": "1062-78ed-4a2e-2d57",
+        "hidden": false,
+        "description": "A unit that suffers an unsaved wound from this weapon takes a Leadership check at the end of the combat, whether or not its side won."
+      },
+      {
+        "name": "Shadow Gate",
+        "id": "9899-c316-229f-8162",
+        "hidden": false,
+        "description": "If this weapon hits a Vehicle or Walker, that model subtracts 1 from its invulnerable saves and Shrouded rolls until the end of the phase (once per phase). Against a model with Void Shields, roll a D6 for each hit instead: on a 3+ it loses one void shield."
+      },
+      {
+        "name": "Dodge (X)",
+        "id": "052d-81eb-b6ce-0535",
+        "hidden": false,
+        "description": "The model has an invulnerable save of X against attacks made in the Assault phase."
+      },
+      {
+        "name": "Murderous Assault (X)",
+        "id": "b0ee-50c5-2f1d-5782",
+        "hidden": false,
+        "description": "In melee, the model's wound rolls of X or more always succeed, whatever the target's Toughness. Each such wound also gives it one extra attack, with the same Strength, AP and Damage, made after its other attacks at the same Initiative step (these extra attacks don't trigger more)."
+      },
+      {
+        "name": "Take Captives",
+        "id": "b99c-4553-4552-46f1",
+        "hidden": false,
+        "description": "When a unit made up only of models with this rule wins a combat in which at least one enemy model was slain that turn, it may take a captive instead of making a consolidation or pursuit move: it doesn't move or attack and gains a Captive token. Captive tokens score Victory Points: 1 each if the unit is destroyed; 2 each, removing them, if at the end of your Movement phase the whole unit (or its transport) is within 6\" of a battlefield edge or in reserve, not engaged and not Routed; 2 each if it ends the battle on the battlefield and not Routed."
+      },
+      {
+        "name": "Take Heads",
+        "id": "b550-82c6-fb27-0aef",
+        "hidden": false,
+        "description": "When an attack by a model with this rule slays an enemy Sergeant, Champion, Command model or Paragon, score Victory Points: 1 for a Sergeant, 2 for a Champion, 3 for a Command model, 5 for a Paragon (only the highest applies)."
+      },
+      {
+        "name": "Fleshcraft (X)",
+        "id": "76c5-cc91-cd01-9a54",
+        "hidden": false,
+        "description": "In your Command phase, the model may choose one friendly Infantry, Cavalry or Paragon model within 6\" and take an Intelligence check. If it passes, either that model regains up to X lost wounds (not above its starting Wounds), or X statuses are removed from its unit."
+      },
+      {
+        "name": "Altered Physiology",
+        "id": "cd6c-1845-3e31-93af",
+        "hidden": false,
+        "description": "For Power from Pain, the model's own unit always counts as having a status."
+      },
+      {
+        "name": "Pain Engine",
+        "id": "683b-65d8-0ff6-c305",
+        "hidden": false,
+        "description": "Only Coven characters may join a unit with this rule. Statuses have no effect on the unit (it still gains them), and it begins the battle Stunned."
+      },
+      {
+        "name": "Phantom Shields (X)",
+        "id": "d64b-88d9-8775-f3de",
+        "hidden": false,
+        "description": "The model has X phantom shields. While it has any, hits from shooting attacks are resolved against a shield (Armour 12) instead of the model: any glancing or penetrating hit collapses one shield, whatever its Damage. At the end of your turn, if the model still has at least one shield, its collapsed shields are restored."
+      },
+      {
+        "name": "Predator's Sight",
+        "id": "e56d-5faf-6f51-aabf",
+        "hidden": false,
+        "description": "The model has +1 BS when shooting at a unit that has the Pinned, Suppressed, Stunned or Routed status (Snap Shots too)."
+      },
+      {
+        "name": "Firing Deck (X)",
+        "id": "625d-e0ba-6fb9-217d",
+        "hidden": false,
+        "description": "In the Shooting phase, up to X models embarked on this transport may shoot from it as if they were on the battlefield, measuring from the transport, at targets in the listed facings."
+      },
+      {
+        "name": "Firestorm",
+        "id": "15c5-0695-2bdc-0325",
+        "hidden": false,
+        "description": "When the unit shoots before charging, it doesn't have to fire Snap Shots, and it may then choose not to charge."
+      },
+      {
+        "name": "Implacable Advance",
+        "id": "6fb8-dbfe-b61e-3f05",
+        "hidden": false,
+        "description": "The model's ranged weapons without Heavy (X) or Ordnance (X) count as Assault weapons."
+      },
+      {
+        "name": "Anathema",
+        "id": "492e-17d1-fdaf-15b6",
+        "hidden": false,
+        "description": "The unit can't be the target of friendly or enemy psychic powers, and its models ignore all damage from Psychic Weapons, psychic powers and Perils of the Warp. Psychic Weapons need an unmodified 5+ to wound a unit made up only of models with this rule."
+      },
+      {
+        "name": "A League Apart",
+        "id": "37f0-e9a6-0487-195b",
+        "hidden": false,
+        "description": "While every enemy model in base contact with her has a lower WS than hers, she has extra Attacks equal to the difference between her WS and the lowest of theirs."
+      },
+      {
+        "name": "Natural Perfection",
+        "id": "ff81-562c-81d3-a520",
+        "hidden": false,
+        "description": "Rules that lower her characteristics, other than Wounds, don't affect her."
+      },
+      {
+        "name": "Quicksilver Dodge",
+        "id": "e477-cd3a-300a-0bdb",
+        "hidden": false,
+        "description": "Her invulnerable save is 3+ against melee attacks."
+      },
+      {
+        "name": "Spectacular Displays",
+        "id": "77df-cad0-6f9e-a3f1",
+        "hidden": false,
+        "description": "Choose for each of her melee attacks: Barbed Mane (Shred and Ensnare (1)) or The Penetrating Blades (Critical Hit (6+) and AP2)."
+      },
+      {
+        "name": "Father of Pain",
+        "id": "ff80-ee51-1aab-e39f",
+        "hidden": false,
+        "description": "His Fleshcraft may instead target an enemy Infantry, Cavalry or Paragon model within 6\". If the Intelligence check passes, that model takes a Willpower check at -X (X from his Fleshcraft (X)); if it fails, its unit gains Pinned, Suppressed or Stunned (his controller's choice)."
+      },
+      {
+        "name": "Hunter of Heads",
+        "id": "dd78-4eea-65d8-352a",
+        "hidden": false,
+        "description": "He may only join Mandrakes. Before the battle, choose an enemy Command model: the Prized Skull. A unit of Mandrakes he has joined that arrives from reserve may be set up anywhere within 12\" of the Prized Skull and more than 3\" from other models and terrain; if it charges that turn, it may only charge the Prized Skull's unit."
+      },
+      {
+        "name": "Ancient Nemesis",
+        "id": "c1fb-d08c-5149-d1a8",
+        "hidden": false,
+        "description": "+1 to hit with his melee attacks against units that include any Aeldari (Asuryani, Drukhari, Harlequin, Ynnari)."
+      },
+      {
+        "name": "Throne of the Dark City",
+        "id": "1ad6-a9d6-efb3-8847",
+        "hidden": false,
+        "description": "While Vect is on the Dais of Destruction, it uses his BS."
+      },
+      {
+        "name": "Ablation Field",
+        "id": "8a41-fae3-13e8-070c",
+        "hidden": false,
+        "description": "Attacks with Armourbane against this model have -1 Strength."
+      },
+      {
+        "name": "Father of Incubi",
+        "id": "d40b-0fa8-fbab-da61",
+        "hidden": false,
+        "description": "While Drazhar is alive, friendly Incubi units can't become Routed."
+      },
+      {
+        "name": "Temple Master",
+        "id": "5dda-d593-402b-298c",
+        "hidden": false,
+        "description": "For each Incubus Hierarch in the army, one Incubi unit may be taken as Troops."
+      },
+      {
+        "name": "Crusader",
+        "id": "44d4-5619-e819-cdcd",
+        "hidden": false,
+        "description": "When this unit makes a Sweeping Advance roll, it rolls one extra D6."
+      },
+      {
+        "name": "Ammo Compatible",
+        "id": "b4a0-f030-a43c-4153",
+        "hidden": false,
+        "description": "This weapon counts as a Boltgun for the Special Issue Ammunition rule."
+      },
+      {
+        "name": "Binding",
+        "id": "7e7b-9493-5b22-1a7c",
+        "hidden": false,
+        "description": "A unit hit by this weapon takes a Toughness check; if it fails, it becomes Pinned. Vehicle, Walker, Knight and Titan units, and Flyers, are not affected."
+      },
+      {
+        "name": "Bubble",
+        "id": "8a83-e13f-6170-f330",
+        "hidden": false,
+        "description": "This weapon's S is equal to the target's S, and its AP is equal to the target's Save (SAV)."
+      },
+      {
+        "name": "Catachan Poison",
+        "id": "9dff-0c9a-2aac-8d9a",
+        "hidden": false,
+        "description": "A model that suffers an unsaved wound from this weapon is removed as a casualty, whatever its remaining W."
+      },
+      {
+        "name": "Conversion",
+        "id": "13fa-4340-62d8-fa57",
+        "hidden": false,
+        "description": "Against a target more than half this weapon's range away, it has +2 S."
+      },
+      {
+        "name": "Daemon Weapon",
+        "id": "1e66-0f37-f656-c5ad",
+        "hidden": false,
+        "description": "Hit rolls with this weapon may be re-rolled, and it has Overload (1)."
+      },
+      {
+        "name": "Markerlight",
+        "id": "85e5-f97c-6752-d314",
+        "hidden": false,
+        "description": "This weapon inflicts no wounds: each hit places a Markerlight counter on the target unit instead. Friendly T'au units (not those with the Auxiliary keyword) shooting at a unit with counters gain, by the number of counters: 1 or more, +1 BS; 2 or more, the target's Cover saves are 1 worse; 3 or more, a Seeker Missile or Destroyer unit may target it at BS 5 without line of sight. Remove all counters at the end of your Shooting phase."
+      },
+      {
+        "name": "Monofilament",
+        "id": "e2e6-86a6-1c8e-f095",
+        "hidden": false,
+        "description": "Against a model with a Toughness characteristic, wound rolls compare this weapon's S with the target's I instead of its T, and a model is removed as a casualty, whatever its remaining W, if the weapon's S is at least double its I. Against Armour Values the weapon is resolved as normal."
+      },
+      {
+        "name": "Morphing Form",
+        "id": "010f-f6db-69eb-5c7a",
+        "hidden": false,
+        "description": "This weapon's profile is that of one weapon carried by an enemy model in a unit engaged with the bearer's unit, chosen each time it fights."
+      },
+      {
+        "name": "Neural Shred",
+        "id": "eec7-cf48-729f-df52",
+        "hidden": false,
+        "description": "This weapon's S is equal to the target's LD."
+      },
+      {
+        "name": "Nullification (X)",
+        "id": "b9b6-99ee-c513-50bf",
+        "hidden": false,
+        "description": "Against a unit with a Psyker rule, this weapon always wounds on a roll of X."
+      },
+      {
+        "name": "Psyk-Out",
+        "id": "54ae-ed32-67ed-7fc6",
+        "hidden": false,
+        "description": "A Psyker unit hit by this weapon suffers Perils of the Warp after the hit is resolved."
+      },
+      {
+        "name": "Sacrificial",
+        "id": "8aaa-0552-1316-8a8a",
+        "hidden": false,
+        "description": "When the bearer takes a Psychic test, it may first suffer 1 wound (saves and Feel No Pain may be taken as normal); if it does, it may re-roll one dice of that test."
+      },
+      {
+        "name": "Tellyported",
+        "id": "e95d-0b7c-c60c-92a7",
+        "hidden": false,
+        "description": "After all wounds from this weapon are resolved, the unit it hit is removed and set up anywhere on the battlefield more than 3\" from enemy models, by the attacking player."
+      },
+      {
+        "name": "Trackta Beam",
+        "id": "63aa-ead2-9ed4-e1af",
+        "hidden": false,
+        "description": "Instead of rolling to hit, the attacking player moves the target unit up to its I in inches in any direction, then it takes a Dangerous Terrain test. A Flyer targeted by this weapon instead suffers one automatic penetrating hit, with +2 on the vehicle damage roll."
+      },
+      {
+        "name": "Warding Aura",
+        "id": "957f-9b50-6bbe-7b2c",
+        "hidden": false,
+        "description": "While the bearer's unit Remained Stationary in its last Movement phase, the bearer and its unit have +1 to their Invulnerable saves (to a best of 3+); a model with no Invulnerable save has a 6+ one."
+      },
+      {
+        "name": "Annihilation Cascade (X)",
+        "id": "7f42-6f54-a6fb-d4e9",
+        "hidden": false,
+        "description": "After this attack is resolved, a target that lost Hull Points to it suffers that many additional Hits, each at Strength X, AP -, Damage 1, with no special rules."
+      },
+      {
+        "name": "Dragon Rage",
+        "id": "61a4-d0b2-5753-dce8",
+        "hidden": false,
+        "description": "Wounds inflicted by a weapon with this special rule cannot be ignored with the Feel no Pain (x) special rule."
+      }
+    ]
+  }
+}

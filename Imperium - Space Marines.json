@@ -1,0 +1,6479 @@
+{
+  "catalogue": {
+    "name": "Imperium - Space Marines",
+    "id": "3661-606e-31ff-7c49",
+    "revision": 64,
+    "battleScribeVersion": 2.03,
+    "gameSystemId": "sys-whf0-0000-0000-0002",
+    "gameSystemRevision": 41,
+    "authorName": "",
+    "library": false,
+    "type": "catalogue",
+    "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
+    "catalogueLinks": [
+      {
+        "name": "Library - Weapons",
+        "id": "6726-9846-9d66-7014",
+        "targetId": "0887-5494-3657-3904",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "name": "Library - Space Marines",
+        "id": "81c3-218a-fee5-2e1c",
+        "targetId": "cea5-d7c4-675a-36dd",
+        "type": "catalogue",
+        "importRootEntries": false
+      }
+    ],
+    "categoryEntries": [
+      {
+        "name": "Chapter: Blood Ravens",
+        "id": "856e-baab-09cf-92fd",
+        "hidden": false
+      },
+      {
+        "name": "Chapter: Carcharodon",
+        "id": "215a-c089-181a-daaa",
+        "hidden": false
+      },
+      {
+        "name": "Chapter: Crimson Fists",
+        "id": "fe6b-4e43-1e18-dc54",
+        "hidden": false
+      },
+      {
+        "name": "Chapter: Exorcists",
+        "id": "16d4-a946-974d-e756",
+        "hidden": false
+      },
+      {
+        "name": "Chapter: Minotaur",
+        "id": "17d6-225b-af3b-0f3b",
+        "hidden": false
+      },
+      {
+        "name": "Chapter: Raptor",
+        "id": "79a3-b30b-aa0f-e925",
+        "hidden": false
+      },
+      {
+        "name": "Chapter: Red Scorpions",
+        "id": "afaa-30da-4f49-2b5f",
+        "hidden": false
+      }
+    ],
+    "selectionEntries": [
+      {
+        "type": "upgrade",
+        "import": true,
+        "name": "Chapter",
+        "id": "5b57-d78b-3d65-cd35",
+        "hidden": false,
+        "categoryLinks": [
+          {
+            "name": "Sub-faction",
+            "id": "cfba-03b9-ab3c-85d1",
+            "hidden": false,
+            "targetId": "3905-624b-3ea7-dd81",
+            "primary": true
+          }
+        ],
+        "constraints": [
+          {
+            "id": "e1da-4a3b-bdff-0c40",
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildSelections": true,
+            "type": "min",
+            "value": 0
+          },
+          {
+            "id": "0f00-88e7-ce79-b022",
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildSelections": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Chapter",
+            "id": "5a75-bf8f-7226-0cf2",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "1b5c-1bf4-b016-bfd8",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "b680-5561-e11a-6b26",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Blood Ravens",
+                "id": "7d47-8d63-cbec-fd51",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "b02c-9eee-4e99-12ab",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Chapter: Blood Ravens",
+                    "id": "1cf1-5a87-8fa1-d1f7",
+                    "hidden": false,
+                    "targetId": "856e-baab-09cf-92fd",
+                    "primary": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Blood Ravens",
+                    "id": "2ee6-aa6b-6f20-4cfb",
+                    "hidden": false,
+                    "targetId": "0095-9cc1-d011-0450",
+                    "type": "rule"
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Carcharodon",
+                "id": "352e-873a-93fa-2343",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "7ee4-67ec-c244-055f",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Chapter: Carcharodon",
+                    "id": "248b-5930-ae58-483f",
+                    "hidden": false,
+                    "targetId": "215a-c089-181a-daaa",
+                    "primary": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Carcharodon",
+                    "id": "e9db-ae25-a2b6-c50c",
+                    "hidden": false,
+                    "targetId": "d84c-9179-72f2-c9b3",
+                    "type": "rule"
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Crimson Fists",
+                "id": "8a77-a742-f9e7-6088",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "7e1e-9745-6f41-8a62",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Chapter: Crimson Fists",
+                    "id": "f91a-a307-677e-7db4",
+                    "hidden": false,
+                    "targetId": "fe6b-4e43-1e18-dc54",
+                    "primary": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Crimson Fists",
+                    "id": "3060-3bb6-b624-0c2c",
+                    "hidden": false,
+                    "targetId": "d6bb-edef-782d-29b1",
+                    "type": "rule"
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Exorcists",
+                "id": "73d4-bb7e-7a42-6f53",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "d58d-00a0-925a-6e67",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Chapter: Exorcists",
+                    "id": "ea0e-578d-3313-724e",
+                    "hidden": false,
+                    "targetId": "16d4-a946-974d-e756",
+                    "primary": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Exorcists",
+                    "id": "809d-b723-a75d-2fd6",
+                    "hidden": false,
+                    "targetId": "dbc7-c6dd-ae60-61ec",
+                    "type": "rule"
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Minotaur",
+                "id": "5a83-e095-dc08-34b5",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "915c-eff7-4a7a-0835",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Chapter: Minotaur",
+                    "id": "a81c-f065-dc33-5cbb",
+                    "hidden": false,
+                    "targetId": "17d6-225b-af3b-0f3b",
+                    "primary": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Minotaur",
+                    "id": "afab-3f29-186b-2259",
+                    "hidden": false,
+                    "targetId": "bdde-d13b-327f-96f2",
+                    "type": "rule"
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Raptor",
+                "id": "aeef-e0b3-5d5c-486c",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "453f-9ea6-c516-d472",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Chapter: Raptor",
+                    "id": "a7f2-0a86-8e09-c238",
+                    "hidden": false,
+                    "targetId": "79a3-b30b-aa0f-e925",
+                    "primary": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Raptor",
+                    "id": "8d17-0710-a710-28c6",
+                    "hidden": false,
+                    "targetId": "4f25-e5c0-c67a-8e37",
+                    "type": "rule"
+                  }
+                ]
+              },
+              {
+                "type": "upgrade",
+                "import": true,
+                "name": "Red Scorpions",
+                "id": "b028-d6d1-2089-b866",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "a686-bd58-1c80-5178",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "categoryLinks": [
+                  {
+                    "name": "Chapter: Red Scorpions",
+                    "id": "d4b3-a485-92af-65f3",
+                    "hidden": false,
+                    "targetId": "afaa-30da-4f49-2b5f",
+                    "primary": false
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Red Scorpions",
+                    "id": "b882-7414-9fc5-b73b",
+                    "hidden": false,
+                    "targetId": "e8cd-6911-8dd0-0a5e",
+                    "type": "rule"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "costs": [
+          {
+            "name": "Points",
+            "typeId": "3eeb-bbbf-81ad-cd76",
+            "value": 0
+          }
+        ]
+      }
+    ],
+    "entryLinks": [
+      {
+        "name": "Assault Marine Squad",
+        "id": "24c5-8f65-2be1-8f9c",
+        "hidden": false,
+        "import": true,
+        "targetId": "8ca9-4d60-126f-70a8",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "9be1-39e7-3ba9-98cf",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "8765-3188-5814-cf0a",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Assault Terminators",
+        "id": "46f8-b5d1-56c4-947f",
+        "hidden": false,
+        "import": true,
+        "targetId": "bbc3-0e70-7fdb-313a",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "40b5-a2d4-f979-8d88",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "b30d-c677-b0e3-4262",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "11bd-f516-84b6-a700",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Asterion Moloc",
+        "id": "06be-9915-8f8d-464b",
+        "hidden": false,
+        "import": true,
+        "targetId": "891c-b00d-2955-f129",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "4334-0453-7b42-ea84",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "2890-52fd-c7ed-5948",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "dbea-5c73-4ec8-25a7",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-8d63-cbec-fd51",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "352e-873a-93fa-2343",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "8a77-a742-f9e7-6088",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "73d4-bb7e-7a42-6f53",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "aeef-e0b3-5d5c-486c",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b028-d6d1-2089-b866",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Astraeus",
+        "id": "995b-6ee1-baaa-dab5",
+        "hidden": false,
+        "import": true,
+        "targetId": "b026-adf4-5e92-9ada",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "d9d9-af66-eb5f-b14f",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "845a-7349-0033-7d4b",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Attack Bike Squad",
+        "id": "664c-fb10-d44e-3154",
+        "hidden": false,
+        "import": true,
+        "targetId": "e3fc-823d-bcc2-21e7",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "2be0-447a-876f-c6f2",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "5f43-6094-8db4-5945",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bike Squad",
+        "id": "364f-f701-72c0-dc43",
+        "hidden": false,
+        "import": true,
+        "targetId": "6ced-d128-5060-df92",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "b81d-e4a1-540a-1801",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "d13a-a0ae-08e2-c3d0",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Captain Silas Alberec",
+        "id": "1156-4d7a-8d49-b53c",
+        "hidden": false,
+        "import": true,
+        "targetId": "6786-c334-48f6-dcd2",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "23e6-627f-235b-e414",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "5490-294f-9b47-3ef4",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "107f-cbf7-2343-aa8f",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-8d63-cbec-fd51",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "352e-873a-93fa-2343",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "8a77-a742-f9e7-6088",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5a83-e095-dc08-34b5",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "aeef-e0b3-5d5c-486c",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b028-d6d1-2089-b866",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Captains Casan Sabius & Sirae Karagon",
+        "id": "5301-88e2-a277-d561",
+        "hidden": false,
+        "import": true,
+        "targetId": "8b8e-7365-ac2b-bd1c",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "449f-05b7-3a37-5452",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "eda8-0c05-b216-c47e",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "0bf9-3590-f538-935b",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-8d63-cbec-fd51",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "352e-873a-93fa-2343",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "8a77-a742-f9e7-6088",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "73d4-bb7e-7a42-6f53",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5a83-e095-dc08-34b5",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "aeef-e0b3-5d5c-486c",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Carab Culln",
+        "id": "a1cb-42f6-5b8a-bcb5",
+        "hidden": false,
+        "import": true,
+        "targetId": "66a2-b0eb-a5be-e8ca",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "8452-6345-e3c1-2c39",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "4fee-a88e-2789-89f3",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "34a0-62ef-f335-3b8f",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-8d63-cbec-fd51",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "352e-873a-93fa-2343",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "8a77-a742-f9e7-6088",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "73d4-bb7e-7a42-6f53",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5a83-e095-dc08-34b5",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "aeef-e0b3-5d5c-486c",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Carab Culln, the Risen",
+        "id": "872e-3629-fd10-474e",
+        "hidden": false,
+        "import": true,
+        "targetId": "5e63-ab32-924b-7e33",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "7bfe-f8a6-c9ac-6922",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "5d6e-5aa2-8565-79ce",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "43e5-ce37-f7e5-de10",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "b72a-f77a-203f-a2b0",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-8d63-cbec-fd51",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "352e-873a-93fa-2343",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "8a77-a742-f9e7-6088",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "73d4-bb7e-7a42-6f53",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5a83-e095-dc08-34b5",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "aeef-e0b3-5d5c-486c",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Castraferrum Dreadnought",
+        "id": "4578-53fb-1a32-c157",
+        "hidden": false,
+        "import": true,
+        "targetId": "0a94-439b-f9e3-4976",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "892d-579b-ad58-983f",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "2395-36e1-a80a-798c",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "b72a-f77a-203f-a2b0",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Centurions",
+        "id": "9a8c-1807-2b81-06a8",
+        "hidden": false,
+        "import": true,
+        "targetId": "27c1-56e8-a03a-edc2",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "2fc8-ea85-76c9-666c",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "37a2-72f3-ea64-ca86",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "11bd-f516-84b6-a700",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cerberus",
+        "id": "a5ae-2609-3727-45ac",
+        "hidden": false,
+        "import": true,
+        "targetId": "a259-6b22-0846-b04b",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "ac50-fb37-0ce7-74ee",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "e99f-87fb-bd18-f2e7",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Contemptor Dreadnought",
+        "id": "94d3-f309-cf76-867f",
+        "hidden": false,
+        "import": true,
+        "targetId": "598b-87c5-effd-a7d3",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "8569-2706-6bcb-16bf",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "1942-7f35-fd01-f56e",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "11bd-f516-84b6-a700",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "b72a-f77a-203f-a2b0",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Damocles Command Rhino",
+        "id": "eeb0-a6d7-7273-8b5c",
+        "hidden": false,
+        "import": true,
+        "targetId": "eafa-a5f8-6f79-a331",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "HQ",
+            "id": "841a-3b06-2b45-f48f",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "3c57-189e-19f6-7194",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Deredeo Dreadnought",
+        "id": "45a9-0f73-c371-e75b",
+        "hidden": false,
+        "import": true,
+        "targetId": "7805-55c7-e8a4-befa",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "e5bc-ce1f-ea2d-44b6",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "58be-bcf8-7d39-0bbd",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "11bd-f516-84b6-a700",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "b72a-f77a-203f-a2b0",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Devastator Squad",
+        "id": "6d6a-2f16-115b-cb5f",
+        "hidden": false,
+        "import": true,
+        "targetId": "493f-7e17-86e0-68fa",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "329d-b407-9566-9a59",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "33e8-6041-ed98-128b",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Drop Pod",
+        "id": "179d-1224-0455-154f",
+        "hidden": false,
+        "import": true,
+        "targetId": "7b18-7ab5-d02a-d140",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Dedicated Transport",
+            "id": "05b9-e3dd-0127-6afe",
+            "hidden": false,
+            "targetId": "ba2d-b54a-608e-f5d1",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "e978-fe37-27f5-5135",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Eliminator Squad",
+        "id": "5cd3-a234-8f47-4855",
+        "hidden": false,
+        "import": true,
+        "targetId": "bb8a-762f-2182-7c41",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "7830-0113-e52a-86f5",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "6dcc-98a6-a2c8-6f45",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Falchion",
+        "id": "cbe3-fb88-fbbd-1313",
+        "hidden": false,
+        "import": true,
+        "targetId": "4e63-59fc-0997-450d",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "341e-537f-2de0-71d4",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "755f-fa7b-53c3-1940",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fellblade",
+        "id": "3678-287b-0425-1657",
+        "hidden": false,
+        "import": true,
+        "targetId": "9e4f-ffc3-d18b-89ae",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "9778-e677-52c9-6848",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "7307-5be3-89ed-46b7",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fire Raptor Gunship",
+        "id": "8c85-82e3-9cc6-2e57",
+        "hidden": false,
+        "import": true,
+        "targetId": "2cba-fc3c-834a-4851",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "482e-9fe1-013e-3f06",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "dd3f-4e6e-0df3-bad1",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Firestrike Servo Turret",
+        "id": "4673-182f-fd9e-42cd",
+        "hidden": false,
+        "import": true,
+        "targetId": "91f8-3cfa-964e-8ca9",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "090b-78ab-8b40-bfe3",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "58d3-5d85-adf1-05e1",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gabriel Angelos, Chapter Master of the Blood Ravens",
+        "id": "3484-cd23-04c7-4095",
+        "hidden": false,
+        "import": true,
+        "targetId": "699f-f7b4-fc84-069c",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "0de9-73cf-c04e-087c",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "278f-9102-ac9b-7f60",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "e8ce-7ba5-e610-9399",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "352e-873a-93fa-2343",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "8a77-a742-f9e7-6088",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "73d4-bb7e-7a42-6f53",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5a83-e095-dc08-34b5",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "aeef-e0b3-5d5c-486c",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b028-d6d1-2089-b866",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gladiator Assault Tank",
+        "id": "b482-4bc7-7ace-d9bc",
+        "hidden": false,
+        "import": true,
+        "targetId": "30a6-ee4f-e873-5378",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "864d-e081-0708-1666",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "d494-503b-bb82-f968",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gravis Support Squad",
+        "id": "95a6-7874-558a-b28a",
+        "hidden": false,
+        "import": true,
+        "targetId": "0a64-f5b4-8885-b43c",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "9606-b86a-7653-02c5",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "45e6-6b8b-9b51-c33a",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hammerfall Bunker",
+        "id": "fb45-72b4-eae3-b3dd",
+        "hidden": false,
+        "import": true,
+        "targetId": "691c-b4cf-7047-1bb6",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fortification",
+            "id": "62be-b407-a0cb-6522",
+            "hidden": false,
+            "targetId": "a68d-99a7-27bb-13d4",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "435c-fb59-87a3-f700",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Hunter Artillery Tank",
+        "id": "6e11-0198-1696-ff6d",
+        "hidden": false,
+        "import": true,
+        "targetId": "ba51-bc77-558a-165c",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "5d1f-451a-4b76-6163",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "34f5-253d-3136-4558",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Impulsor",
+        "id": "9148-8f1d-29fd-5a61",
+        "hidden": false,
+        "import": true,
+        "targetId": "b64b-8576-58c0-b48a",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Dedicated Transport",
+            "id": "fb68-9126-96e7-e653",
+            "hidden": false,
+            "targetId": "ba2d-b54a-608e-f5d1",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "fe50-9575-9fdf-68ca",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inceptor Squad",
+        "id": "8466-1931-2126-7416",
+        "hidden": false,
+        "import": true,
+        "targetId": "580e-c59e-326e-abd4",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "ae5e-6f56-c529-5c32",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "2882-85c8-0075-c0b1",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Incursor Squad",
+        "id": "c8f0-2c76-531d-52c9",
+        "hidden": false,
+        "import": true,
+        "targetId": "10af-bd76-315d-baf3",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Troops",
+            "id": "1df7-97ec-d361-300f",
+            "hidden": false,
+            "targetId": "eb75-d18d-dcd3-4ee8",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "5d67-2dcd-1e66-96f4",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Infiltrator Squad",
+        "id": "f131-42ad-786d-7168",
+        "hidden": false,
+        "import": true,
+        "targetId": "c8d1-f0af-a0b8-75c6",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Troops",
+            "id": "b939-72b4-7b2e-715d",
+            "hidden": false,
+            "targetId": "eb75-d18d-dcd3-4ee8",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "f04b-5eef-02c0-2552",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Invader ATV",
+        "id": "ae02-4566-c6c9-3b97",
+        "hidden": false,
+        "import": true,
+        "targetId": "1709-29f5-21cb-f229",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "16fa-5da5-36b7-f095",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "798a-e71b-ecf5-14cd",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Invictor Tactical Warsuit",
+        "id": "9010-18f9-9d26-2cc8",
+        "hidden": false,
+        "import": true,
+        "targetId": "22bc-9a43-d84d-b9cc",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "e577-3b61-6af0-a6fb",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "498c-b6a2-151e-26da",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "da69-58f7-8176-ffbf",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "b72a-f77a-203f-a2b0",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Javelin Attack Speeder",
+        "id": "533e-55da-dc11-1de6",
+        "hidden": false,
+        "import": true,
+        "targetId": "3a46-631a-4637-1a1c",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "ac65-5962-5fad-5f41",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "76f5-acbe-6ba4-c76f",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kratos Super Heavy Tank",
+        "id": "4aaf-7c5a-f414-9e76",
+        "hidden": false,
+        "import": true,
+        "targetId": "3fd6-ca9f-e136-e607",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "dca0-c246-4527-ad60",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "5cbf-c488-a6fa-3514",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Land Raider",
+        "id": "a3eb-81ee-6511-1095",
+        "hidden": false,
+        "import": true,
+        "targetId": "5506-8c56-4bfe-25a5",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "265e-8bf4-e83d-6088",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "6294-042b-5c96-442c",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Land Raider Crusader",
+        "id": "627e-7691-f730-5fdf",
+        "hidden": false,
+        "import": true,
+        "targetId": "f821-ded4-3562-d990",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "7b40-0117-8877-07d4",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "a824-839d-b865-e049",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Land Raider Redeemer",
+        "id": "e052-0fbd-755f-6423",
+        "hidden": false,
+        "import": true,
+        "targetId": "0789-64d4-19e4-5e13",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "6c0d-3722-4b05-f9ad",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "cd4a-7685-93fe-d059",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Land Speeder",
+        "id": "cf92-8ac9-3195-a079",
+        "hidden": false,
+        "import": true,
+        "targetId": "6dc7-fb2a-ba2c-41f4",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "1128-49ed-5e13-6029",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "cf7a-060f-cf03-716f",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Land Speeder Storm",
+        "id": "8112-479b-55f6-7ce7",
+        "hidden": false,
+        "import": true,
+        "targetId": "78e8-631e-95f3-0b6d",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Dedicated Transport",
+            "id": "39db-78e4-587f-c978",
+            "hidden": false,
+            "targetId": "ba2d-b54a-608e-f5d1",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "aa23-9d48-16ed-960d",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Leviathan Dreadnought",
+        "id": "770a-45cd-73b7-593c",
+        "hidden": false,
+        "import": true,
+        "targetId": "c4d2-b9d9-7975-8680",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "72f0-3fb4-0ec7-43ad",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "abff-275a-f2a6-7cd4",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "b72a-f77a-203f-a2b0",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lias Issodon",
+        "id": "ee1b-f7fb-962f-1050",
+        "hidden": false,
+        "import": true,
+        "targetId": "8705-716b-f7d4-83e5",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "34d0-5b7f-9e59-1244",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "275b-3db6-c92c-8a12",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "2732-e701-ee87-93db",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-8d63-cbec-fd51",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "352e-873a-93fa-2343",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "8a77-a742-f9e7-6088",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "73d4-bb7e-7a42-6f53",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5a83-e095-dc08-34b5",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b028-d6d1-2089-b866",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lieutenant",
+        "id": "d0fe-ae03-2d48-6681",
+        "hidden": false,
+        "import": true,
+        "targetId": "3559-49e8-ee02-bb43",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "HQ",
+            "id": "f069-bb65-a49c-4a0b",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "a2ce-a063-09dc-b9be",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chaplain",
+        "id": "d7da-ccf2-474d-f1f0",
+        "hidden": false,
+        "import": true,
+        "targetId": "2698-6e92-0365-ddb1",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Support",
+            "id": "39b2-515c-5e78-8871",
+            "hidden": false,
+            "targetId": "9d1b-9a9f-8e2d-4197",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "8a16-c30d-f4c3-a7e2",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Librarian",
+        "id": "49f4-7683-351c-cbb3",
+        "hidden": false,
+        "import": true,
+        "targetId": "fecd-c49f-7f75-b585",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Support",
+            "id": "8a62-6820-5ed5-e809",
+            "hidden": false,
+            "targetId": "9d1b-9a9f-8e2d-4197",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "f0df-76b4-94eb-99d6",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Techmarine",
+        "id": "5190-c7aa-9bea-edb8",
+        "hidden": false,
+        "import": true,
+        "targetId": "59cd-ca4d-c55b-14cb",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Support",
+            "id": "9a6f-a779-fbd3-40a1",
+            "hidden": false,
+            "targetId": "9d1b-9a9f-8e2d-4197",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "e4ab-50ab-28d5-9fd6",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Apothecary",
+        "id": "3d74-9181-f6f7-579c",
+        "hidden": false,
+        "import": true,
+        "targetId": "df54-5c0e-56fc-3ec4",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Support",
+            "id": "3127-a2ff-3fb7-297c",
+            "hidden": false,
+            "targetId": "9d1b-9a9f-8e2d-4197",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "5003-6c0b-5486-60f4",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mastodon",
+        "id": "c5a4-4dbc-24e2-012a",
+        "hidden": false,
+        "import": true,
+        "targetId": "6dcb-3e9d-6022-bf55",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "a8a1-6dc0-f12f-7b60",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "098e-7572-7d96-7a9e",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pedro Kantor",
+        "id": "8717-45d3-b082-d460",
+        "hidden": false,
+        "import": true,
+        "targetId": "7f41-6098-ef77-3b0a",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "bed9-a929-aeea-16db",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "9fdd-5dac-191a-db4a",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "a6a4-e7e3-c9a4-6ae7",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-8d63-cbec-fd51",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "352e-873a-93fa-2343",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "73d4-bb7e-7a42-6f53",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5a83-e095-dc08-34b5",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "aeef-e0b3-5d5c-486c",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b028-d6d1-2089-b866",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Predator MBT",
+        "id": "e81a-ad70-49bc-e578",
+        "hidden": false,
+        "import": true,
+        "targetId": "80c8-bb81-b2d0-3323",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "daa1-1bda-870c-5faf",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "fb1a-772f-7ea3-c00a",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "25ea-a802-f14c-23a7",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "deaa-e093-5dd9-128c",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Razorback IFV",
+        "id": "bd8c-f387-ed81-976f",
+        "hidden": false,
+        "import": true,
+        "targetId": "e6f1-0c7f-16ee-cbd7",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Dedicated Transport",
+            "id": "635d-871c-3b11-a2a0",
+            "hidden": false,
+            "targetId": "ba2d-b54a-608e-f5d1",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "3896-d776-92a1-54e2",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Redemptor Dreadnought",
+        "id": "0301-358a-ba05-d51d",
+        "hidden": false,
+        "import": true,
+        "targetId": "da2f-3969-635f-8293",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "786e-f887-94d6-3ec9",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "9f6a-ccc2-b29a-aca8",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "b72a-f77a-203f-a2b0",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Reiver Squad",
+        "id": "a14d-655d-9559-8968",
+        "hidden": false,
+        "import": true,
+        "targetId": "6527-213b-8316-4c31",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "ac24-7e1f-805a-7fce",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "95b5-70bf-d626-ac91",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Relic Terminators",
+        "id": "066a-55b4-69de-feb7",
+        "hidden": false,
+        "import": true,
+        "targetId": "4194-aa73-bf7b-4cd1",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "2d29-85e1-2672-4aa3",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "9521-5c27-a0f6-ec28",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "11bd-f516-84b6-a700",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Repulsor Executioner",
+        "id": "8f63-608f-25bd-a6fd",
+        "hidden": false,
+        "import": true,
+        "targetId": "3d46-71de-55f6-a617",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "0e85-24b6-86ad-5f74",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "db3f-cd2d-5c5e-99ea",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Repulsor HIFV",
+        "id": "fd9e-6ac5-00f5-7e1b",
+        "hidden": false,
+        "import": true,
+        "targetId": "f249-46f7-bcff-69c6",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "16b2-2459-b7ce-782d",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "8e39-2a52-c7c3-5eb7",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rhino APC",
+        "id": "5b7d-9e7c-6611-1775",
+        "hidden": false,
+        "import": true,
+        "targetId": "df21-2caf-17c4-e3b4",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Dedicated Transport",
+            "id": "ab2d-80b3-7f57-7bc4",
+            "hidden": false,
+            "targetId": "ba2d-b54a-608e-f5d1",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "6a7e-b229-19c6-e5d7",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sabre Strike Tank",
+        "id": "29fd-4f26-c08a-b754",
+        "hidden": false,
+        "import": true,
+        "targetId": "9276-f2ba-88fd-2f6b",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "a6c4-310b-ebe1-2387",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "4399-263a-f509-5402",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scout Bike Squad",
+        "id": "831b-58e1-992b-1a6a",
+        "hidden": false,
+        "import": true,
+        "targetId": "6b7f-dc11-df40-7e42",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "5643-fe23-dd21-d194",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "eb3e-3a10-ce13-454f",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scouts",
+        "id": "e2e7-c1b8-fe4b-9e39",
+        "hidden": false,
+        "import": true,
+        "targetId": "50aa-d21d-9ff0-78f7",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "a096-d569-7d2e-e287",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "056f-efe1-be61-4cc6",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sevrin Loth",
+        "id": "605c-a60c-e024-4223",
+        "hidden": false,
+        "import": true,
+        "targetId": "162e-0b3a-154a-169d",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "5ac0-45d3-5404-a1c1",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "9489-6283-fe47-b53b",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "692f-76ed-baae-b2b5",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-8d63-cbec-fd51",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "352e-873a-93fa-2343",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "8a77-a742-f9e7-6088",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "73d4-bb7e-7a42-6f53",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5a83-e095-dc08-34b5",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "aeef-e0b3-5d5c-486c",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sicaran Heavy Tank",
+        "id": "fd83-bb4a-00c7-1ed7",
+        "hidden": false,
+        "import": true,
+        "targetId": "3b6f-a686-d2b0-e753",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "fd67-0e08-b259-ee2d",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "297f-7361-b276-1763",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Captain",
+        "id": "f1de-c95d-0a02-9b6f",
+        "hidden": false,
+        "import": true,
+        "targetId": "da5e-bfd7-5a5f-13f9",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "HQ",
+            "id": "3f02-f2b6-3a2e-198b",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "f796-32ee-81cd-013d",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          },
+          {
+            "name": "Captain",
+            "id": "09b4-156e-0bd1-f85a",
+            "hidden": false,
+            "targetId": "8ca2-2e39-e780-d52d",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Space Marine Command Squad",
+        "id": "b5df-22de-30bf-2e8d",
+        "hidden": false,
+        "import": true,
+        "targetId": "a70a-6497-ddfd-605e",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "HQ",
+            "id": "137b-df29-b7e2-99d7",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "3e2b-53dc-8ebd-fa21",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spartan Assault Tank",
+        "id": "96f2-8bde-061b-10e5",
+        "hidden": false,
+        "import": true,
+        "targetId": "7f56-f135-600b-faf1",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "4088-7a70-0301-1730",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "d612-3021-9dc1-4fe2",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stalker AA Tank",
+        "id": "eb87-01a1-f4f6-7435",
+        "hidden": false,
+        "import": true,
+        "targetId": "e95d-3dfc-4daf-697c",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "6f11-2833-47d0-da10",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "9042-bdf4-2b6a-8bd8",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "25ea-a802-f14c-23a7",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "deaa-e093-5dd9-128c",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Storm Eagle Gunship",
+        "id": "52e8-15c6-89e7-7015",
+        "hidden": false,
+        "import": true,
+        "targetId": "cc0f-2a2c-1420-3816",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "5108-1448-1bb5-09b0",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "b515-b419-2dc1-0252",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Storm Speeder",
+        "id": "d663-b3ee-8748-5eb4",
+        "hidden": false,
+        "import": true,
+        "targetId": "e0bc-9b39-fb1e-d0ad",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "0d77-26c7-42b3-8bb9",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "1234-19b6-1142-f1f6",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stormhawk Interceptor",
+        "id": "1b1a-097a-2398-81eb",
+        "hidden": false,
+        "import": true,
+        "targetId": "3e11-a860-4403-ff5c",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "c302-21d2-3d84-4e33",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "7e1d-d1a9-2bd3-94d9",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stormraven Gunship",
+        "id": "5825-b45b-b05f-5608",
+        "hidden": false,
+        "import": true,
+        "targetId": "f1c2-e077-6279-df80",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "b71d-e1ae-f2e5-46d3",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "4fac-89bd-48cd-67f0",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stormtalon Gunship",
+        "id": "819f-47cf-b844-d5ee",
+        "hidden": false,
+        "import": true,
+        "targetId": "3887-de49-b9a2-d713",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "5318-2fdd-fdb8-c20d",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "52aa-87f2-d4cc-1bce",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Suppressor Squad",
+        "id": "4714-93eb-f169-4868",
+        "hidden": false,
+        "import": true,
+        "targetId": "203e-482a-fb88-7a89",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Fast Attack",
+            "id": "8c83-d435-56c1-17f0",
+            "hidden": false,
+            "targetId": "e16c-39a9-b051-4972",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "971a-46a0-3f3a-1504",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Tactical Squad",
+        "id": "a9cb-c625-8371-0c8c",
+        "hidden": false,
+        "import": true,
+        "targetId": "a5da-ef76-96b6-b6e6",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Troops",
+            "id": "94c6-f3e0-7888-208e",
+            "hidden": false,
+            "targetId": "eb75-d18d-dcd3-4ee8",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "4a53-de0e-9317-d5ce",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Intercessor Squad",
+        "id": "d7fa-ea80-b7f5-5f36",
+        "hidden": false,
+        "import": true,
+        "targetId": "b02a-df66-b0a1-4c3e",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Troops",
+            "id": "07b2-e8c4-76f4-3c3a",
+            "hidden": false,
+            "targetId": "eb75-d18d-dcd3-4ee8",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "c982-a79a-fa05-de34",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heavy Intercessor Squad",
+        "id": "ba83-968a-e7d7-e9c7",
+        "hidden": false,
+        "import": true,
+        "targetId": "2150-8511-b779-9998",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Troops",
+            "id": "5d71-8992-d34d-a922",
+            "hidden": false,
+            "targetId": "eb75-d18d-dcd3-4ee8",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "d00a-d5b7-ed44-66dc",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tactical Terminators",
+        "id": "0b2b-9f19-c725-ae13",
+        "hidden": false,
+        "import": true,
+        "targetId": "be0a-c765-b04b-6af9",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "46ec-22ef-ea90-9af2",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "c804-9a44-d5cb-7d45",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "11bd-f516-84b6-a700",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thunderhawk Gunship",
+        "id": "4807-1e12-e02e-166c",
+        "hidden": false,
+        "import": true,
+        "targetId": "05d8-fb44-2864-efa6",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "0b23-a5e2-1956-43da",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "bf98-f785-f020-5468",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tyberos, The Red Wake",
+        "id": "a0ac-9be2-73ef-1c26",
+        "hidden": false,
+        "import": true,
+        "targetId": "b378-3b5f-66fb-4b8a",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Epic Hero",
+            "id": "8e0c-d0f4-df7c-6ca2",
+            "hidden": false,
+            "targetId": "61c7-8cd3-c16c-d860",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "8b96-791e-71b4-c297",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          },
+          {
+            "name": "HQ",
+            "id": "994d-b819-058a-3390",
+            "hidden": false,
+            "targetId": "ab52-9756-be22-17cd",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "7d47-8d63-cbec-fd51",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "8a77-a742-f9e7-6088",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "73d4-bb7e-7a42-6f53",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "5a83-e095-dc08-34b5",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "aeef-e0b3-5d5c-486c",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "roster",
+                "childId": "b028-d6d1-2089-b866",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Typhon Siege Tank",
+        "id": "ea95-0c2b-e318-f8af",
+        "hidden": false,
+        "import": true,
+        "targetId": "9ae8-ff90-3175-060d",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "5f46-aab3-da9b-a61f",
+            "hidden": false,
+            "targetId": "7504-4272-7d72-ae69",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "262d-3243-c3f5-b089",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Veteran Squad",
+        "id": "50fa-dcd2-8e3e-7f74",
+        "hidden": false,
+        "import": true,
+        "targetId": "2476-2261-8340-eedd",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "9ff7-2168-ce21-a5d8",
+            "hidden": false,
+            "targetId": "25ea-a802-f14c-23a7",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "5de0-3385-f973-f25f",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "constraints": [
+          {
+            "id": "813c-25ee-db35-c260",
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildSelections": true,
+            "type": "min",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set-primary",
+            "field": "category",
+            "value": "eb75-d18d-dcd3-4ee8",
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "11bd-f516-84b6-a700",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "813c-25ee-db35-c260",
+            "value": 2,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "11bd-f516-84b6-a700",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vindicator Laser Destroyer",
+        "id": "d5f9-354b-8412-bd48",
+        "hidden": false,
+        "import": true,
+        "targetId": "0ea7-d624-78a6-c3cc",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "96a4-b12f-0fc9-6b7e",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "0878-88a4-b59b-7d77",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vindicator Siege Tank",
+        "id": "f725-892b-a68f-cfee",
+        "hidden": false,
+        "import": true,
+        "targetId": "53fe-91d1-02ac-0934",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "03f7-6718-884a-e822",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "74ba-3848-c275-a718",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Weapon Support Squad",
+        "id": "1fee-dcfa-40e5-de8e",
+        "hidden": false,
+        "import": true,
+        "targetId": "e2e2-eec2-d78a-77b2",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "3b8b-f49c-9a6a-420a",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "c2ac-fff2-ca11-b34f",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Whirlwind Artillery Tank",
+        "id": "2994-f3e6-711d-6267",
+        "hidden": false,
+        "import": true,
+        "targetId": "7ec6-5fef-e7f4-b332",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Heavy Support",
+            "id": "3b9a-7a76-0eae-4235",
+            "hidden": false,
+            "targetId": "da69-58f7-8176-ffbf",
+            "primary": true
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "b9da-ce50-7a7e-9fea",
+            "hidden": false,
+            "targetId": "bc23-3fe1-7b72-15cc",
+            "primary": false
+          }
+        ],
+        "modifiers": [
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "2691-6c7e-39e1-f633",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "f35a-3461-d200-1b5b",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "field": "hidden",
+            "value": true,
+            "conditions": [
+              {
+                "field": "selections",
+                "scope": "force",
+                "childId": "5b70-90cc-addf-3e3d",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "greaterThan",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Drop Pod Assault",
+        "id": "f9a8-2b10-8c7b-eafe",
+        "hidden": false,
+        "import": true,
+        "targetId": "2691-6c7e-39e1-f633",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Rite of War",
+            "id": "a1c6-af65-3249-1316",
+            "hidden": false,
+            "targetId": "b494-2527-14e0-c820",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "name": "Armoured Support",
+        "id": "23fc-d28d-dd60-bb2a",
+        "hidden": false,
+        "import": true,
+        "targetId": "deaa-e093-5dd9-128c",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Rite of War",
+            "id": "3a54-9a26-eb2c-922d",
+            "hidden": false,
+            "targetId": "b494-2527-14e0-c820",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "name": "Mechanised Assault",
+        "id": "fc4f-4fe5-5b3d-46b2",
+        "hidden": false,
+        "import": true,
+        "targetId": "b72a-f77a-203f-a2b0",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Rite of War",
+            "id": "37b8-3425-d538-bca6",
+            "hidden": false,
+            "targetId": "b494-2527-14e0-c820",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "name": "Vanguard Support",
+        "id": "ef90-f18f-a87f-7418",
+        "hidden": false,
+        "import": true,
+        "targetId": "f35a-3461-d200-1b5b",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Rite of War",
+            "id": "e38f-228d-e219-d504",
+            "hidden": false,
+            "targetId": "b494-2527-14e0-c820",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "name": "Pride of the Chapter",
+        "id": "bbad-1e59-7748-f01a",
+        "hidden": false,
+        "import": true,
+        "targetId": "11bd-f516-84b6-a700",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Rite of War",
+            "id": "cf54-3434-3240-842e",
+            "hidden": false,
+            "targetId": "b494-2527-14e0-c820",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "name": "Grey Shields",
+        "id": "4d15-7173-a48b-7e32",
+        "hidden": false,
+        "import": true,
+        "targetId": "5b70-90cc-addf-3e3d",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Rite of War",
+            "id": "17ea-f765-dd9e-a48c",
+            "hidden": false,
+            "targetId": "b494-2527-14e0-c820",
+            "primary": true
+          }
+        ]
+      }
+    ]
+  }
+}
