@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Drukhari",
     "id": "f168-34a3-ae73-a905",
-    "revision": 39,
+    "revision": 40,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 41,
@@ -1841,7 +1841,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A tight fitting and flexible with one armoured side based on the wearers fighting posture. It confers a 6+ armour save. The equipped model has a 4+ Invulnerable save in the Combat Phase."
+                    "$text": "A tight fitting and flexible suit with one armoured side based on the wearer's fighting posture. It confers the armour save in the model's stat line. The equipped model has a 4+ Invulnerable save in the Combat Phase."
                   }
                 ]
               },
@@ -1869,7 +1869,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with a Skyboard increase their Movement (M) characteristic to 12\". In addition, the model gains the Hammer of Wrath (1), Fly and Deep Strike special rules. Sky Boards are equipped with Splinter Pods."
+                    "$text": "A model equipped with a Skyboard has an increased Movement (M) characteristic, already included in its stat line. In addition, the model gains the Hammer of Wrath (1), Fly and Deep Strike special rules. Sky Boards are equipped with Splinter Pods."
                   }
                 ]
               },
@@ -2276,7 +2276,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with a Skyboard increase their Movement (M) characteristic to 12\". In addition, the model gains the Hammer of Wrath (1), Fly and Deep Strike special rules. Sky Boards are equipped with Splinter Pods."
+                    "$text": "A model equipped with a Skyboard has an increased Movement (M) characteristic, already included in its stat line. In addition, the model gains the Hammer of Wrath (1), Fly and Deep Strike special rules. Sky Boards are equipped with Splinter Pods."
                   }
                 ]
               },
@@ -2290,7 +2290,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A light body suit with segmented plates and barbs. It confers a 5+ Armour save."
+                    "$text": "A light body suit with segmented plates and barbs. It confers the armour save in the model's stat line."
                   }
                 ]
               }
@@ -2695,7 +2695,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A tight fitting and flexible with one armoured side based on the wearers fighting posture. It confers a 6+ armour save. The equipped model has a 4+ Invulnerable save in the Combat Phase."
+                    "$text": "A tight fitting and flexible suit with one armoured side based on the wearer's fighting posture. It confers the armour save in the model's stat line. The equipped model has a 4+ Invulnerable save in the Combat Phase."
                   }
                 ]
               }
@@ -3094,7 +3094,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A tight fitting and flexible with one armoured side based on the wearers fighting posture. It confers a 6+ armour save. The equipped model has a 4+ Invulnerable save in the Combat Phase."
+                    "$text": "A tight fitting and flexible suit with one armoured side based on the wearer's fighting posture. It confers the armour save in the model's stat line. The equipped model has a 4+ Invulnerable save in the Combat Phase."
                   }
                 ]
               }
@@ -4226,7 +4226,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear has a 4+ Armour save."
+                    "$text": "A model with this wargear has a 5+ Armour save."
                   }
                 ]
               }
@@ -4462,7 +4462,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A light body suit with segmented plates and barbs. It confers a 5+ Armour save."
+                    "$text": "A light body suit with segmented plates and barbs. It confers the armour save in the model's stat line."
                   }
                 ]
               }
@@ -4642,7 +4642,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A light body suit with segmented plates and barbs. It confers a 5+ Armour save."
+                    "$text": "A light body suit with segmented plates and barbs. It confers the armour save in the model's stat line."
                   }
                 ]
               }
@@ -6131,7 +6131,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "This heavy traditional Warsuit is fitted with various interlocking plates. This confers a 3+ save."
+                    "$text": "This heavy traditional Warsuit is fitted with various interlocking plates. It confers the armour save in the model's stat line."
                   }
                 ]
               }
@@ -9480,7 +9480,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A tight fitting and flexible with one armoured side based on the wearers fighting posture. It confers a 6+ armour save. The equipped model has a 4+ Invulnerable save in the Combat Phase."
+                    "$text": "A tight fitting and flexible suit with one armoured side based on the wearer's fighting posture. It confers the armour save in the model's stat line. The equipped model has a 4+ Invulnerable save in the Combat Phase."
                   }
                 ]
               },
@@ -9494,7 +9494,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with a Skyboard increase their Movement (M) characteristic to 12\". In addition, the model gains the Hammer of Wrath (1), Fly and Deep Strike special rules. Sky Boards are equipped with Splinter Pods."
+                    "$text": "A model equipped with a Skyboard has an increased Movement (M) characteristic, already included in its stat line. In addition, the model gains the Hammer of Wrath (1), Fly and Deep Strike special rules. Sky Boards are equipped with Splinter Pods."
                   }
                 ]
               }
@@ -9717,7 +9717,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A tight fitting and flexible with one armoured side based on the wearers fighting posture. It confers a 6+ armour save. The equipped model has a 4+ Invulnerable save in the Combat Phase."
+                    "$text": "A tight fitting and flexible suit with one armoured side based on the wearer's fighting posture. It confers the armour save in the model's stat line. The equipped model has a 4+ Invulnerable save in the Combat Phase."
                   }
                 ]
               },
@@ -9731,7 +9731,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with a Skyboard increase their Movement (M) characteristic to 12\". In addition, the model gains the Hammer of Wrath (1), Fly and Deep Strike special rules. Sky Boards are equipped with Splinter Pods."
+                    "$text": "A model equipped with a Skyboard has an increased Movement (M) characteristic, already included in its stat line. In addition, the model gains the Hammer of Wrath (1), Fly and Deep Strike special rules. Sky Boards are equipped with Splinter Pods."
                   }
                 ]
               }
@@ -10341,7 +10341,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "This heavy traditional Warsuit is fitted with various interlocking plates. This confers a 3+ save."
+                    "$text": "This heavy traditional Warsuit is fitted with various interlocking plates. It confers the armour save in the model's stat line."
                   }
                 ]
               }
@@ -12728,7 +12728,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A light body suit with segmented plates and barbs. It confers a 5+ Armour save."
+                    "$text": "A light body suit with segmented plates and barbs. It confers the armour save in the model's stat line."
                   }
                 ]
               }
@@ -13134,7 +13134,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A light body suit with segmented plates and barbs. It confers a 5+ Armour save."
+                    "$text": "A light body suit with segmented plates and barbs. It confers the armour save in the model's stat line."
                   }
                 ]
               }
@@ -15284,7 +15284,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A light body suit with segmented plates and barbs. It confers a 5+ Armour save."
+                    "$text": "A light body suit with segmented plates and barbs. It confers the armour save in the model's stat line."
                   }
                 ]
               },
@@ -15729,7 +15729,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A tight fitting and flexible with one armoured side based on the wearers fighting posture. It confers a 6+ armour save. The equipped model has a 4+ Invulnerable save in the Combat Phase."
+                    "$text": "A tight fitting and flexible suit with one armoured side based on the wearer's fighting posture. It confers the armour save in the model's stat line. The equipped model has a 4+ Invulnerable save in the Combat Phase."
                   }
                 ]
               }
@@ -22203,7 +22203,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A tight fitting and flexible with one armoured side based on the wearers fighting posture. It confers a 6+ armour save. The equipped model has a 4+ Invulnerable save in the Combat Phase."
+                    "$text": "A tight fitting and flexible suit with one armoured side based on the wearer's fighting posture. It confers the armour save in the model's stat line. The equipped model has a 4+ Invulnerable save in the Combat Phase."
                   }
                 ]
               }
@@ -23152,7 +23152,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A tight fitting and flexible with one armoured side based on the wearers fighting posture. It confers a 6+ armour save. The equipped model has a 4+ Invulnerable save in the Combat Phase."
+                    "$text": "A tight fitting and flexible suit with one armoured side based on the wearer's fighting posture. It confers the armour save in the model's stat line. The equipped model has a 4+ Invulnerable save in the Combat Phase."
                   }
                 ]
               }
@@ -31819,7 +31819,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A tight fitting and flexible with one armoured side based on the wearers fighting posture. It confers a 6+ armour save. The equipped model has a 4+ Invulnerable save in the Combat Phase."
+                    "$text": "A tight fitting and flexible suit with one armoured side based on the wearer's fighting posture. It confers the armour save in the model's stat line. The equipped model has a 4+ Invulnerable save in the Combat Phase."
                   }
                 ]
               }
@@ -32237,7 +32237,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A tight fitting and flexible with one armoured side based on the wearers fighting posture. It confers a 6+ armour save. The equipped model has a 4+ Invulnerable save in the Combat Phase."
+                    "$text": "A tight fitting and flexible suit with one armoured side based on the wearer's fighting posture. It confers the armour save in the model's stat line. The equipped model has a 4+ Invulnerable save in the Combat Phase."
                   }
                 ]
               }
