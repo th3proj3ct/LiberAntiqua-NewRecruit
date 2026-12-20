@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Drukhari",
     "id": "f168-34a3-ae73-a905",
-    "revision": 34,
+    "revision": 36,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 41,
@@ -708,7 +708,7 @@
                       {
                         "name": "Points",
                         "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 5
+                        "value": 15
                       }
                     ]
                   }
@@ -3306,12 +3306,12 @@
                 "defaultSelectionEntryId": "0e6b-5386-4fae-c734"
               },
               {
-                "name": "The Syren may take a Phantasm Grenade (+5pts)",
-                "id": "f27c-89c1-d8b3-e70e",
+                "name": "The Syren may take a Phantasm Grenade Launcher (+15pts)",
+                "id": "de10-ee7d-34a0-7d07",
                 "hidden": false,
                 "constraints": [
                   {
-                    "id": "c096-f5de-52e4-9811",
+                    "id": "4ff8-4791-1830-43f8",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -3320,7 +3320,7 @@
                     "value": 0
                   },
                   {
-                    "id": "60f2-bd15-7664-31bc",
+                    "id": "b091-701d-1483-fb48",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -3329,7 +3329,7 @@
                     "value": 1
                   },
                   {
-                    "id": "e558-4e13-facd-788f",
+                    "id": "b26f-57cc-af54-9378",
                     "field": "selections",
                     "scope": "unit",
                     "shared": true,
@@ -3341,7 +3341,7 @@
                 "entryLinks": [
                   {
                     "name": "Phantasm Grenade Launcher",
-                    "id": "600f-5e89-8c6f-17d2",
+                    "id": "368c-074f-47e2-9ddc",
                     "hidden": false,
                     "import": true,
                     "targetId": "e252-d845-5719-9108",
@@ -3350,7 +3350,7 @@
                       {
                         "name": "Points",
                         "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 5
+                        "value": 15
                       }
                     ]
                   }
@@ -8916,12 +8916,12 @@
                 ]
               },
               {
-                "name": "The Acothyst may take a Phantasm Grenade (+5pts)",
-                "id": "71fa-759a-9a2c-b77e",
+                "name": "The Acothyst may take a Phantasm Grenade Launcher (+15pts)",
+                "id": "ba47-f42c-87b3-92cc",
                 "hidden": false,
                 "constraints": [
                   {
-                    "id": "c13e-0d8d-bcb9-1088",
+                    "id": "7bcc-2e9d-ce9e-844f",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -8930,7 +8930,7 @@
                     "value": 0
                   },
                   {
-                    "id": "c3cc-524c-4298-b70b",
+                    "id": "c25d-fbea-1438-f29c",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -8939,7 +8939,7 @@
                     "value": 1
                   },
                   {
-                    "id": "e580-be48-8637-20bf",
+                    "id": "55ba-df93-2b10-6cb1",
                     "field": "selections",
                     "scope": "unit",
                     "shared": true,
@@ -8951,7 +8951,7 @@
                 "entryLinks": [
                   {
                     "name": "Phantasm Grenade Launcher",
-                    "id": "c19c-da65-1bfd-dce8",
+                    "id": "ea8a-6eed-a536-9b7e",
                     "hidden": false,
                     "import": true,
                     "targetId": "e252-d845-5719-9108",
@@ -8960,7 +8960,7 @@
                       {
                         "name": "Points",
                         "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 5
+                        "value": 15
                       }
                     ]
                   }
@@ -11791,12 +11791,12 @@
                 "defaultSelectionEntryId": "7f5f-c0f5-3b92-418f"
               },
               {
-                "name": "The Dracon may take a Phantasm Grenade (+5pts)",
-                "id": "3346-2797-0f01-9894",
+                "name": "The Dracon may take a Phantasm Grenade Launcher (+15pts)",
+                "id": "983e-198f-bd92-b4ba",
                 "hidden": false,
                 "constraints": [
                   {
-                    "id": "1122-b560-c37d-e532",
+                    "id": "51d8-6c41-9afb-e070",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -11805,7 +11805,7 @@
                     "value": 0
                   },
                   {
-                    "id": "1733-142b-92a0-269a",
+                    "id": "be82-a7d4-81ff-f49b",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -11814,7 +11814,7 @@
                     "value": 1
                   },
                   {
-                    "id": "b4e7-794c-f014-1ec3",
+                    "id": "8a78-a88f-2a6b-b0da",
                     "field": "selections",
                     "scope": "unit",
                     "shared": true,
@@ -11826,7 +11826,7 @@
                 "entryLinks": [
                   {
                     "name": "Phantasm Grenade Launcher",
-                    "id": "d5db-ce28-03d3-f0b8",
+                    "id": "ee55-935c-af12-c0f8",
                     "hidden": false,
                     "import": true,
                     "targetId": "e252-d845-5719-9108",
@@ -11835,7 +11835,7 @@
                       {
                         "name": "Points",
                         "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 5
+                        "value": 15
                       }
                     ]
                   }
@@ -12437,12 +12437,12 @@
                 "defaultSelectionEntryId": "b698-d8c0-3e4a-3b20"
               },
               {
-                "name": "The Dracon may take a Phantasm Grenade (+5pts)",
-                "id": "fed1-bde0-2235-1891",
+                "name": "The Dracon may take a Phantasm Grenade Launcher (+15pts)",
+                "id": "c38a-2dfb-7656-c8b5",
                 "hidden": false,
                 "constraints": [
                   {
-                    "id": "7c37-4bce-b8dc-5c6c",
+                    "id": "efa9-2b79-a320-1ab0",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -12451,7 +12451,7 @@
                     "value": 0
                   },
                   {
-                    "id": "8e33-919f-2391-3270",
+                    "id": "a1a9-23ec-7c61-0c56",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -12460,7 +12460,7 @@
                     "value": 1
                   },
                   {
-                    "id": "c3d7-509c-4ee9-9f53",
+                    "id": "7702-dc44-76bb-bc04",
                     "field": "selections",
                     "scope": "unit",
                     "shared": true,
@@ -12472,7 +12472,7 @@
                 "entryLinks": [
                   {
                     "name": "Phantasm Grenade Launcher",
-                    "id": "7f36-6b16-ccca-c03f",
+                    "id": "c4f1-27fd-c35e-1477",
                     "hidden": false,
                     "import": true,
                     "targetId": "e252-d845-5719-9108",
@@ -12481,7 +12481,7 @@
                       {
                         "name": "Points",
                         "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 5
+                        "value": 15
                       }
                     ]
                   }
@@ -13389,12 +13389,12 @@
                 "defaultSelectionEntryId": "9104-637d-a9f0-85be"
               },
               {
-                "name": "The Sybarite may take a Phantasm Grenade (+5pts)",
-                "id": "77e8-595a-2138-e8fe",
+                "name": "The Sybarite may take a Phantasm Grenade Launcher (+15pts)",
+                "id": "1b4f-ca39-b41b-13aa",
                 "hidden": false,
                 "constraints": [
                   {
-                    "id": "b880-2113-5d9a-729f",
+                    "id": "a298-6f38-7d53-f3a4",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -13403,7 +13403,7 @@
                     "value": 0
                   },
                   {
-                    "id": "e92b-4eef-7593-e1af",
+                    "id": "79f4-b43b-505a-a97e",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -13412,7 +13412,7 @@
                     "value": 1
                   },
                   {
-                    "id": "71a6-62c0-49f2-d5eb",
+                    "id": "604d-0444-9e74-2b78",
                     "field": "selections",
                     "scope": "unit",
                     "shared": true,
@@ -13424,7 +13424,7 @@
                 "entryLinks": [
                   {
                     "name": "Phantasm Grenade Launcher",
-                    "id": "f476-0d1f-2ba6-ecf2",
+                    "id": "b0a3-7dce-60aa-234d",
                     "hidden": false,
                     "import": true,
                     "targetId": "e252-d845-5719-9108",
@@ -13433,7 +13433,7 @@
                       {
                         "name": "Points",
                         "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 5
+                        "value": 15
                       }
                     ]
                   }
@@ -16893,7 +16893,7 @@
                       {
                         "name": "Points",
                         "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 1
+                        "value": 15
                       }
                     ]
                   }
@@ -21584,12 +21584,12 @@
                 ]
               },
               {
-                "name": "The Solarite may take a Phantasm Grenade (+5pts)",
-                "id": "21bd-a63e-8f95-ecc9",
+                "name": "The Solarite may take a Phantasm Grenade Launcher (+15pts)",
+                "id": "4ec4-d103-f2b5-f905",
                 "hidden": false,
                 "constraints": [
                   {
-                    "id": "a08c-cbd0-09a9-2b53",
+                    "id": "7b55-c078-8fad-43db",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -21598,7 +21598,7 @@
                     "value": 0
                   },
                   {
-                    "id": "19a7-c9fa-9b8b-c26e",
+                    "id": "c67d-d3c0-0170-bb81",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -21610,7 +21610,7 @@
                 "entryLinks": [
                   {
                     "name": "Phantasm Grenade Launcher",
-                    "id": "7d25-cc96-a8fa-cec5",
+                    "id": "49c0-a15b-fbe5-916f",
                     "hidden": false,
                     "import": true,
                     "targetId": "e252-d845-5719-9108",
@@ -21619,7 +21619,7 @@
                       {
                         "name": "Points",
                         "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 5
+                        "value": 15
                       }
                     ]
                   }
@@ -22017,12 +22017,12 @@
                 ]
               },
               {
-                "name": "The Solarite may take a Phantasm Grenade (+5pts)",
-                "id": "befb-a5ae-7167-73e1",
+                "name": "The Solarite may take a Phantasm Grenade Launcher (+15pts)",
+                "id": "e041-4070-a738-df38",
                 "hidden": false,
                 "constraints": [
                   {
-                    "id": "63de-2af2-b370-0241",
+                    "id": "93ce-d257-7d73-6db1",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -22031,7 +22031,7 @@
                     "value": 0
                   },
                   {
-                    "id": "2ac5-f538-c01c-321a",
+                    "id": "ac29-4dde-f9fb-7d8c",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -22043,7 +22043,7 @@
                 "entryLinks": [
                   {
                     "name": "Phantasm Grenade Launcher",
-                    "id": "18e1-c19c-1193-219a",
+                    "id": "a440-73ee-aa02-f547",
                     "hidden": false,
                     "import": true,
                     "targetId": "e252-d845-5719-9108",
@@ -22052,7 +22052,7 @@
                       {
                         "name": "Points",
                         "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 5
+                        "value": 15
                       }
                     ]
                   }
@@ -31423,12 +31423,12 @@
                 ]
               },
               {
-                "name": "The Acothyst may take a Phantasm Grenade (+5pts)",
-                "id": "0ecb-b5c5-63f1-7d61",
+                "name": "The Acothyst may take a Phantasm Grenade Launcher (+15pts)",
+                "id": "a8d8-6c24-e485-cdee",
                 "hidden": false,
                 "constraints": [
                   {
-                    "id": "ab9f-5f4e-a0aa-92f9",
+                    "id": "a975-3056-7a4d-6668",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -31437,7 +31437,7 @@
                     "value": 0
                   },
                   {
-                    "id": "dea8-aa4e-6557-1aef",
+                    "id": "70fc-da71-47b0-519c",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -31446,7 +31446,7 @@
                     "value": 1
                   },
                   {
-                    "id": "4bf0-aac8-2352-2111",
+                    "id": "4394-06c2-9c5e-bf7e",
                     "field": "selections",
                     "scope": "unit",
                     "shared": true,
@@ -31458,7 +31458,7 @@
                 "entryLinks": [
                   {
                     "name": "Phantasm Grenade Launcher",
-                    "id": "e4ad-42e7-9fac-dfb5",
+                    "id": "2ae4-3b9d-b95c-fb55",
                     "hidden": false,
                     "import": true,
                     "targetId": "e252-d845-5719-9108",
@@ -31467,7 +31467,7 @@
                       {
                         "name": "Points",
                         "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 5
+                        "value": 15
                       }
                     ]
                   }
@@ -32595,12 +32595,12 @@
                 "defaultSelectionEntryId": "771a-d57b-45e1-d162"
               },
               {
-                "name": "The Hekatrix may take a Phantasm Grenade (+5pts)",
-                "id": "12d9-60f0-aa61-dec6",
+                "name": "The Hekatrix may take a Phantasm Grenade Launcher (+15pts)",
+                "id": "09d3-e168-bd9c-93a2",
                 "hidden": false,
                 "constraints": [
                   {
-                    "id": "d981-a458-c9f2-c5f4",
+                    "id": "023b-c201-ed54-9acb",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -32609,7 +32609,7 @@
                     "value": 0
                   },
                   {
-                    "id": "9dc9-5336-9c10-06e3",
+                    "id": "2aa6-2a0b-3a1e-61c2",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -32618,7 +32618,7 @@
                     "value": 1
                   },
                   {
-                    "id": "ffb0-eb7d-6e4d-4c2b",
+                    "id": "f868-b622-3292-4ecb",
                     "field": "selections",
                     "scope": "unit",
                     "shared": true,
@@ -32630,7 +32630,7 @@
                 "entryLinks": [
                   {
                     "name": "Phantasm Grenade Launcher",
-                    "id": "7c76-b389-566c-7b21",
+                    "id": "06e2-fa65-9834-e919",
                     "hidden": false,
                     "import": true,
                     "targetId": "e252-d845-5719-9108",
@@ -32639,7 +32639,7 @@
                       {
                         "name": "Points",
                         "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 5
+                        "value": 15
                       }
                     ]
                   }
