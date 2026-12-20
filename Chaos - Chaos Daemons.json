@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Chaos - Chaos Daemons",
     "id": "7cbb-03d0-5dde-bcde",
-    "revision": 16,
+    "revision": 17,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 44,
+    "gameSystemRevision": 45,
     "authorName": "",
     "library": false,
     "type": "catalogue",

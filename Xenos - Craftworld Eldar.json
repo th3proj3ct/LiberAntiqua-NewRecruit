@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Craftworld Eldar",
     "id": "c7dd-058b-e907-629d",
-    "revision": 13,
+    "revision": 14,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 44,
+    "gameSystemRevision": 45,
     "authorName": "",
     "library": false,
     "type": "catalogue",

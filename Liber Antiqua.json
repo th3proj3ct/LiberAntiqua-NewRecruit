@@ -6,7 +6,7 @@
     "authorUrl": "",
     "authorContact": "",
     "battleScribeVersion": 2.03,
-    "revision": 44,
+    "revision": 45,
     "readme": "Liber Antiqua: every Warhammer faction from The Long War, played with Horus Heresy 3.0's rules and stat scale, HH 1.0/2.0 force organisation and Rites of War, and The Long War's psychic rules.",
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
@@ -3054,7 +3054,7 @@
         "name": "Statuses",
         "id": "5103-e3af-5e54-db18",
         "hidden": false,
-        "description": "Keywords, failed checks and some powers give units statuses. A status applies to every model in the unit. A unit can have several different statuses at once; gaining a status it already has has no further effect.\n\n| Status | Effect |\n| --- | --- |\n| Pinned | The unit may not move, Run or declare a charge. It may still shoot and fight. |\n| Suppressed | The unit may only fire Snap Shots. |\n| Stunned | Its models strike at Initiative 1 in melee and subtract 1 from their WS and BS. |\n| Routed | The unit must Fall Back (see below), may not declare charges, may only fire Snap Shots, and its OC is 0. |\n\n**Falling Back.** At the start of its Movement phase, a Routed unit moves its full M directly toward its own battlefield edge, taking the shortest route around impassable terrain and enemy models. If any model reaches the edge, the whole unit is destroyed. A Routed unit that is engaged in combat Falls Back out of it.\n\n**Spreading panic.** If a Routed unit ends a Fall Back move within 2\" of a friendly unit that is Pinned, Suppressed or Stunned, that unit takes a Leadership check. If it fails, it becomes Routed too.\n\n**Recovering.** At the end of its own turn, each unit with a status may try to remove one of them. To remove Pinned, Suppressed or Stunned, it takes a Cool check; to remove Routed, it takes a Leadership check. If the check is passed, that status is removed. A Vehicle has no Cool or Leadership, so it removes one status automatically instead."
+        "description": "Keywords, failed checks and some powers give units statuses. A status applies to every model in the unit. A unit can have several different statuses at once; gaining a status it already has has no further effect.\n\n| Status | Effect |\n| --- | --- |\n| Pinned | The unit may not move, Advance or declare a charge. It may still shoot and fight. |\n| Suppressed | The unit may only fire Snap Shots. |\n| Stunned | Its models strike at Initiative 1 in melee and subtract 1 from their WS and BS. |\n| Routed | The unit must Fall Back (see below), may not declare charges, may only fire Snap Shots, and its OC is 0. |\n\n**Falling Back.** At the start of its Movement phase, a Routed unit moves its full M directly toward its own battlefield edge, taking the shortest route around impassable terrain and enemy models. If any model reaches the edge, the whole unit is destroyed. A Routed unit that is engaged in combat Falls Back out of it.\n\n**Spreading panic.** If a Routed unit ends a Fall Back move within 2\" of a friendly unit that is Pinned, Suppressed or Stunned, that unit takes a Leadership check. If it fails, it becomes Routed too.\n\n**Recovering.** At the end of its own turn, each unit with a status may try to remove one of them. To remove Pinned, Suppressed or Stunned, it takes a Cool check; to remove Routed, it takes a Leadership check. If the check is passed, that status is removed. A Vehicle has no Cool or Leadership, so it removes one status automatically instead."
       },
       {
         "name": "Ignores Cover",
@@ -3342,7 +3342,7 @@
         "name": "Slow and Purposeful",
         "id": "aef4-4dec-1243-1eba",
         "hidden": false,
-        "description": "The unit cannot Run, and fires Heavy weapons as if it had not moved."
+        "description": "The unit cannot Advance, and fires Heavy weapons as if it had not moved."
       },
       {
         "name": "Battlesmith (X)",
@@ -3462,7 +3462,7 @@
         "name": "Fleet",
         "id": "0edf-6313-5f45-40ef",
         "hidden": false,
-        "description": "The unit may Run and still declare a charge in the same turn."
+        "description": "The unit may Advance and still declare a charge in the same turn."
       },
       {
         "name": "Fly",
@@ -3654,7 +3654,7 @@
         "name": "Frenzy",
         "id": "c932-607c-fb26-8014",
         "hidden": false,
-        "description": "Once a model in the unit has lost a wound or been slain, for the rest of the battle its models add 1 to their A, and the unit must declare a charge whenever an enemy unit is within 12\" and it did not Run in its Movement phase."
+        "description": "Once a model in the unit has lost a wound or been slain, for the rest of the battle its models add 1 to their A, and the unit must declare a charge whenever an enemy unit is within 12\" and it did not Advance in its Movement phase."
       },
       {
         "name": "Hit & Run",

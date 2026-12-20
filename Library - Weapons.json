@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Library - Weapons",
     "id": "0887-5494-3657-3904",
-    "revision": 80,
+    "revision": 81,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 44,
+    "gameSystemRevision": 45,
     "authorName": "",
     "library": true,
     "type": "catalogue",

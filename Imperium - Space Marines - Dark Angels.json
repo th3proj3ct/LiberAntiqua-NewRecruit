@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Dark Angels",
     "id": "f6e3-f4ec-ca4d-375a",
-    "revision": 54,
+    "revision": 55,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 44,
+    "gameSystemRevision": 45,
     "authorName": "",
     "library": false,
     "type": "catalogue",

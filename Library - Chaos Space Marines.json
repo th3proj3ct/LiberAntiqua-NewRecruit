@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Library - Chaos Space Marines",
     "id": "9500-be64-5bbf-82ef",
-    "revision": 37,
+    "revision": 38,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 44,
+    "gameSystemRevision": 45,
     "authorName": "",
     "library": true,
     "type": "catalogue",

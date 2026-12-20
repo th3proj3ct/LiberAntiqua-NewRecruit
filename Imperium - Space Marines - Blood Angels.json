@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Blood Angels",
     "id": "bd96-43c0-a604-1deb",
-    "revision": 48,
+    "revision": 49,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 44,
+    "gameSystemRevision": 45,
     "authorName": "",
     "library": false,
     "type": "catalogue",

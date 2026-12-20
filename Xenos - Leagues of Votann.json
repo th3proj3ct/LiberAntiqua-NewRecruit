@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Leagues of Votann",
     "id": "9e35-0791-f7cd-f033",
-    "revision": 14,
+    "revision": 15,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 44,
+    "gameSystemRevision": 45,
     "authorName": "",
     "library": false,
     "type": "catalogue",
