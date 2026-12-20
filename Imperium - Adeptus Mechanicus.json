@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Adeptus Mechanicus",
     "id": "3e9a-d4f4-e656-98d4",
-    "revision": 17,
+    "revision": 18,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 42,
+    "gameSystemRevision": 43,
     "authorName": "",
     "library": false,
     "type": "catalogue",

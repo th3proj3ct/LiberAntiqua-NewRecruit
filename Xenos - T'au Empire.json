@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - T'au Empire",
     "id": "31c7-be92-dd52-3cb9",
-    "revision": 15,
+    "revision": 16,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 42,
+    "gameSystemRevision": 43,
     "authorName": "",
     "library": false,
     "type": "catalogue",

@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Chaos - Renegades and Heretics",
     "id": "cbf0-38ef-ff80-e1ff",
-    "revision": 21,
+    "revision": 22,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 42,
+    "gameSystemRevision": 43,
     "authorName": "",
     "library": false,
     "type": "catalogue",

@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Library - Space Marines",
     "id": "cea5-d7c4-675a-36dd",
-    "revision": 50,
+    "revision": 51,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 42,
+    "gameSystemRevision": 43,
     "authorName": "",
     "library": true,
     "type": "catalogue",

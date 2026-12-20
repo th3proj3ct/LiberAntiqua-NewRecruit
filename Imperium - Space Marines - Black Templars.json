@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Black Templars",
     "id": "b4ce-19b4-db80-2f16",
-    "revision": 45,
+    "revision": 46,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 42,
+    "gameSystemRevision": 43,
     "authorName": "",
     "library": false,
     "type": "catalogue",

@@ -6,7 +6,7 @@
     "authorUrl": "",
     "authorContact": "",
     "battleScribeVersion": 2.03,
-    "revision": 42,
+    "revision": 43,
     "readme": "Liber Antiqua: every Warhammer faction from The Long War, played with Horus Heresy 3.0's rules and stat scale, HH 1.0/2.0 force organisation and Rites of War, and The Long War's psychic rules.",
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
@@ -3426,7 +3426,7 @@
         "name": "Vehicle Movement and Shooting",
         "id": "e069-9191-d656-071e",
         "hidden": false,
-        "description": "Works as in Horus Heresy 2nd edition, with HH3's Defensive and Battle Weapons. How far a Vehicle moved in its Movement phase decides what it may fire in the Shooting phase. Pivoting on the spot does not count as moving.\n\n| Speed | Moved | Shooting |\n| --- | --- | --- |\n| Stationary | Not at all | Every weapon, at full BS. The Vehicle counts as Stationary for Heavy (X) and Ordnance (X). |\n| Combat Speed | Up to half its M | Every weapon except Ordnance weapons, at full BS. It may fire one Ordnance weapon instead; if it does, every other weapon fires Snap Shots. |\n| Cruising Speed | More than half its M | One Battle Weapon at full BS, and every Defensive Weapon at full BS. Every other weapon fires Snap Shots. It may not fire Ordnance weapons. |\n\nA Vehicle that moved is not Stationary, so its weapons do not gain Heavy (X) or Ordnance (X).\n\nA Vehicle with Fast (X) counts any move up to its M as Combat Speed. Instead of moving normally, it may go Flat Out: it moves up to twice its M, may only fire Snap Shots that turn, and at the end of the move rolls a D6. On a 1 it loses 1 Hull Point and becomes Stunned.\n\n**Splitting fire.** A Vehicle may shoot at more than one unit in the same Shooting phase. If it does, every weapon that does not shoot at the first unit it chose fires Snap Shots, except Defensive Weapons."
+        "description": "Works as in Horus Heresy 2nd edition, with HH3's Defensive and Battle Weapons. How far a Vehicle moved in its Movement phase decides what it may fire in the Shooting phase. Pivoting on the spot does not count as moving.\n\n| Speed | Moved | Shooting |\n| --- | --- | --- |\n| Stationary | Not at all | Every weapon, at full BS. The Vehicle counts as Stationary for Heavy (X) and Ordnance (X). |\n| Combat Speed | Up to half its M | Every weapon except Ordnance weapons, at full BS. It may fire one Ordnance weapon instead; if it does, every other weapon fires Snap Shots. |\n| Cruising Speed | More than half its M | One Battle Weapon at full BS, and every Defensive Weapon at full BS. Every other weapon fires Snap Shots. It may not fire Ordnance weapons. |\n\nA Vehicle that moved is not Stationary, so its weapons do not gain Heavy (X) or Ordnance (X).\n\n**Splitting fire.** A Vehicle may shoot at more than one unit in the same Shooting phase. If it does, every weapon that does not shoot at the first unit it chose fires Snap Shots, except Defensive Weapons."
       },
       {
         "name": "Defensive Weapons",
