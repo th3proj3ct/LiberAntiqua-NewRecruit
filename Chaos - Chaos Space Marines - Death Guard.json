@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Chaos - Chaos Space Marines - Death Guard",
     "id": "eb18-d775-5668-fe6d",
-    "revision": 37,
+    "revision": 38,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -94963,7 +94963,7 @@
         "name": "Noxious Blightbringer",
         "id": "7dd0-c839-3028-a6ad",
         "hidden": false,
-        "description": "A Chaos Champion with this upgrade exchanges their Chainsword, Boltgun, Bolt Pistol for a Plasma Pistol. The Chaos Champion gains the Deny the Witch & Fear (1) special rules. In addition, the Chaos Champion and any attached Nurgle unit ignore the Slow and Purposeful special rule."
+        "description": "A Chaos Champion with this upgrade exchanges their Chainsword, Boltgun, Bolt Pistol for a Plasma Pistol. The Chaos Champion gains the Fear (1) special rule. In addition, the Chaos Champion and any attached Nurgle unit ignore the Slow and Purposeful special rule."
       },
       {
         "name": "Plague Surgeon",

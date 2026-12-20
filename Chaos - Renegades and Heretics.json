@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Chaos - Renegades and Heretics",
     "id": "cbf0-38ef-ff80-e1ff",
-    "revision": 25,
+    "revision": 26,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -66076,7 +66076,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "A model with this trait gains the Indomitable Spirit (2+) and Deny the Witch special rules."
+                    "$text": "A model with this trait gains the Indomitable Spirit (2+) special rule."
                   }
                 ]
               }
@@ -67605,7 +67605,7 @@
         "name": "Scrap Code Fragment",
         "id": "b2af-f042-521b-6869",
         "hidden": false,
-        "description": "A unit with this upgrade gains the Tank Hunter special rule. In addition, Vehicle, Knight, Aircraft and Titan type units which target a unit with this upgrade in the Shooting Phase always conduct their Attack as Snap Shots."
+        "description": "A unit with this upgrade gains the Tank Hunters special rule. In addition, Vehicle, Knight, Aircraft and Titan type units which target a unit with this upgrade in the Shooting Phase always conduct their Attack as Snap Shots."
       },
       {
         "name": "Mechadentrite Nest",

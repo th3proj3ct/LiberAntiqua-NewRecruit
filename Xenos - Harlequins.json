@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Harlequins",
     "id": "9fcc-bd14-f086-b414",
-    "revision": 18,
+    "revision": 19,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -2105,12 +2105,12 @@
               {
                 "type": "upgrade",
                 "import": true,
-                "name": "Psyker (1) & Deny the Witch",
-                "id": "8222-7898-dafc-dce9",
+                "name": "Psyker (1)",
+                "id": "2ab8-d25d-8031-ccc2",
                 "hidden": false,
                 "constraints": [
                   {
-                    "id": "c62d-5b03-ab16-32f0",
+                    "id": "4836-b2f6-c4de-13c2",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -2121,8 +2121,8 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Psyker (1) & Deny the Witch",
-                    "id": "8a7f-9ef0-b6dd-5269",
+                    "name": "Psyker (1)",
+                    "id": "f6ac-4b1e-de29-a30b",
                     "hidden": false,
                     "typeId": "efcf-5efa-7e75-dab5",
                     "typeName": "Wargear",
@@ -2145,7 +2145,7 @@
                 "infoLinks": [
                   {
                     "name": "Psyker (X)",
-                    "id": "0fd5-47db-bd7e-d98b",
+                    "id": "81e9-530d-fdfc-c862",
                     "hidden": false,
                     "targetId": "a510-b62d-6f9f-eb0c",
                     "type": "rule",
@@ -2186,7 +2186,7 @@
                   {
                     "field": "selections",
                     "scope": "f56e-62e0-6410-77cc",
-                    "childId": "8222-7898-dafc-dce9",
+                    "childId": "2ab8-d25d-8031-ccc2",
                     "shared": true,
                     "includeChildSelections": true,
                     "type": "equalTo",
@@ -9377,7 +9377,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this Wargear and any attached unit gain the Adamantium Will and Deny the Witch special rules."
+                    "$text": "A model with this Wargear and any attached unit gain the Adamantium Will special rule."
                   }
                 ]
               }
@@ -10744,7 +10744,7 @@
         "name": "Gloomspider",
         "id": "72c7-3dfd-bcb6-4f55",
         "hidden": false,
-        "description": "One Shadowseer model in your army may be upgraded to the Gloomspider. Enemy units affected by this unit's Deny the Witch special rule subtract 2 from their Leadership (LD) characteristic when making a Psychic Test."
+        "description": "One Shadowseer model in your army may be upgraded to the Gloomspider."
       },
       {
         "name": "Blitz",

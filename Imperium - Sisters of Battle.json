@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Sisters of Battle",
     "id": "0c32-f0fc-c05c-265e",
-    "revision": 19,
+    "revision": 20,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -26664,7 +26664,7 @@
         "name": "Argent Shroud",
         "id": "b3d0-43ca-32a9-d51a",
         "hidden": false,
-        "description": "All Adeptus Sororitas units change their [Order] keyword to Argent Shroud. All units with the Argent Shroud Keyword gain the Allegiance: Argent Shroud special rule. The Allegiance: Argent Shroud special rule consists of the following rules:\n\n- Devout Belief: Increase all Argent Shroud units' Invulnerable saves by 1 from Shield of Faith special rule to a max of 4+. In addition, Argent Shroud units gain the Deny the Witch special rule.\n- Deeds, Not Words: If your army is Argent Shroud, you do not generate any Faith Points from units with the Faith special rule in your army during the first battle round unless obtained via Relic Wargear."
+        "description": "All Adeptus Sororitas units change their [Order] keyword to Argent Shroud. All units with the Argent Shroud Keyword gain the Allegiance: Argent Shroud special rule. The Allegiance: Argent Shroud special rule consists of the following rules:\n\n- Devout Belief: Increase all Argent Shroud units' Invulnerable saves by 1 from Shield of Faith special rule to a max of 4+.\n- Deeds, Not Words: If your army is Argent Shroud, you do not generate any Faith Points from units with the Faith special rule in your army during the first battle round unless obtained via Relic Wargear."
       },
       {
         "name": "Bloody Rose",

@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Chaos - Chaos Space Marines - Iron Warriors",
     "id": "55fd-e4b5-b2b9-287f",
-    "revision": 40,
+    "revision": 41,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -93479,7 +93479,7 @@
         "name": "Allegiance: Iron Warriors",
         "id": "d8db-1952-e4cd-40a4",
         "hidden": false,
-        "description": "All units with the Iron Warriors Keyword gain the Allegiance: Iron Warriors special rule. The Allegiance: Iron Warriors special rule consists of the following rules:\n\n- Iron Within, Iron Without:\n    - All Iron Warriors units gain the Tank Hunter special rule.\n    - All Fortification type units in your army gain a 5+ Invulnerable save.\n- Abhor Mutation:\n    - Iron Warriors may never select a unit to receive a Chaos Boon.\n    - Iron Warriors units may not purchase any Marks of Chaos unless they have the Psyker (x) special rule.\n    - When engaging Imperial Fists, you must play 1 additional Battle Round of the Game, regardless of the Battlepack rules."
+        "description": "All units with the Iron Warriors Keyword gain the Allegiance: Iron Warriors special rule. The Allegiance: Iron Warriors special rule consists of the following rules:\n\n- Iron Within, Iron Without:\n    - All Iron Warriors units gain the Tank Hunters special rule.\n    - All Fortification type units in your army gain a 5+ Invulnerable save.\n- Abhor Mutation:\n    - Iron Warriors may never select a unit to receive a Chaos Boon.\n    - Iron Warriors units may not purchase any Marks of Chaos unless they have the Psyker (x) special rule.\n    - When engaging Imperial Fists, you must play 1 additional Battle Round of the Game, regardless of the Battlepack rules."
       },
       {
         "name": "Field Piece",

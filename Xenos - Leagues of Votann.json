@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Leagues of Votann",
     "id": "9e35-0791-f7cd-f033",
-    "revision": 17,
+    "revision": 18,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -13752,7 +13752,7 @@
         "name": "Master of Strategy",
         "id": "b4d3-723d-25d7-0399",
         "hidden": false,
-        "description": "During Deployment, select one of the following effects for this unit and any attached unit to gain:\n\n- The units gain the Outflank special rule.\n- The units gain the Tank Hunter special rule.\n- The units gain the Scout special rule.\n- The units gain the Monster Hunter special rule.\n- The units gain the Skirmish special rule."
+        "description": "During Deployment, select one of the following effects for this unit and any attached unit to gain:\n\n- The units gain the Outflank special rule.\n- The units gain the Tank Hunters special rule.\n- The units gain the Scout special rule.\n- The units gain the Monster Hunter special rule.\n- The units gain the Skirmish special rule."
       },
       {
         "name": "Transport (Sagutar ATV)",

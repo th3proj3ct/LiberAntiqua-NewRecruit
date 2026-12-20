@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Imperial Guard",
     "id": "7ed0-cc87-c396-3f41",
-    "revision": 25,
+    "revision": 26,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -23429,7 +23429,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear has a 4+ Armour save. A model with this wargear may re-roll all save rolls (Armour saves only) against weapons with the Blast, Large Blast and Spray special rules."
+                    "$text": "A model with this wargear has a 4+ Armour save. A model with this wargear may re-roll all save rolls (Armour saves only) against weapons with the Blast and Spray special rules."
                   }
                 ]
               }
@@ -34794,7 +34794,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear has a 4+ Armour save. A model with this wargear may re-roll all save rolls (Armour saves only) against weapons with the Blast, Large Blast and Spray special rules."
+                    "$text": "A model with this wargear has a 4+ Armour save. A model with this wargear may re-roll all save rolls (Armour saves only) against weapons with the Blast and Spray special rules."
                   }
                 ]
               }
@@ -76551,7 +76551,7 @@
         "name": "Sworn Protector",
         "id": "570b-b8a7-466b-ebe4",
         "hidden": false,
-        "description": "When allocating wounds to this unit, all wounds must be assigned to Colour Sergeant Kell first even if the weapon that caused the wound has the Precision Hits special rule."
+        "description": "When allocating wounds to this unit, all wounds must be assigned to Colour Sergeant Kell first even if the weapon that caused the wound has the Precision (2+) special rule."
       },
       {
         "name": "Officer (3)",
@@ -76683,7 +76683,7 @@
         "name": "Veteran Training",
         "id": "ac9c-1bb7-3ca9-439d",
         "hidden": false,
-        "description": "A unit with this special rule may issue Orders (see Combat Orders) to itself even if it does not have a Sergeant model.\n\nIn addition, when mustering your army, each Veteran Squad in your army must select one of the following Veteran Skills:\n\n- Marksmen: A unit with this Veteran Skill gains the Precision Hits & Rending (6+) special rule on all Las Guns they are equipped with.\n- Grenadiers: All models in a unit with this Veteran Skill gains the Krak Grenade wargear and exchanges their Flak Armour for Carapace Armour.\n- Sappers: All models in a unit with this Veteran Skill gain the Melta Bomb wargear. The unit gains the Infiltrate and Siege Attacker special rules.\n- Survivalists: All models in a unit with this Veteran Skill gain the Move Through Cover, Skirmish and Feel No Pain (6+) special rules."
+        "description": "A unit with this special rule may issue Orders (see Combat Orders) to itself even if it does not have a Sergeant model.\n\nIn addition, when mustering your army, each Veteran Squad in your army must select one of the following Veteran Skills:\n\n- Marksmen: A unit with this Veteran Skill gains the Precision (2+) & Rending (6+) special rule on all Las Guns they are equipped with.\n- Grenadiers: All models in a unit with this Veteran Skill gains the Krak Grenade wargear and exchanges their Flak Armour for Carapace Armour.\n- Sappers: All models in a unit with this Veteran Skill gain the Melta Bomb wargear. The unit gains the Infiltrate and Siege Attacker special rules.\n- Survivalists: All models in a unit with this Veteran Skill gain the Move Through Cover, Skirmish and Feel No Pain (6+) special rules."
       },
       {
         "name": "Combat Orders",

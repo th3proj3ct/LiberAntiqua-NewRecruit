@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Adeptus Mechanicus",
     "id": "3e9a-d4f4-e656-98d4",
-    "revision": 22,
+    "revision": 23,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -29788,7 +29788,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "One Tech Priest unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. At the start of each of your turns, a model with this Relic and any attached unit can gain one of the following special rules until the start of your next turn: Monster Hunter, Tank Hunter or Skyfire on all equipped Shooting weapons."
+                    "$text": "One Tech Priest unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. At the start of each of your turns, a model with this Relic and any attached unit can gain one of the following special rules until the start of your next turn: Monster Hunter, Tank Hunters or Skyfire on all equipped Shooting weapons."
                   }
                 ]
               }
@@ -30793,7 +30793,7 @@
         "name": "Ordo Reductor",
         "id": "ab18-4cc1-bdad-6723",
         "hidden": false,
-        "description": "This unit and any attached unit gain the Tank Hunter and Siege Attacker special rules."
+        "description": "This unit and any attached unit gain the Tank Hunters and Siege Attacker special rules."
       },
       {
         "name": "Ordo Cybernetica",

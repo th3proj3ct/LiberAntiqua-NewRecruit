@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Necrons",
     "id": "1a6f-aa58-81a0-cd02",
-    "revision": 54,
+    "revision": 55,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -2961,7 +2961,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model with this Wargear has the Deny the Witch and Adamantium Will special rules."
+                        "$text": "A model with this Wargear has the Adamantium Will special rule."
                       }
                     ]
                   }
@@ -3285,7 +3285,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this Wargear has the Deny the Witch and Adamantium Will special rules."
+                    "$text": "A model with this Wargear has the Adamantium Will special rule."
                   }
                 ]
               },
@@ -3644,7 +3644,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this Wargear has the Deny the Witch and Adamantium Will special rules."
+                    "$text": "A model with this Wargear has the Adamantium Will special rule."
                   }
                 ]
               },
@@ -24942,7 +24942,7 @@
         "name": "Hexmark",
         "id": "5fcc-8272-2711-85f9",
         "hidden": false,
-        "description": "A model with this special rule has the Precision Hits special rule on all weapons the model is equipped with."
+        "description": "A model with this special rule has the Precision (2+) special rule on all weapons the model is equipped with."
       },
       {
         "name": "Rites of Reanimation",
@@ -25032,7 +25032,7 @@
         "name": "Prescient Strikes",
         "id": "d443-bf14-a285-06da",
         "hidden": false,
-        "description": "This unit and all models in the attached unit gain the Precision Hits special rule."
+        "description": "This unit and all models in the attached unit gain the Precision (2+) special rule."
       },
       {
         "name": "Chronometron",

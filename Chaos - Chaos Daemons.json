@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Chaos - Chaos Daemons",
     "id": "7cbb-03d0-5dde-bcde",
-    "revision": 19,
+    "revision": 20,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -14210,7 +14210,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model equipped with Chanting Horrors gains the Deny the Witch special rule."
+                        "$text": "No effect in this game."
                       }
                     ]
                   }
@@ -14780,7 +14780,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model equipped with Chanting Horrors gains the Deny the Witch special rule."
+                        "$text": "No effect in this game."
                       }
                     ]
                   }
@@ -15328,7 +15328,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model equipped with Chanting Horrors gains the Deny the Witch special rule."
+                        "$text": "No effect in this game."
                       }
                     ]
                   }
@@ -28284,7 +28284,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "A Warlord with this trait gains the Preferred Enemy (Infantry) special rule and Precision Hits special on all Melee weapons it is equipped with."
+                    "$text": "A Warlord with this trait gains the Preferred Enemy (Infantry) special rule and Precision (2+) special on all Melee weapons it is equipped with."
                   }
                 ]
               }

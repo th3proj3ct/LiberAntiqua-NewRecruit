@@ -6,7 +6,7 @@
     "authorUrl": "",
     "authorContact": "",
     "battleScribeVersion": 2.03,
-    "revision": 45,
+    "revision": 46,
     "readme": "Liber Antiqua: every Warhammer faction from The Long War, played with Horus Heresy 3.0's rules and stat scale, HH 1.0/2.0 force organisation and Rites of War, and The Long War's psychic rules.",
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
@@ -3165,10 +3165,22 @@
         "description": "Wounds on a roll of X or more, whatever the target's T. Has no effect on Vehicles."
       },
       {
+        "name": "Haywire (X)",
+        "id": "80ce-6151-0cee-f37e",
+        "hidden": false,
+        "description": "Against a Vehicle, Automata, Walker, Knight, Aircraft, Battlesuit or Drone, each wound roll or armour penetration roll of X or more wounds or causes a penetrating hit, whatever the weapon's Strength. If the weapon would need a lower roll anyway, use that."
+      },
+      {
         "name": "Armourbane",
         "id": "1556-99bf-d6c7-e3be",
         "hidden": false,
         "description": "As in Horus Heresy 3rd edition: this weapon counts glancing hits as penetrating hits. When its armour penetration roll equals or beats the target's Armour Value, it causes a penetrating hit. It can never cause a glancing hit; any rule that would make it do so causes a penetrating hit instead."
+      },
+      {
+        "name": "Sunder",
+        "id": "83e1-386b-dcb5-3faa",
+        "hidden": false,
+        "description": "Re-roll this weapon's armour penetration rolls."
       },
       {
         "name": "Precision (X)",

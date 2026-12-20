@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Talons of the Emperor",
     "id": "cfce-4ce9-c055-d12d",
-    "revision": 25,
+    "revision": 26,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -2261,7 +2261,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit equipped with this wargear, reduces the Strength (S) characteristic of any weapons that resolve their hits against the Front Armour (FA) of the equipped unit by 1. If the Attack has the Blast or Large Blast special rule, its strength is reduced by 2."
+                    "$text": "A unit equipped with this wargear, reduces the Strength (S) characteristic of any weapons that resolve their hits against the Front Armour (FA) of the equipped unit by 1. If the Attack has the Blast special rule, its strength is reduced by 2."
                   }
                 ]
               },
@@ -2666,7 +2666,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit equipped with this wargear, reduces the Strength (S) characteristic of any weapons that resolve their hits against the Front Armour (FA) of the equipped unit by 1. If the Attack has the Blast or Large Blast special rule, its strength is reduced by 2."
+                    "$text": "A unit equipped with this wargear, reduces the Strength (S) characteristic of any weapons that resolve their hits against the Front Armour (FA) of the equipped unit by 1. If the Attack has the Blast special rule, its strength is reduced by 2."
                   }
                 ]
               },
@@ -3554,7 +3554,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit equipped with this wargear, reduces the Strength (S) characteristic of any weapons that resolve their hits against the Front Armour (FA) of the equipped unit by 1. If the Attack has the Blast or Large Blast special rule, its strength is reduced by 2."
+                    "$text": "A unit equipped with this wargear, reduces the Strength (S) characteristic of any weapons that resolve their hits against the Front Armour (FA) of the equipped unit by 1. If the Attack has the Blast special rule, its strength is reduced by 2."
                   }
                 ]
               },
@@ -13378,7 +13378,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear has a 5+ Invulnerable save and a 4+ Invulnerable save against wounds caused by weapons with the Blast, Large Blast or Spray special rules."
+                    "$text": "A model with this wargear has a 5+ Invulnerable save and a 4+ Invulnerable save against wounds caused by weapons with the Blast or Spray special rules."
                   }
                 ]
               }
@@ -13815,7 +13815,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear has a 5+ Invulnerable save and a 4+ Invulnerable save against wounds caused by weapons with the Blast, Large Blast or Spray special rules."
+                    "$text": "A model with this wargear has a 5+ Invulnerable save and a 4+ Invulnerable save against wounds caused by weapons with the Blast or Spray special rules."
                   }
                 ]
               }
@@ -14557,7 +14557,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit equipped with this wargear, reduces the Strength (S) characteristic of any weapons that resolve their hits against the Front Armour (FA) of the equipped unit by 1. If the Attack has the Blast or Large Blast special rule, its strength is reduced by 2."
+                    "$text": "A unit equipped with this wargear, reduces the Strength (S) characteristic of any weapons that resolve their hits against the Front Armour (FA) of the equipped unit by 1. If the Attack has the Blast special rule, its strength is reduced by 2."
                   }
                 ]
               },
@@ -20470,7 +20470,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "While this unit is attached to a friendly unit, wounds may not be allocated to this model and must be allocated to other models first, even if they have the Precision Strikes special rule."
+                    "$text": "While this unit is attached to a friendly unit, wounds may not be allocated to this model and must be allocated to other models first, even if they have the Precision (2+) special rule."
                   }
                 ]
               },
@@ -24508,7 +24508,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "A model with this Warlord trait treats all Melee type weapons they are equipped with as having the Precision Hits special rule. In addition, increase their Weapon Skill (WS) characteristic by 1."
+                    "$text": "A model with this Warlord trait treats all Melee type weapons they are equipped with as having the Precision (2+) special rule. In addition, increase their Weapon Skill (WS) characteristic by 1."
                   }
                 ]
               }

@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Imperial Agents",
     "id": "038e-4fda-cf5c-9386",
-    "revision": 20,
+    "revision": 21,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -9400,7 +9400,7 @@
                               {
                                 "name": "Description",
                                 "typeId": "0848-2579-01a2-b0e3",
-                                "$text": "Gravis Armour is a bulk multi-layered heavy assault Armour for Primaris. It provides a 3+ Armour save and grants the wearer +1 to their Toughness (T) characteristic. The wearers Movement (M) Characteristic is decreased by 1\". The model gains the Bulky (2) special rule. If a model wearing Gravis Armour is hit by a weapon with the Blast or Large Blast special rule, decrease the AP of the weapon by 1 (e.g 3 becomes 4) for the purposes of resolving that hit. The model gains the Relentless Special rule."
+                                "$text": "Gravis Armour is a bulk multi-layered heavy assault Armour for Primaris. It provides a 3+ Armour save and grants the wearer +1 to their Toughness (T) characteristic. The wearers Movement (M) Characteristic is decreased by 1\". The model gains the Bulky (2) special rule. If a model wearing Gravis Armour is hit by a weapon with the Blast special rule, decrease the AP of the weapon by 1 (e.g 3 becomes 4) for the purposes of resolving that hit. The model gains the Relentless Special rule."
                               }
                             ]
                           }
@@ -12121,7 +12121,7 @@
                               {
                                 "name": "Description",
                                 "typeId": "0848-2579-01a2-b0e3",
-                                "$text": "Gravis Armour is a bulk multi-layered heavy assault Armour for Primaris. It provides a 3+ Armour save and grants the wearer +1 to their Toughness (T) characteristic. The wearers Movement (M) Characteristic is decreased by 1\". The model gains the Bulky (2) special rule. If a model wearing Gravis Armour is hit by a weapon with the Blast or Large Blast special rule, decrease the AP of the weapon by 1 (e.g 3 becomes 4) for the purposes of resolving that hit. The model gains the Relentless Special rule."
+                                "$text": "Gravis Armour is a bulk multi-layered heavy assault Armour for Primaris. It provides a 3+ Armour save and grants the wearer +1 to their Toughness (T) characteristic. The wearers Movement (M) Characteristic is decreased by 1\". The model gains the Bulky (2) special rule. If a model wearing Gravis Armour is hit by a weapon with the Blast special rule, decrease the AP of the weapon by 1 (e.g 3 becomes 4) for the purposes of resolving that hit. The model gains the Relentless Special rule."
                               }
                             ]
                           }
@@ -21662,7 +21662,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear gains the Ignores Cover and Precision Strikes special rule on all weapons they are equipped with."
+                    "$text": "A model equipped with this wargear gains the Ignores Cover and Precision (2+) special rule on all weapons they are equipped with."
                   }
                 ]
               }
@@ -37424,7 +37424,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear has a 4+ Armour save. A model with this wargear can re-roll all Armour Save rolls made against wounds caused by weapons with the Spray, Blast or Large Blast special rule."
+                    "$text": "A model equipped with this wargear has a 4+ Armour save. A model with this wargear can re-roll all Armour Save rolls made against wounds caused by weapons with the Spray or Blast special rule."
                   }
                 ]
               }
@@ -37941,7 +37941,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear has a 4+ Armour save. A model with this wargear can re-roll all Armour Save rolls made against wounds caused by weapons with the Spray, Blast or Large Blast special rule."
+                    "$text": "A model equipped with this wargear has a 4+ Armour save. A model with this wargear can re-roll all Armour Save rolls made against wounds caused by weapons with the Spray or Blast special rule."
                   }
                 ]
               }
@@ -52683,7 +52683,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Gravis Armour is a bulk multi-layered heavy assault Armour for Primaris. It provides a 3+ Armour save and grants the wearer +1 to their Toughness (T) characteristic. The wearers Movement (M) Characteristic is decreased by 1\". The model gains the Bulky (2) special rule. If a model wearing Gravis Armour is hit by a weapon with the Blast or Large Blast special rule, decrease the AP of the weapon by 1 (e.g 3 becomes 4) for the purposes of resolving that hit. The model gains the Relentless Special rule."
+                    "$text": "Gravis Armour is a bulk multi-layered heavy assault Armour for Primaris. It provides a 3+ Armour save and grants the wearer +1 to their Toughness (T) characteristic. The wearers Movement (M) Characteristic is decreased by 1\". The model gains the Bulky (2) special rule. If a model wearing Gravis Armour is hit by a weapon with the Blast special rule, decrease the AP of the weapon by 1 (e.g 3 becomes 4) for the purposes of resolving that hit. The model gains the Relentless Special rule."
                   }
                 ]
               },
@@ -55592,7 +55592,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "Your Warlord gains the Precision Hits special rule on all Melee weapons they are equipped with. In addition, your Warlord gains +1 to their Weapon Skill (WS) characteristic."
+                    "$text": "Your Warlord gains the Precision (2+) special rule on all Melee weapons they are equipped with. In addition, your Warlord gains +1 to their Weapon Skill (WS) characteristic."
                   }
                 ]
               }
@@ -55742,7 +55742,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "A model with this Warlord trait gains the Monster Hunter and Tank Hunter special rules."
+                    "$text": "A model with this Warlord trait gains the Monster Hunter and Tank Hunters special rules."
                   }
                 ]
               }
@@ -56940,7 +56940,7 @@
         "name": "The Aegis",
         "id": "4262-e646-a286-5777",
         "hidden": false,
-        "description": "A unit with this special rule gains the Deny the Witch and Indomitable Spirit (4+) special rules. In addition, the unit's range for Deny the Witch is 24\" instead of 18\"."
+        "description": "A unit with this special rule gains the Indomitable Spirit (4+) special rule."
       },
       {
         "name": "Ordo Hereticus",
@@ -57078,7 +57078,7 @@
         "name": "Champion",
         "id": "2d38-8fe3-98d8-9340",
         "hidden": false,
-        "description": "A model with this upgrade gains +1 to its Weapon Skill (WS) and Attacks (A) characteristic. In addition, the model gains the Precision Hits special rule on all Melee type weapons it is equipped with."
+        "description": "A model with this upgrade gains +1 to its Weapon Skill (WS) and Attacks (A) characteristic. In addition, the model gains the Precision (2+) special rule on all Melee type weapons it is equipped with."
       },
       {
         "name": "Apothecary",
@@ -57102,7 +57102,7 @@
         "name": "Student of Orkicide",
         "id": "9520-8442-6dbb-3735",
         "hidden": false,
-        "description": "If this unit is included in your army, you may select 1 friendly Imperial unit within 12\" of this unit. It gains the Precision Strikes special rules so long as they are targeting an Ork unit."
+        "description": "If this unit is included in your army, you may select 1 friendly Imperial unit within 12\" of this unit. It gains the Precision (2+) special rules so long as they are targeting an Ork unit."
       },
       {
         "name": "Mystical Gifts",
@@ -57132,7 +57132,7 @@
         "name": "Daemonic Host",
         "id": "2a57-c3e7-bdb0-d54e",
         "hidden": false,
-        "description": "While a Daemon Host model part of this unit is alive and, on the battlefield, this unit gains the Deny the Witch and Psyker (1) special rule and the Psyker keyword."
+        "description": "While a Daemon Host model part of this unit is alive and, on the battlefield, this unit gains the Psyker (1) special rule and the Psyker keyword."
       },
       {
         "name": "Lost in the Warp",

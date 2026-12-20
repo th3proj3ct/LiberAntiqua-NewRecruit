@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - T'au Empire",
     "id": "31c7-be92-dd52-3cb9",
-    "revision": 19,
+    "revision": 20,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -10617,7 +10617,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "This unit and any attached unit gain the Siege Attacker and Tank Hunter special rules."
+                    "$text": "This unit and any attached unit gain the Siege Attacker and Tank Hunters special rules."
                   }
                 ]
               }

@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Orks",
     "id": "cb43-858f-1809-63a0",
-    "revision": 17,
+    "revision": 18,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -43281,7 +43281,7 @@
         "name": "Weird Boy",
         "id": "bc22-54ee-d662-f8a2",
         "hidden": false,
-        "description": "A model with this upgrade exchanges its He'avy Armour, Slugga, Stikkbombs and Big Choppa for a Weird Boy Stick. A model with this upgrade gains the Psyker (1) and Deny the Witch special rules.\n\n- A model with this upgrade may be a Wurr Boy (+5pts). They gain the Beast Snagga special rule."
+        "description": "A model with this upgrade exchanges its He'avy Armour, Slugga, Stikkbombs and Big Choppa for a Weird Boy Stick. A model with this upgrade gains the Psyker (1) special rule.\n\n- A model with this upgrade may be a Wurr Boy (+5pts). They gain the Beast Snagga special rule."
       },
       {
         "name": "Waaagh! Banner Nob",

@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Craftworld Eldar",
     "id": "c7dd-058b-e907-629d",
-    "revision": 15,
+    "revision": 16,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -32083,7 +32083,7 @@
         "name": "Walker of Many Paths",
         "id": "2d04-f1d4-d53d-e760",
         "hidden": false,
-        "description": "When mustering your army, the Autarch must select 3 of the following Aspects:\n\n- Aspect of Dire Avenger: The unit gains the Last Stand special rule.\n- Aspect of the Howling Banshee: The unit gains the Fleet special rule.\n- Aspect of the Striking Scorpion: The unit gains the Infiltrate special rule.\n- Aspect of the Dark Reaper: The unit gains the Relentless special rule.\n- Aspect of the Swooping Hawk: The unit gains the Fast (2) special rule.\n- Aspect of the Warp Spider: The unit gains the Hit & Run special rule.\n- Aspect of the Crimson Hunter: The unit gains the Precision Hits special rule on all weapons they are equipped with.\n- Aspect of the Fire Dragon: The unit gains the Tank Hunter special rule.\n- Aspect of the Shining Spear: The unit gains the Skilled Rider special rule.\n- Aspect of the Shadow Spectre: The unit gains the Skirmish special rule."
+        "description": "When mustering your army, the Autarch must select 3 of the following Aspects:\n\n- Aspect of Dire Avenger: The unit gains the Last Stand special rule.\n- Aspect of the Howling Banshee: The unit gains the Fleet special rule.\n- Aspect of the Striking Scorpion: The unit gains the Infiltrate special rule.\n- Aspect of the Dark Reaper: The unit gains the Relentless special rule.\n- Aspect of the Swooping Hawk: The unit gains the Fast (2) special rule.\n- Aspect of the Warp Spider: The unit gains the Hit & Run special rule.\n- Aspect of the Crimson Hunter: The unit gains the Precision (2+) special rule on all weapons they are equipped with.\n- Aspect of the Fire Dragon: The unit gains the Tank Hunters special rule.\n- Aspect of the Shining Spear: The unit gains the Skilled Rider special rule.\n- Aspect of the Shadow Spectre: The unit gains the Skirmish special rule."
       },
       {
         "name": "Consummate Commander",

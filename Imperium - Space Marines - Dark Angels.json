@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Dark Angels",
     "id": "f6e3-f4ec-ca4d-375a",
-    "revision": 56,
+    "revision": 57,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -12998,7 +12998,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "Gravis Armour is a bulk multi-layered heavy assault Armour for Primaris. It provides a 3+ Armour save and grants the wearer +1 to their Toughness (T) characteristic. The wearers Movement (M) Characteristic is decreased by 1\". The model gains the Bulky (2) special rule. If a model wearing Gravis Armour is hit by a weapon with the Blast or Large Blast special rule, decrease the AP of the weapon by 1 (e.g 3 becomes 4) for the purposes of resolving that hit. The model gains the Relentless Special rule."
+                            "$text": "Gravis Armour is a bulk multi-layered heavy assault Armour for Primaris. It provides a 3+ Armour save and grants the wearer +1 to their Toughness (T) characteristic. The wearers Movement (M) Characteristic is decreased by 1\". The model gains the Bulky (2) special rule. If a model wearing Gravis Armour is hit by a weapon with the Blast special rule, decrease the AP of the weapon by 1 (e.g 3 becomes 4) for the purposes of resolving that hit. The model gains the Relentless Special rule."
                           }
                         ]
                       }
@@ -38803,7 +38803,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "Gravis Armour is a bulk multi-layered heavy assault Armour for Primaris. It provides a 3+ Armour save and grants the wearer +1 to their Toughness (T) characteristic. The wearers Movement (M) Characteristic is decreased by 1\". The model gains the Bulky (2) special rule. If a model wearing Gravis Armour is hit by a weapon with the Blast or Large Blast special rule, decrease the AP of the weapon by 1 (e.g 3 becomes 4) for the purposes of resolving that hit. The model gains the Relentless Special rule."
+                            "$text": "Gravis Armour is a bulk multi-layered heavy assault Armour for Primaris. It provides a 3+ Armour save and grants the wearer +1 to their Toughness (T) characteristic. The wearers Movement (M) Characteristic is decreased by 1\". The model gains the Bulky (2) special rule. If a model wearing Gravis Armour is hit by a weapon with the Blast special rule, decrease the AP of the weapon by 1 (e.g 3 becomes 4) for the purposes of resolving that hit. The model gains the Relentless Special rule."
                           }
                         ]
                       }
@@ -44726,7 +44726,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "A model with this warlord trait and his attached unit may select to gain the benefit of one of the following special rules at the start of each Battle Round:\n\n- Fast (1)\n- Preferred Enemy (Infantry).\n- Tank Hunter.\n- Siege Attacker."
+                    "$text": "A model with this warlord trait and his attached unit may select to gain the benefit of one of the following special rules at the start of each Battle Round:\n\n- Fast (1)\n- Preferred Enemy (Infantry).\n- Tank Hunters.\n- Siege Attacker."
                   }
                 ]
               }
@@ -44767,7 +44767,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "A model with this Warlord trait and any attached unit gains the Monster Hunter special rule. While the Warlord is engaged in Combat with an enemy unit which contains a unit with the Character special rule, the first wound inflicted by this Warlord is treated as having the Precision Hits special rule."
+                    "$text": "A model with this Warlord trait and any attached unit gains the Monster Hunter special rule. While the Warlord is engaged in Combat with an enemy unit which contains a unit with the Character special rule, the first wound inflicted by this Warlord is treated as having the Precision (2+) special rule."
                   }
                 ]
               }
@@ -45152,7 +45152,7 @@
         "name": "Bodyguard Circle",
         "id": "8f51-1f16-b460-2530",
         "hidden": false,
-        "description": "When this unit is targeted for an attack, all wounds must be allocated to Deathwing Companion models first before any other models even if the weapon that cause the wound has the Precision Strikes special rule."
+        "description": "When this unit is targeted for an attack, all wounds must be allocated to Deathwing Companion models first before any other models even if the weapon that cause the wound has the Precision (2+) special rule."
       },
       {
         "name": "The Keeper of the Keys",

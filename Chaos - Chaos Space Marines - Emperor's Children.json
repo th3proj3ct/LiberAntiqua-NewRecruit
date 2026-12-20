@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Chaos - Chaos Space Marines - Emperor's Children",
     "id": "6600-9702-0094-07db",
-    "revision": 38,
+    "revision": 39,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -105229,7 +105229,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "While a Warlord with this trait is attached to a unit, it may not have wounds assigned to it, even if the weapon which caused the wound has the Precision Hits special rule. In addition, all friendly units that can draw visibility to your Warlord gain +1 to their Leadership (LD) characteristic."
+                    "$text": "While a Warlord with this trait is attached to a unit, it may not have wounds assigned to it, even if the weapon which caused the wound has the Precision (2+) special rule. In addition, all friendly units that can draw visibility to your Warlord gain +1 to their Leadership (LD) characteristic."
                   }
                 ]
               }
@@ -105317,7 +105317,7 @@
         "name": "Perfect Form",
         "id": "ca13-385c-57b4-e21d",
         "hidden": false,
-        "description": "At Initiative Step 10, a unit with this special rule must select one of the following stances to take until the end of the Phase:\n\n- The Perfect Guard: The unit gains the Feel no Pain (5+) special rule.\n- The Perfect Strike: The unit gains the Precision Hits special rule on all Melee weapons it is equipped.\n- Perfect Sweep: This unit gains the Sweeping (1) special rule on all Melee weapons it is equipped with."
+        "description": "At Initiative Step 10, a unit with this special rule must select one of the following stances to take until the end of the Phase:\n\n- The Perfect Guard: The unit gains the Feel no Pain (5+) special rule.\n- The Perfect Strike: The unit gains the Precision (2+) special rule on all Melee weapons it is equipped.\n- Perfect Sweep: This unit gains the Sweeping (1) special rule on all Melee weapons it is equipped with."
       },
       {
         "name": "Enthralling Hypnosis",

@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Drukhari",
     "id": "f168-34a3-ae73-a905",
-    "revision": 47,
+    "revision": 48,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -33393,7 +33393,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "The equipped model gains the Adamantium Will, Deny the Witch and Indomitable Spirit (2+) special rule."
+                    "$text": "The equipped model gains the Adamantium Will and Indomitable Spirit (2+) special rule."
                   }
                 ]
               }
@@ -34001,7 +34001,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "The Warlord gains the Precision Hits special rule on all Melee type weapons they are equipped with."
+                    "$text": "The Warlord gains the Precision (2+) special rule on all Melee type weapons they are equipped with."
                   }
                 ]
               }

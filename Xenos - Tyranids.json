@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Tyranids",
     "id": "9269-86be-2894-7432",
-    "revision": 37,
+    "revision": 38,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -29852,7 +29852,7 @@
         "name": "Synapse",
         "id": "0679-4d4b-c004-cf76",
         "hidden": false,
-        "description": "This special rule confers the following effects:\n- Friendly Tyranid units within 12\" of a Tyranid unit with this special rule have the Stubborn special rule and change their Leadership (LD) Characteristic to 10 unless higher.\n- Friendly Tyranid Units within Synapse automatically Rally at the start of their movement phase.\n- Tyranid Units that are not within Synapse range of a model with this special rule have the Frenzy Special Rule instead and use their base Leadership (LD) Characteristic.\n- The unit with this special rule gains the Synapse keyword.\n- Tyranid units with this rule gain the benefits of the Deny the Witch and Adamantium Will special rules."
+        "description": "This special rule confers the following effects:\n- Friendly Tyranid units within 12\" of a Tyranid unit with this special rule have the Stubborn special rule and change their Leadership (LD) Characteristic to 10 unless higher.\n- Friendly Tyranid Units within Synapse automatically Rally at the start of their movement phase.\n- Tyranid Units that are not within Synapse range of a model with this special rule have the Frenzy Special Rule instead and use their base Leadership (LD) Characteristic.\n- The unit with this special rule gains the Synapse keyword.\n- Tyranid units with this rule gain the benefits of the Adamantium Will special rule."
       },
       {
         "name": "Lightning-Fast Reaction",
@@ -29996,7 +29996,7 @@
         "name": "Neuro-Lictor",
         "id": "e795-0c42-2252-4bce",
         "hidden": false,
-        "description": "A model with this upgrade gains the Psyker (1), Deny the Witch and Indomitable Spirit (5+) special rules."
+        "description": "A model with this upgrade gains the Psyker (1) and Indomitable Spirit (5+) special rules."
       },
       {
         "name": "Shrouding Spores",

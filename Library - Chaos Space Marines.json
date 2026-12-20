@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Library - Chaos Space Marines",
     "id": "9500-be64-5bbf-82ef",
-    "revision": 40,
+    "revision": 41,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 45,
+    "gameSystemRevision": 46,
     "authorName": "",
     "library": true,
     "type": "catalogue",
@@ -83153,7 +83153,7 @@
         "name": "Sorcerer",
         "id": "a410-4d0b-1b8d-26c4",
         "hidden": false,
-        "description": "The Chaos Champion gains the Psyker (1) and Deny the Witch special rules.\n\n- The Sorcerer may exchange their Chainsword for a Force Sword, Force Axe or Force Stave for 5pts."
+        "description": "The Chaos Champion gains the Psyker (1) special rule.\n\n- The Sorcerer may exchange their Chainsword for a Force Sword, Force Axe or Force Stave for 5pts."
       },
       {
         "name": "Dark Apostle",
@@ -83177,7 +83177,7 @@
         "name": "Sorcerer Lord",
         "id": "52c9-205c-8fd0-03d2",
         "hidden": false,
-        "description": "The Chaos Lord gains the Psyker (1) and Deny the Witch special rules.\n\n- The Sorcerer Lord may gain Psyker (2) for 10pts.\n- The Sorcerer Lord may exchange their Chainsword/Power Sword for a Force Sword, Force Axe or Force Stave for 5pts."
+        "description": "The Chaos Lord gains the Psyker (1) special rule.\n\n- The Sorcerer Lord may gain Psyker (2) for 10pts.\n- The Sorcerer Lord may exchange their Chainsword/Power Sword for a Force Sword, Force Axe or Force Stave for 5pts."
       },
       {
         "name": "Master of Possessions",
@@ -83189,7 +83189,7 @@
         "name": "Lord Discordant",
         "id": "1871-764a-f6f3-f1e8",
         "hidden": false,
-        "description": "The Chaos Lord gains a Daemonic Steed and Heavy Flamer. Additionally, the Chaos Lord exchanges their Chainsword for a Chain Glaive. The Chaos Lord gains the Battle Smith (1) and Tank Hunter special rules.\n\n- The Lord Discordant may exchange their Heavy Flamer for an Autocannon for 5pts."
+        "description": "The Chaos Lord gains a Daemonic Steed and Heavy Flamer. Additionally, the Chaos Lord exchanges their Chainsword for a Chain Glaive. The Chaos Lord gains the Battle Smith (1) and Tank Hunters special rules.\n\n- The Lord Discordant may exchange their Heavy Flamer for an Autocannon for 5pts."
       },
       {
         "name": "Gun Fighter",
