@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Orks",
     "id": "cb43-858f-1809-63a0",
-    "revision": 15,
+    "revision": 16,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -905,7 +905,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
+                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Twin-Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
                       }
                     ]
                   }
@@ -7693,7 +7693,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
+                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Twin-Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
                       }
                     ]
                   }
@@ -12898,7 +12898,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
+                    "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Twin-Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
                   }
                 ]
               }
@@ -16206,7 +16206,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
+                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Twin-Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
                       }
                     ]
                   }
@@ -25179,7 +25179,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
+                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Twin-Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
                       }
                     ]
                   }
@@ -26128,7 +26128,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
+                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Twin-Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
                       }
                     ]
                   }
@@ -27844,7 +27844,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
+                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Twin-Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
                       }
                     ]
                   }
@@ -37064,7 +37064,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
+                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Twin-Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
                       }
                     ]
                   }
@@ -37825,7 +37825,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
+                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Twin-Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
                       }
                     ]
                   }
@@ -38586,7 +38586,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
+                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Twin-Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
                       }
                     ]
                   }
@@ -39340,7 +39340,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
+                        "$text": "Once per game, in the Shooting Phase a model equipped with this wargear gains the Twin-Linked special rule on all Pistol, Assault and Rapid Fire weapons it is equipped with until the end of the Phase."
                       }
                     ]
                   }

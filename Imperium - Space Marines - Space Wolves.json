@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Space Wolves",
     "id": "e070-62d2-5c1c-4aa5",
-    "revision": 49,
+    "revision": 50,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -117819,7 +117819,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this Relic gains the Linked special rule on all equipped Shooting Weapons. In addition, the bearer and any attached unit gain the Ignores Cover special rule on their equipped Shooting Weapons."
+                    "$text": "A model equipped with this Relic gains the Twin-Linked special rule on all equipped Shooting Weapons. In addition, the bearer and any attached unit gain the Ignores Cover special rule on their equipped Shooting Weapons."
                   }
                 ]
               }

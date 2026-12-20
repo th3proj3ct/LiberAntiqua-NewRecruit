@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Imperium - Adeptus Mechanicus",
     "id": "3e9a-d4f4-e656-98d4",
-    "revision": 20,
+    "revision": 21,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -30787,7 +30787,7 @@
         "name": "Ordo Logi",
         "id": "b45e-3a93-acbc-8daa",
         "hidden": false,
-        "description": "This unit gains the Linked special rule on all Shooting Weapons it is equipped with."
+        "description": "This unit gains the Twin-Linked special rule on all Shooting Weapons it is equipped with."
       },
       {
         "name": "Ordo Reductor",

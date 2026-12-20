@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Leagues of Votann",
     "id": "9e35-0791-f7cd-f033",
-    "revision": 15,
+    "revision": 16,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -1155,7 +1155,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear gains the Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
+                    "$text": "A model equipped with this wargear gains the Twin-Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
                   }
                 ]
               }
@@ -1412,7 +1412,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear gains the Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
+                    "$text": "A model equipped with this wargear gains the Twin-Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
                   }
                 ]
               }
@@ -3090,7 +3090,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear gains the Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
+                    "$text": "A model equipped with this wargear gains the Twin-Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
                   }
                 ]
               }
@@ -3942,7 +3942,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear gains the Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
+                    "$text": "A model equipped with this wargear gains the Twin-Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
                   }
                 ]
               }
@@ -5568,7 +5568,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear gains the Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
+                    "$text": "A model equipped with this wargear gains the Twin-Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
                   }
                 ]
               }
@@ -7009,7 +7009,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear gains the Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
+                    "$text": "A model equipped with this wargear gains the Twin-Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
                   }
                 ]
               }
@@ -9914,7 +9914,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear gains the Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
+                    "$text": "A model equipped with this wargear gains the Twin-Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
                   }
                 ]
               }
@@ -10948,7 +10948,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear gains the Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
+                    "$text": "A model equipped with this wargear gains the Twin-Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
                   }
                 ]
               }
@@ -11301,7 +11301,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear gains the Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
+                    "$text": "A model equipped with this wargear gains the Twin-Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
                   }
                 ]
               }
@@ -11980,7 +11980,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear gains the Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
+                    "$text": "A model equipped with this wargear gains the Twin-Linked special rule on all Ranged weapons they are equipped with when targeting an enemy unit with a Grudge Token."
                   }
                 ]
               }

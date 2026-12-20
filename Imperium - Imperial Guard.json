@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Imperium - Imperial Guard",
     "id": "7ed0-cc87-c396-3f41",
-    "revision": 23,
+    "revision": 24,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -76287,7 +76287,7 @@
         "name": "Armageddon Steel Legion",
         "id": "c868-187f-c382-6d8a",
         "hidden": false,
-        "description": "All Imperial Guard units in your army replace the [Regiment] keyword with the Armageddon Steel Legion keyword. Units with the Armageddon Steel Legion keyword in your army gain the following special rules:\n\n- Armoured Raiders: Armageddon Steel Legion Infantry units gain the Linked special rule during the turn they Disembark from a Transport. This does not apply to Emergency Disembarkation as a result of the Transport being destroyed.\n- Preferred Doctrine: If your army is not using the Mechanized Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War. You may not take the Tempestus Drop Force Rite of War."
+        "description": "All Imperial Guard units in your army replace the [Regiment] keyword with the Armageddon Steel Legion keyword. Units with the Armageddon Steel Legion keyword in your army gain the following special rules:\n\n- Armoured Raiders: Armageddon Steel Legion Infantry units gain the Twin-Linked special rule during the turn they Disembark from a Transport. This does not apply to Emergency Disembarkation as a result of the Transport being destroyed.\n- Preferred Doctrine: If your army is not using the Mechanized Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War. You may not take the Tempestus Drop Force Rite of War."
       },
       {
         "name": "Attilan Rough Riders",

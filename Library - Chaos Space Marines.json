@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Library - Chaos Space Marines",
     "id": "9500-be64-5bbf-82ef",
-    "revision": 38,
+    "revision": 39,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -83105,7 +83105,7 @@
         "name": "Black Legion",
         "id": "6621-9737-71d9-8e14",
         "hidden": false,
-        "description": "All Space Marine units change their [Legion] keyword to Black Legion. All units with the Black Legion Keyword gain the Allegiance: Black Legion special rule. The Allegiance: Black Legion special rule consists of the following rules:\n\n- Black Crusaders: Black Legion units gain the Hatred (Imperium) special rule. In addition, all Black Legion units which arrive via Deep Strike, gain the Linked special rule on all equipped Shooting weapons they have until the start of their next turn.\n- 10,000 Years of Hatred: A Black Legion army must play 1 additional Battle Round when fighting an Imperium Keyword army. If Abaddon, the Despoiler is in your army, he must be your Warlord."
+        "description": "All Space Marine units change their [Legion] keyword to Black Legion. All units with the Black Legion Keyword gain the Allegiance: Black Legion special rule. The Allegiance: Black Legion special rule consists of the following rules:\n\n- Black Crusaders: Black Legion units gain the Hatred (Imperium) special rule. In addition, all Black Legion units which arrive via Deep Strike, gain the Twin-Linked special rule on all equipped Shooting weapons they have until the start of their next turn.\n- 10,000 Years of Hatred: A Black Legion army must play 1 additional Battle Round when fighting an Imperium Keyword army. If Abaddon, the Despoiler is in your army, he must be your Warlord."
       },
       {
         "name": "Let the Galaxy Burn",

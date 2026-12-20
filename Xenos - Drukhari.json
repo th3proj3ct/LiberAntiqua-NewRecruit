@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Drukhari",
     "id": "f168-34a3-ae73-a905",
-    "revision": 45,
+    "revision": 46,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -1325,7 +1325,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this Wargear and any embarked units gain the Linked special rule on all Splinter weapons they are equipped with. For the purposes of this special rule, a 'Splinter weapon' is any weapon listed under the 'Splinter Weapon' section of the wargear."
+                    "$text": "A unit with this Wargear and any embarked units gain the Twin-Linked special rule on all Splinter weapons they are equipped with. For the purposes of this special rule, a 'Splinter weapon' is any weapon listed under the 'Splinter Weapon' section of the wargear."
                   }
                 ]
               }
@@ -16638,7 +16638,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this Wargear and any embarked units gain the Linked special rule on all Splinter weapons they are equipped with. For the purposes of this special rule, a 'Splinter weapon' is any weapon listed under the 'Splinter Weapon' section of the wargear."
+                    "$text": "A unit with this Wargear and any embarked units gain the Twin-Linked special rule on all Splinter weapons they are equipped with. For the purposes of this special rule, a 'Splinter weapon' is any weapon listed under the 'Splinter Weapon' section of the wargear."
                   }
                 ]
               }
@@ -25143,7 +25143,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this Wargear and any embarked units gain the Linked special rule on all Splinter weapons they are equipped with. For the purposes of this special rule, a 'Splinter weapon' is any weapon listed under the 'Splinter Weapon' section of the wargear."
+                    "$text": "A unit with this Wargear and any embarked units gain the Twin-Linked special rule on all Splinter weapons they are equipped with. For the purposes of this special rule, a 'Splinter weapon' is any weapon listed under the 'Splinter Weapon' section of the wargear."
                   }
                 ]
               },
@@ -25711,7 +25711,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this Wargear and any embarked units gain the Linked special rule on all Splinter weapons they are equipped with. For the purposes of this special rule, a 'Splinter weapon' is any weapon listed under the 'Splinter Weapon' section of the wargear."
+                    "$text": "A unit with this Wargear and any embarked units gain the Twin-Linked special rule on all Splinter weapons they are equipped with. For the purposes of this special rule, a 'Splinter weapon' is any weapon listed under the 'Splinter Weapon' section of the wargear."
                   }
                 ]
               },
@@ -26335,7 +26335,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this Wargear and any embarked units gain the Linked special rule on all Splinter weapons they are equipped with. For the purposes of this special rule, a 'Splinter weapon' is any weapon listed under the 'Splinter Weapon' section of the wargear."
+                    "$text": "A unit with this Wargear and any embarked units gain the Twin-Linked special rule on all Splinter weapons they are equipped with. For the purposes of this special rule, a 'Splinter weapon' is any weapon listed under the 'Splinter Weapon' section of the wargear."
                   }
                 ]
               },
