@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Harlequins",
     "id": "9fcc-bd14-f086-b414",
-    "revision": 19,
+    "revision": 20,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 46,
@@ -3717,56 +3717,6 @@
                     "id": "7158-1260-b97b-2ceb",
                     "hidden": false,
                     "targetId": "2bd9-8a7a-4bac-3c9a",
-                    "type": "rule"
-                  }
-                ]
-              },
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Gloomspider",
-                "id": "e2f9-d683-593f-c775",
-                "hidden": false,
-                "constraints": [
-                  {
-                    "id": "714d-0c2f-bdd3-e508",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Gloomspider",
-                    "id": "0d4c-ea51-da15-7249",
-                    "hidden": false,
-                    "typeId": "efcf-5efa-7e75-dab5",
-                    "typeName": "Wargear",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "0848-2579-01a2-b0e3",
-                        "$text": ""
-                      }
-                    ]
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Points",
-                    "typeId": "3eeb-bbbf-81ad-cd76",
-                    "value": 10
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "name": "Gloomspider",
-                    "id": "1655-eaf9-06da-b824",
-                    "hidden": false,
-                    "targetId": "72c7-3dfd-bcb6-4f55",
                     "type": "rule"
                   }
                 ]
@@ -10739,12 +10689,6 @@
         "id": "2bd9-8a7a-4bac-3c9a",
         "hidden": false,
         "description": "One Shadowseer model in your army may be upgraded to the Agent of Pandemonium. All units within 3\" of this unit in the Combat Phase gain the Gets Hot! special rule on all equipped Melee weapons."
-      },
-      {
-        "name": "Gloomspider",
-        "id": "72c7-3dfd-bcb6-4f55",
-        "hidden": false,
-        "description": "One Shadowseer model in your army may be upgraded to the Gloomspider."
       },
       {
         "name": "Blitz",

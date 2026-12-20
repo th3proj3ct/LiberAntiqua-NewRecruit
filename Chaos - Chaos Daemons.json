@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Chaos - Chaos Daemons",
     "id": "7cbb-03d0-5dde-bcde",
-    "revision": 20,
+    "revision": 21,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 46,
@@ -14180,50 +14180,7 @@
                 "value": 0
               }
             ],
-            "infoLinks": [],
-            "selectionEntries": [
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Chanting Horrors",
-                "id": "baab-4aca-1c82-159a",
-                "hidden": false,
-                "constraints": [
-                  {
-                    "id": "d9ac-c93f-cbb7-4087",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Chanting Horrors",
-                    "id": "ccc8-4dcc-b708-b867",
-                    "hidden": false,
-                    "typeId": "efcf-5efa-7e75-dab5",
-                    "typeName": "Wargear",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "No effect in this game."
-                      }
-                    ]
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Points",
-                    "typeId": "3eeb-bbbf-81ad-cd76",
-                    "value": 5
-                  }
-                ]
-              }
-            ]
+            "infoLinks": []
           }
         ],
         "costs": [
@@ -14750,49 +14707,6 @@
                 "targetId": "fd7a-8ff2-5392-da4c",
                 "type": "rule"
               }
-            ],
-            "selectionEntries": [
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Chanting Horrors",
-                "id": "36c6-e50c-38f1-f4eb",
-                "hidden": false,
-                "constraints": [
-                  {
-                    "id": "d306-fd45-3ced-ec82",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Chanting Horrors",
-                    "id": "0f4c-0764-cbb9-1f10",
-                    "hidden": false,
-                    "typeId": "efcf-5efa-7e75-dab5",
-                    "typeName": "Wargear",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "No effect in this game."
-                      }
-                    ]
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Points",
-                    "typeId": "3eeb-bbbf-81ad-cd76",
-                    "value": 5
-                  }
-                ]
-              }
             ]
           }
         ],
@@ -15298,50 +15212,7 @@
                 "value": 0
               }
             ],
-            "infoLinks": [],
-            "selectionEntries": [
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Chanting Horrors",
-                "id": "b788-1b77-c088-55b2",
-                "hidden": false,
-                "constraints": [
-                  {
-                    "id": "ff8a-71f7-95de-3e70",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Chanting Horrors",
-                    "id": "4d9f-2712-f7c7-b5eb",
-                    "hidden": false,
-                    "typeId": "efcf-5efa-7e75-dab5",
-                    "typeName": "Wargear",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "No effect in this game."
-                      }
-                    ]
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Points",
-                    "typeId": "3eeb-bbbf-81ad-cd76",
-                    "value": 5
-                  }
-                ]
-              }
-            ]
+            "infoLinks": []
           }
         ],
         "costs": [
