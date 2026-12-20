@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Drukhari",
     "id": "f168-34a3-ae73-a905",
-    "revision": 40,
+    "revision": 41,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 41,
@@ -5730,68 +5730,7 @@
                 "value": 0
               }
             ],
-            "infoLinks": [],
-            "selectionEntries": [
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Hardened Chitin",
-                "id": "e72f-666a-70a5-1625",
-                "hidden": true,
-                "constraints": [
-                  {
-                    "id": "bda1-e47d-cf19-1548",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Hardened Chitin",
-                    "id": "bbba-45c8-c81c-65a2",
-                    "hidden": false,
-                    "typeId": "efcf-5efa-7e75-dab5",
-                    "typeName": "Wargear",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "It confers a 4+ Armour Save."
-                      }
-                    ]
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Points",
-                    "typeId": "3eeb-bbbf-81ad-cd76",
-                    "value": 3
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "field": "hidden",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "f7bb-ee3e-8ee0-d8cc",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "greaterThan",
-                        "value": 0
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
+            "infoLinks": []
           }
         ],
         "costs": [
@@ -24107,68 +24046,7 @@
                 "value": 0
               }
             ],
-            "infoLinks": [],
-            "selectionEntries": [
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Hardened Chitin",
-                "id": "ed06-45b4-fe0f-576e",
-                "hidden": true,
-                "constraints": [
-                  {
-                    "id": "5440-90ef-7a73-927b",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Hardened Chitin",
-                    "id": "11df-d4b5-d568-d55f",
-                    "hidden": false,
-                    "typeId": "efcf-5efa-7e75-dab5",
-                    "typeName": "Wargear",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "It confers a 4+ Armour Save."
-                      }
-                    ]
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Points",
-                    "typeId": "3eeb-bbbf-81ad-cd76",
-                    "value": 3
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "field": "hidden",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "f7bb-ee3e-8ee0-d8cc",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "greaterThan",
-                        "value": 0
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
+            "infoLinks": []
           }
         ],
         "costs": [
@@ -24537,68 +24415,7 @@
                 "value": 105
               }
             ],
-            "infoLinks": [],
-            "selectionEntries": [
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Hardened Chitin",
-                "id": "b6e4-4c9e-967d-03e3",
-                "hidden": true,
-                "constraints": [
-                  {
-                    "id": "4691-fc34-067d-636e",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Hardened Chitin",
-                    "id": "4661-dbcc-3804-e98c",
-                    "hidden": false,
-                    "typeId": "efcf-5efa-7e75-dab5",
-                    "typeName": "Wargear",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "It confers a 4+ Armour Save."
-                      }
-                    ]
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Points",
-                    "typeId": "3eeb-bbbf-81ad-cd76",
-                    "value": 3
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "field": "hidden",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "f7bb-ee3e-8ee0-d8cc",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "greaterThan",
-                        "value": 0
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
+            "infoLinks": []
           }
         ],
         "costs": [
@@ -24995,68 +24812,7 @@
                 "value": 85
               }
             ],
-            "infoLinks": [],
-            "selectionEntries": [
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Hardened Chitin",
-                "id": "072b-33f0-e150-dac2",
-                "hidden": true,
-                "constraints": [
-                  {
-                    "id": "e197-776f-a597-53b5",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Hardened Chitin",
-                    "id": "6630-1aca-aa36-5ed8",
-                    "hidden": false,
-                    "typeId": "efcf-5efa-7e75-dab5",
-                    "typeName": "Wargear",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "It confers a 4+ Armour Save."
-                      }
-                    ]
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Points",
-                    "typeId": "3eeb-bbbf-81ad-cd76",
-                    "value": 3
-                  }
-                ],
-                "modifiers": [
-                  {
-                    "type": "set",
-                    "field": "hidden",
-                    "value": false,
-                    "conditions": [
-                      {
-                        "field": "selections",
-                        "scope": "force",
-                        "childId": "f7bb-ee3e-8ee0-d8cc",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "greaterThan",
-                        "value": 0
-                      }
-                    ]
-                  }
-                ]
-              }
-            ]
+            "infoLinks": []
           }
         ],
         "costs": [
