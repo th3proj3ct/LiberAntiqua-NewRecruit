@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Harlequins",
     "id": "9fcc-bd14-f086-b414",
-    "revision": 12,
+    "revision": 13,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 41,
@@ -2727,7 +2727,7 @@
               {
                 "name": "Points",
                 "typeId": "3eeb-bbbf-81ad-cd76",
-                "value": 22
+                "value": 32
               }
             ],
             "infoLinks": [
@@ -3417,7 +3417,7 @@
           {
             "name": "Points",
             "typeId": "3eeb-bbbf-81ad-cd76",
-            "value": 85
+            "value": 95
           }
         ],
         "entryLinks": [
