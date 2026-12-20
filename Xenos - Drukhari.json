@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Drukhari",
     "id": "f168-34a3-ae73-a905",
-    "revision": 33,
+    "revision": 34,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 41,
@@ -698,11 +698,11 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Phantasm Grenade",
-                    "id": "a02f-9c28-badd-d1d5",
+                    "name": "Phantasm Grenade Launcher",
+                    "id": "bf8d-6456-6e7c-8d09",
                     "hidden": false,
                     "import": true,
-                    "targetId": "e23c-6885-99db-67e7",
+                    "targetId": "e252-d845-5719-9108",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -3340,11 +3340,11 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Phantasm Grenade",
-                    "id": "de05-ee64-cf79-8071",
+                    "name": "Phantasm Grenade Launcher",
+                    "id": "600f-5e89-8c6f-17d2",
                     "hidden": false,
                     "import": true,
-                    "targetId": "e23c-6885-99db-67e7",
+                    "targetId": "e252-d845-5719-9108",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -7589,15 +7589,15 @@
                 ]
               },
               {
-                "name": "Phantasm Grenade",
-                "id": "cdb5-fc57-f3b4-de67",
+                "name": "Phantasm Grenade Launcher",
+                "id": "77bd-1a8b-2f26-b364",
                 "hidden": false,
                 "import": true,
-                "targetId": "e23c-6885-99db-67e7",
+                "targetId": "e252-d845-5719-9108",
                 "type": "selectionEntry",
                 "constraints": [
                   {
-                    "id": "0f01-4d38-0146-40e5",
+                    "id": "36ef-ea0e-9735-485b",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -7606,7 +7606,7 @@
                     "value": 1
                   },
                   {
-                    "id": "f45c-cd41-99ec-8c22",
+                    "id": "1bdc-9347-739f-afc0",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -8950,11 +8950,11 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Phantasm Grenade",
-                    "id": "c0ad-4b46-e1e5-ee7b",
+                    "name": "Phantasm Grenade Launcher",
+                    "id": "c19c-da65-1bfd-dce8",
                     "hidden": false,
                     "import": true,
-                    "targetId": "e23c-6885-99db-67e7",
+                    "targetId": "e252-d845-5719-9108",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -11825,11 +11825,11 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Phantasm Grenade",
-                    "id": "56d2-9665-1bc1-a84a",
+                    "name": "Phantasm Grenade Launcher",
+                    "id": "d5db-ce28-03d3-f0b8",
                     "hidden": false,
                     "import": true,
-                    "targetId": "e23c-6885-99db-67e7",
+                    "targetId": "e252-d845-5719-9108",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -12471,11 +12471,11 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Phantasm Grenade",
-                    "id": "c3e8-6d06-a4fc-5c64",
+                    "name": "Phantasm Grenade Launcher",
+                    "id": "7f36-6b16-ccca-c03f",
                     "hidden": false,
                     "import": true,
-                    "targetId": "e23c-6885-99db-67e7",
+                    "targetId": "e252-d845-5719-9108",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -13423,11 +13423,11 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Phantasm Grenade",
-                    "id": "99f4-ed94-a893-31a7",
+                    "name": "Phantasm Grenade Launcher",
+                    "id": "f476-0d1f-2ba6-ecf2",
                     "hidden": false,
                     "import": true,
-                    "targetId": "e23c-6885-99db-67e7",
+                    "targetId": "e252-d845-5719-9108",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -16883,11 +16883,11 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Phantasm Grenade",
-                    "id": "48ce-195b-6f57-c8f4",
+                    "name": "Phantasm Grenade Launcher",
+                    "id": "5ada-d9a6-68b4-6c81",
                     "hidden": false,
                     "import": true,
-                    "targetId": "e23c-6885-99db-67e7",
+                    "targetId": "e252-d845-5719-9108",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -21609,11 +21609,11 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Phantasm Grenade",
-                    "id": "bab8-988e-9747-2efb",
+                    "name": "Phantasm Grenade Launcher",
+                    "id": "7d25-cc96-a8fa-cec5",
                     "hidden": false,
                     "import": true,
-                    "targetId": "e23c-6885-99db-67e7",
+                    "targetId": "e252-d845-5719-9108",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -22042,11 +22042,11 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Phantasm Grenade",
-                    "id": "6c3e-45ba-2b7c-257a",
+                    "name": "Phantasm Grenade Launcher",
+                    "id": "18e1-c19c-1193-219a",
                     "hidden": false,
                     "import": true,
-                    "targetId": "e23c-6885-99db-67e7",
+                    "targetId": "e252-d845-5719-9108",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -31457,11 +31457,11 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Phantasm Grenade",
-                    "id": "bcbc-b9e3-bb3d-e36a",
+                    "name": "Phantasm Grenade Launcher",
+                    "id": "e4ad-42e7-9fac-dfb5",
                     "hidden": false,
                     "import": true,
-                    "targetId": "e23c-6885-99db-67e7",
+                    "targetId": "e252-d845-5719-9108",
                     "type": "selectionEntry",
                     "costs": [
                       {
@@ -32629,11 +32629,11 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Phantasm Grenade",
-                    "id": "87f3-b400-16af-e279",
+                    "name": "Phantasm Grenade Launcher",
+                    "id": "7c76-b389-566c-7b21",
                     "hidden": false,
                     "import": true,
-                    "targetId": "e23c-6885-99db-67e7",
+                    "targetId": "e252-d845-5719-9108",
                     "type": "selectionEntry",
                     "costs": [
                       {

@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Library - Weapons",
     "id": "0887-5494-3657-3904",
-    "revision": 75,
+    "revision": 76,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 41,
@@ -106114,6 +106114,103 @@
                 "name": "Traits",
                 "typeId": "3594-1953-72e3-a720",
                 "$text": "Grenade"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "upgrade",
+        "import": true,
+        "name": "Phantasm Grenade Launcher",
+        "id": "e252-d845-5719-9108",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Phantasm Grenade Launcher",
+            "id": "c618-e623-3ed6-b013",
+            "hidden": false,
+            "typeId": "58cd-f0de-b2df-250b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {
+                "name": "R",
+                "typeId": "0302-7c60-ddb0-0705",
+                "$text": "18"
+              },
+              {
+                "name": "A",
+                "typeId": "2766-08cc-4e12-7cbd",
+                "$text": "1"
+              },
+              {
+                "name": "S",
+                "typeId": "406e-4e7b-a00f-c71d",
+                "$text": "1"
+              },
+              {
+                "name": "AP",
+                "typeId": "b310-b3df-464e-2cdc",
+                "$text": "-"
+              },
+              {
+                "name": "D",
+                "typeId": "a4fd-5d10-337c-20ca",
+                "$text": "0"
+              },
+              {
+                "name": "Keywords",
+                "typeId": "a7c4-65da-cf1a-5ace",
+                "$text": "Blast (3\"), Pinning (2), Poisoned (2+)"
+              },
+              {
+                "name": "Traits",
+                "typeId": "3594-1953-72e3-a720",
+                "$text": "Venom"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Blast (X)",
+            "id": "f150-64b1-32bf-02a1",
+            "hidden": false,
+            "targetId": "5b3b-f865-e08e-7305",
+            "type": "rule",
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "name",
+                "value": "Blast (3\")"
+              }
+            ]
+          },
+          {
+            "name": "Pinning (X)",
+            "id": "381a-5afc-fe66-871e",
+            "hidden": false,
+            "targetId": "3083-55d8-4e0b-6f67",
+            "type": "rule",
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "name",
+                "value": "Pinning (2)"
+              }
+            ]
+          },
+          {
+            "name": "Poisoned (X)",
+            "id": "45ea-9af2-4e37-7959",
+            "hidden": false,
+            "targetId": "d000-8318-6a2a-2d71",
+            "type": "rule",
+            "modifiers": [
+              {
+                "type": "set",
+                "field": "name",
+                "value": "Poisoned (2+)"
               }
             ]
           }
