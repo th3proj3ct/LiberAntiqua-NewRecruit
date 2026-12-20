@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Drukhari",
     "id": "f168-34a3-ae73-a905",
-    "revision": 37,
+    "revision": 38,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 41,
@@ -21457,173 +21457,9 @@
                         ]
                       }
                     ]
-                  },
-                  {
-                    "name": "The Solarite may exchange its Shard Carbine with one of the following",
-                    "id": "ed23-ad76-a509-6e92",
-                    "hidden": false,
-                    "constraints": [
-                      {
-                        "id": "9c80-8525-bcd7-021b",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "min",
-                        "value": 0
-                      },
-                      {
-                        "id": "45e1-2a0f-11a6-9c38",
-                        "field": "selections",
-                        "scope": "parent",
-                        "shared": true,
-                        "includeChildSelections": true,
-                        "type": "max",
-                        "value": 1
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "name": "Splinter Pistol",
-                        "id": "a530-f111-14ca-85ed",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "c148-241c-e75d-c718",
-                        "type": "selectionEntry"
-                      },
-                      {
-                        "name": "Blast Pistol",
-                        "id": "fc08-783e-c757-b1a9",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "c03f-78bf-de06-14f6",
-                        "type": "selectionEntry",
-                        "costs": [
-                          {
-                            "name": "Points",
-                            "typeId": "3eeb-bbbf-81ad-cd76",
-                            "value": 15
-                          }
-                        ]
-                      }
-                    ]
                   }
                 ],
                 "defaultSelectionEntryId": "655a-3389-848e-543d"
-              },
-              {
-                "name": "The Solarite may take one of the following",
-                "id": "f4d9-e770-8abd-a99e",
-                "hidden": false,
-                "constraints": [
-                  {
-                    "id": "94b1-cade-d9a9-5b90",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "min",
-                    "value": 0
-                  },
-                  {
-                    "id": "3aca-7cff-3a4f-0c51",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "name": "Power Sword",
-                    "id": "8394-3b89-1d1d-1e1b",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "d07e-15ab-138c-2d6b",
-                    "type": "selectionEntry",
-                    "costs": [
-                      {
-                        "name": "Points",
-                        "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 5
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Agonizer",
-                    "id": "a1e8-e309-b8ec-aebe",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "192d-84be-8c18-1fc9",
-                    "type": "selectionEntry",
-                    "costs": [
-                      {
-                        "name": "Points",
-                        "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 15
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Venom Blade",
-                    "id": "975a-ef46-2127-5662",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "7454-d282-41eb-ab9e",
-                    "type": "selectionEntry",
-                    "costs": [
-                      {
-                        "name": "Points",
-                        "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 5
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "The Solarite may take a Phantasm Grenade Launcher (+15pts)",
-                "id": "4ec4-d103-f2b5-f905",
-                "hidden": false,
-                "constraints": [
-                  {
-                    "id": "7b55-c078-8fad-43db",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "min",
-                    "value": 0
-                  },
-                  {
-                    "id": "c67d-d3c0-0170-bb81",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "entryLinks": [
-                  {
-                    "name": "Phantasm Grenade Launcher",
-                    "id": "49c0-a15b-fbe5-916f",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "e252-d845-5719-9108",
-                    "type": "selectionEntry",
-                    "costs": [
-                      {
-                        "name": "Points",
-                        "typeId": "3eeb-bbbf-81ad-cd76",
-                        "value": 15
-                      }
-                    ]
-                  }
-                ]
               }
             ],
             "costs": [
@@ -21906,9 +21742,9 @@
                         "value": 0
                       },
                       {
-                        "id": "c8d6-666d-dc83-0d9e",
+                        "id": "0739-9424-b3f6-a708",
                         "field": "selections",
-                        "scope": "parent",
+                        "scope": "unit",
                         "shared": true,
                         "includeChildSelections": true,
                         "type": "max",
@@ -21962,6 +21798,15 @@
                     "id": "81f5-96e4-34c0-9d2d",
                     "field": "selections",
                     "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "52d0-31f0-c76a-cf93",
+                    "field": "selections",
+                    "scope": "unit",
                     "shared": true,
                     "includeChildSelections": true,
                     "type": "max",
@@ -22034,6 +21879,15 @@
                     "id": "ac29-4dde-f9fb-7d8c",
                     "field": "selections",
                     "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "8b0f-7417-5a0e-9d50",
+                    "field": "selections",
+                    "scope": "unit",
                     "shared": true,
                     "includeChildSelections": true,
                     "type": "max",
