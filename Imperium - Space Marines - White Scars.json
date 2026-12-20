@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Imperium - Space Marines - White Scars",
     "id": "4172-649a-52db-b476",
-    "revision": 49,
+    "revision": 50,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -91789,7 +91789,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "One unit in your army with the Character special rule, equipped with a Bike that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model with this Relic gains the Fly special rule. In addition, when the unit makes a Run move in the Movement Phase, instead of Moving a flat 6\" per the normal Bike type rules, they move an additional +12\". The equipped model also improves the value of (x) by 1 for their Hammer of Wrath special rule."
+                    "$text": "One unit in your army with the Character special rule, equipped with a Bike that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. A model with this Relic gains the Fly special rule. In addition, when the unit Advances, it adds 12\" to its Movement (M) characteristic instead of its Initiative (I). The equipped model also improves the value of (x) by 1 for their Hammer of Wrath special rule."
                   }
                 ]
               }
