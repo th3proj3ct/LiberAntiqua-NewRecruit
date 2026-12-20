@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Chaos - Chaos Space Marines - World Eaters",
     "id": "aea9-135b-15e9-b401",
-    "revision": 35,
+    "revision": 36,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -7341,7 +7341,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                        "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                       }
                     ]
                   }
@@ -7376,16 +7376,16 @@
                     ]
                   },
                   {
-                    "name": "Sprint (X)",
-                    "id": "53fe-c2e9-ec52-e2ed",
+                    "name": "Fast (X)",
+                    "id": "bdda-15a1-a9b7-9ebe",
                     "hidden": false,
-                    "targetId": "fab7-de1d-723f-323f",
+                    "targetId": "069e-5e3f-b9b1-0db4",
                     "type": "rule",
                     "modifiers": [
                       {
                         "type": "set",
                         "field": "name",
-                        "value": "Sprint (1)"
+                        "value": "Fast (1)"
                       }
                     ]
                   }
@@ -26593,7 +26593,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -26621,16 +26621,16 @@
                         ]
                       },
                       {
-                        "name": "Sprint (X)",
-                        "id": "722d-ea41-2d39-3c0f",
+                        "name": "Fast (X)",
+                        "id": "a7b1-8777-1dee-1ee6",
                         "hidden": false,
-                        "targetId": "fab7-de1d-723f-323f",
+                        "targetId": "069e-5e3f-b9b1-0db4",
                         "type": "rule",
                         "modifiers": [
                           {
                             "type": "set",
                             "field": "name",
-                            "value": "Sprint (1)"
+                            "value": "Fast (1)"
                           }
                         ]
                       }
@@ -31314,7 +31314,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -31342,16 +31342,16 @@
                         ]
                       },
                       {
-                        "name": "Sprint (X)",
-                        "id": "c83c-514c-5ada-faba",
+                        "name": "Fast (X)",
+                        "id": "6049-9303-8256-a3f4",
                         "hidden": false,
-                        "targetId": "fab7-de1d-723f-323f",
+                        "targetId": "069e-5e3f-b9b1-0db4",
                         "type": "rule",
                         "modifiers": [
                           {
                             "type": "set",
                             "field": "name",
-                            "value": "Sprint (1)"
+                            "value": "Fast (1)"
                           }
                         ]
                       }
@@ -36381,7 +36381,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -36409,16 +36409,16 @@
                         ]
                       },
                       {
-                        "name": "Sprint (X)",
-                        "id": "a493-cef3-6c1f-b143",
+                        "name": "Fast (X)",
+                        "id": "66df-06ad-c25c-2b76",
                         "hidden": false,
-                        "targetId": "fab7-de1d-723f-323f",
+                        "targetId": "069e-5e3f-b9b1-0db4",
                         "type": "rule",
                         "modifiers": [
                           {
                             "type": "set",
                             "field": "name",
-                            "value": "Sprint (1)"
+                            "value": "Fast (1)"
                           }
                         ]
                       }
@@ -41646,16 +41646,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "0230-3b1e-7c7b-0dfd",
+            "name": "Fast (X)",
+            "id": "d23c-c076-714f-32f5",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -46982,16 +46982,16 @@
                     ]
                   },
                   {
-                    "name": "Sprint (X)",
-                    "id": "72fa-ffdf-56c0-c6b1",
+                    "name": "Fast (X)",
+                    "id": "5e50-83ab-bcca-c06e",
                     "hidden": false,
-                    "targetId": "fab7-de1d-723f-323f",
+                    "targetId": "069e-5e3f-b9b1-0db4",
                     "type": "rule",
                     "modifiers": [
                       {
                         "type": "set",
                         "field": "name",
-                        "value": "Sprint (1)"
+                        "value": "Fast (1)"
                       }
                     ]
                   }
@@ -87972,7 +87972,7 @@
         "name": "Blood Hungry",
         "id": "7adc-48a2-674e-859a",
         "hidden": false,
-        "description": "While a unit with this special rule is affected by the Frenzy special rule, it gain the Sprint (1) special rule."
+        "description": "While a unit with this special rule is affected by the Frenzy special rule, it gain the Fast (1) special rule."
       },
       {
         "name": "The Red Angel",

@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Imperial Agents",
     "id": "038e-4fda-cf5c-9386",
-    "revision": 17,
+    "revision": 18,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -3514,16 +3514,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "f6cb-dedc-8819-20cb",
+            "name": "Fast (X)",
+            "id": "4088-41b0-f1c8-c97d",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (3)"
+                "value": "Fast (3)"
               }
             ]
           },
@@ -6864,16 +6864,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "b416-c0bf-7ffd-fe70",
+            "name": "Fast (X)",
+            "id": "76d9-6c20-ef4b-ef4a",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (2)"
+                "value": "Fast (2)"
               }
             ]
           },
@@ -15871,16 +15871,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "f262-b0a3-5995-e443",
+            "name": "Fast (X)",
+            "id": "708e-e562-faf7-013d",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (2)"
+                "value": "Fast (2)"
               }
             ]
           },

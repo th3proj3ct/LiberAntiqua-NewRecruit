@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Chaos - Chaos Daemons",
     "id": "7cbb-03d0-5dde-bcde",
-    "revision": 15,
+    "revision": 16,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -84,16 +84,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "f80b-dc7e-2237-cd03",
+            "name": "Fast (X)",
+            "id": "2965-4ccc-7579-7788",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -1314,7 +1314,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A unit that includes a model equipped with this wargear gains the Sprint (1) special rule."
+                        "$text": "A unit that includes a model equipped with this wargear gains the Fast (1) special rule."
                       }
                     ]
                   }
@@ -1828,7 +1828,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A unit that includes a model equipped with this wargear gains the Sprint (1) special rule."
+                        "$text": "A unit that includes a model equipped with this wargear gains the Fast (1) special rule."
                       }
                     ]
                   }
@@ -6055,7 +6055,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A unit that includes a model equipped with this wargear gains the Sprint (1) special rule."
+                        "$text": "A unit that includes a model equipped with this wargear gains the Fast (1) special rule."
                       }
                     ]
                   }
@@ -6700,16 +6700,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "19c1-c8b6-42bf-9e42",
+            "name": "Fast (X)",
+            "id": "cf45-81bb-9e97-06d0",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -7691,16 +7691,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "8eac-6a74-e4a9-27df",
+            "name": "Fast (X)",
+            "id": "469c-9c8f-388e-8d85",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -16435,16 +16435,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "2774-28a3-3e7d-376d",
+            "name": "Fast (X)",
+            "id": "9fe0-7850-c8aa-2d56",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -19335,7 +19335,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A unit that includes a model equipped with this wargear gains the Sprint (1) special rule."
+                        "$text": "A unit that includes a model equipped with this wargear gains the Fast (1) special rule."
                       }
                     ]
                   }
@@ -19893,7 +19893,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A unit that includes a model equipped with this wargear gains the Sprint (1) special rule."
+                        "$text": "A unit that includes a model equipped with this wargear gains the Fast (1) special rule."
                       }
                     ]
                   }
@@ -20321,7 +20321,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A unit that includes a model equipped with this wargear gains the Sprint (1) special rule."
+                        "$text": "A unit that includes a model equipped with this wargear gains the Fast (1) special rule."
                       }
                     ]
                   }
@@ -21385,16 +21385,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "adcd-89a3-b6a9-620c",
+            "name": "Fast (X)",
+            "id": "d33c-fdd5-b45d-1ca5",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -23059,7 +23059,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A unit that includes a model equipped with this wargear gains the Sprint (1) special rule."
+                        "$text": "A unit that includes a model equipped with this wargear gains the Fast (1) special rule."
                       }
                     ]
                   }

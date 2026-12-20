@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Chaos - Chaos Space Marines - Emperor's Children",
     "id": "6600-9702-0094-07db",
-    "revision": 35,
+    "revision": 36,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -9029,7 +9029,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -9057,16 +9057,16 @@
                         ]
                       },
                       {
-                        "name": "Sprint (X)",
-                        "id": "2b42-a24d-4d80-b0c3",
+                        "name": "Fast (X)",
+                        "id": "4e60-31f0-fd72-eda7",
                         "hidden": false,
-                        "targetId": "fab7-de1d-723f-323f",
+                        "targetId": "069e-5e3f-b9b1-0db4",
                         "type": "rule",
                         "modifiers": [
                           {
                             "type": "set",
                             "field": "name",
-                            "value": "Sprint (1)"
+                            "value": "Fast (1)"
                           }
                         ]
                       }
@@ -14974,7 +14974,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -15002,16 +15002,16 @@
                         ]
                       },
                       {
-                        "name": "Sprint (X)",
-                        "id": "a555-d3fb-cb79-025b",
+                        "name": "Fast (X)",
+                        "id": "85ee-a67c-d8a7-cf06",
                         "hidden": false,
-                        "targetId": "fab7-de1d-723f-323f",
+                        "targetId": "069e-5e3f-b9b1-0db4",
                         "type": "rule",
                         "modifiers": [
                           {
                             "type": "set",
                             "field": "name",
-                            "value": "Sprint (1)"
+                            "value": "Fast (1)"
                           }
                         ]
                       }
@@ -21265,7 +21265,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -21293,16 +21293,16 @@
                         ]
                       },
                       {
-                        "name": "Sprint (X)",
-                        "id": "08ba-0d30-433a-9ab4",
+                        "name": "Fast (X)",
+                        "id": "3b98-6575-d266-4c65",
                         "hidden": false,
-                        "targetId": "fab7-de1d-723f-323f",
+                        "targetId": "069e-5e3f-b9b1-0db4",
                         "type": "rule",
                         "modifiers": [
                           {
                             "type": "set",
                             "field": "name",
-                            "value": "Sprint (1)"
+                            "value": "Fast (1)"
                           }
                         ]
                       }
@@ -50157,16 +50157,16 @@
                     ]
                   },
                   {
-                    "name": "Sprint (X)",
-                    "id": "459e-59dd-8127-daf3",
+                    "name": "Fast (X)",
+                    "id": "0361-575e-3c84-598a",
                     "hidden": false,
-                    "targetId": "fab7-de1d-723f-323f",
+                    "targetId": "069e-5e3f-b9b1-0db4",
                     "type": "rule",
                     "modifiers": [
                       {
                         "type": "set",
                         "field": "name",
-                        "value": "Sprint (1)"
+                        "value": "Fast (1)"
                       }
                     ]
                   }
@@ -88106,16 +88106,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "773b-232c-a761-2d60",
+            "name": "Fast (X)",
+            "id": "5af3-e038-f594-b235",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -105311,7 +105311,7 @@
         "name": "Allegiance: Emperor's Children",
         "id": "0a18-e83a-919e-0708",
         "hidden": false,
-        "description": "All units with the Emperor's Children Keyword gain the Allegiance: Emperor's Children special rule. The Allegiance: Emperor's Children special rule consists of the following rules:\n\n- Thrill Seekers:\n    - Emperor's Children units gain:\n        - The Last Stand special rule.\n        - The Sprint (1) special rules.\n- Servants of Excess:\n    - All of your units must have the Mark of Slaanesh or Slaanesh Keyword (This is included in all Emperor's Children exclusive units' profiles).\n    - You may only include allied units from Codex Chaos Daemons that have the Slaanesh Keyword.\n    - If an Emperor's Children unit loses Combat in the Combat Phase, they suffer -1 to their Leadership (LD) characteristic when making a Panic test."
+        "description": "All units with the Emperor's Children Keyword gain the Allegiance: Emperor's Children special rule. The Allegiance: Emperor's Children special rule consists of the following rules:\n\n- Thrill Seekers:\n    - Emperor's Children units gain:\n        - The Last Stand special rule.\n        - The Fast (1) special rules.\n- Servants of Excess:\n    - All of your units must have the Mark of Slaanesh or Slaanesh Keyword (This is included in all Emperor's Children exclusive units' profiles).\n    - You may only include allied units from Codex Chaos Daemons that have the Slaanesh Keyword.\n    - If an Emperor's Children unit loses Combat in the Combat Phase, they suffer -1 to their Leadership (LD) characteristic when making a Panic test."
       },
       {
         "name": "Perfect Form",

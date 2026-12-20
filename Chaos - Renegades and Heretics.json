@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Chaos - Renegades and Heretics",
     "id": "cbf0-38ef-ff80-e1ff",
-    "revision": 22,
+    "revision": 23,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -5559,16 +5559,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "6dc6-7fa9-60e8-69e7",
+            "name": "Fast (X)",
+            "id": "9d66-774b-9b9e-10e8",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -9086,16 +9086,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "fc62-e578-92de-c993",
+            "name": "Fast (X)",
+            "id": "4432-b97d-5230-3cdd",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -12033,7 +12033,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Sprint (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
+                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Fast (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
                       }
                     ]
                   }
@@ -13870,7 +13870,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Sprint (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
+                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Fast (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
                       }
                     ]
                   }
@@ -17504,7 +17504,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Sprint (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
+                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Fast (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
                       }
                     ]
                   }
@@ -19250,7 +19250,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Sprint (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
+                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Fast (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
                       }
                     ]
                   }
@@ -21010,7 +21010,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Sprint (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
+                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Fast (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
                       }
                     ]
                   }
@@ -21746,7 +21746,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with a Hunting Rig has a 3+ Armor save. In addition, the Hunting Rig is equipped with 2 Lightning Claws and 2 Storm Bolters. The Equipped model increases its Strength (S) & Toughness (T) characteristics by 2 and its Wounds (W) Characteristics by 1. The Equipped model gains the Sprint (1), Fleet, Firing Protocols (2), Regeneration and Relentless special rules."
+                    "$text": "A model equipped with a Hunting Rig has a 3+ Armor save. In addition, the Hunting Rig is equipped with 2 Lightning Claws and 2 Storm Bolters. The Equipped model increases its Strength (S) & Toughness (T) characteristics by 2 and its Wounds (W) Characteristics by 1. The Equipped model gains the Fast (1), Fleet, Firing Protocols (2), Regeneration and Relentless special rules."
                   }
                 ]
               }
@@ -22109,16 +22109,16 @@
             ],
             "infoLinks": [
               {
-                "name": "Sprint (X)",
-                "id": "9104-0962-0136-c8ce",
+                "name": "Fast (X)",
+                "id": "f867-5f30-26bb-8ee6",
                 "hidden": false,
-                "targetId": "fab7-de1d-723f-323f",
+                "targetId": "069e-5e3f-b9b1-0db4",
                 "type": "rule",
                 "modifiers": [
                   {
                     "type": "set",
                     "field": "name",
-                    "value": "Sprint (1)"
+                    "value": "Fast (1)"
                   }
                 ]
               },
@@ -22731,7 +22731,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Sprint (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
+                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Fast (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
                       }
                     ]
                   }
@@ -27723,16 +27723,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "8093-a421-5184-87d2",
+            "name": "Fast (X)",
+            "id": "9e00-7a47-f99b-ad01",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -28294,16 +28294,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "793a-e072-16ba-2d3f",
+            "name": "Fast (X)",
+            "id": "8cc6-2945-1d22-eccc",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -46723,7 +46723,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Sprint (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
+                    "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Fast (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
                   }
                 ]
               },
@@ -47462,7 +47462,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Sprint (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
+                    "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Fast (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
                   }
                 ]
               },
@@ -58521,16 +58521,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "73a7-1dca-0e7e-c334",
+            "name": "Fast (X)",
+            "id": "1929-4f61-9c59-7319",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -60830,16 +60830,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "cf54-f21b-4902-537e",
+            "name": "Fast (X)",
+            "id": "492a-d996-73f2-3b29",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -61213,16 +61213,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "0730-03c1-e090-0de8",
+            "name": "Fast (X)",
+            "id": "3ff0-654f-d92f-805b",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -61750,16 +61750,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "5a0f-e28b-92e7-acd0",
+            "name": "Fast (X)",
+            "id": "847d-41d7-9662-9165",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           }
@@ -67533,7 +67533,7 @@
         "name": "Cocktail of Excess",
         "id": "2727-6186-2c3c-9d6b",
         "hidden": false,
-        "description": "This unit gains the Sprint (1) and Sudden Strike (1) special rules."
+        "description": "This unit gains the Fast (1) and Sudden Strike (1) special rules."
       },
       {
         "name": "Daemon",

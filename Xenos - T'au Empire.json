@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - T'au Empire",
     "id": "31c7-be92-dd52-3cb9",
-    "revision": 16,
+    "revision": 17,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -18926,16 +18926,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "4e70-1282-80d7-34e1",
+            "name": "Fast (X)",
+            "id": "2e82-7c7b-4940-ee78",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },

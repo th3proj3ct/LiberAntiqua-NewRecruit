@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Tyranids",
     "id": "9269-86be-2894-7432",
-    "revision": 34,
+    "revision": 35,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -3591,16 +3591,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "0162-8692-adb4-006e",
+            "name": "Fast (X)",
+            "id": "d5d8-56c4-3c50-a9be",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -14876,16 +14876,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "5937-e763-c017-6b27",
+            "name": "Fast (X)",
+            "id": "702a-eb0b-10ea-b295",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (2)"
+                "value": "Fast (2)"
               }
             ]
           },
@@ -15354,16 +15354,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "98ff-ac1e-f14e-556e",
+            "name": "Fast (X)",
+            "id": "c6fd-89e4-7b5f-1074",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (2)"
+                "value": "Fast (2)"
               }
             ]
           },
@@ -16002,16 +16002,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "c02a-a0a4-fffc-1456",
+            "name": "Fast (X)",
+            "id": "d55b-89ba-e53f-3dbd",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (2)"
+                "value": "Fast (2)"
               }
             ]
           },
@@ -20932,16 +20932,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "31d0-4802-e876-47ea",
+            "name": "Fast (X)",
+            "id": "51d6-73fa-fa6c-0f25",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (3)"
+                "value": "Fast (3)"
               }
             ]
           },
@@ -21499,16 +21499,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "352d-d666-2881-8f6e",
+            "name": "Fast (X)",
+            "id": "2af4-5fe1-49f8-5052",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (2)"
+                "value": "Fast (2)"
               }
             ]
           },
@@ -27232,16 +27232,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "98e6-946b-6c6d-7036",
+            "name": "Fast (X)",
+            "id": "8130-bd4c-1154-4f17",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (2)"
+                "value": "Fast (2)"
               }
             ]
           },
@@ -28777,7 +28777,7 @@
                       {
                         "name": "Description",
                         "typeId": "e0c0-c7dd-5450-7050",
-                        "$text": "A unit with this Adaptation gains the Sprint (1) special rule. Units that already have the Sprint (x) special rule increase the value of (x) by 1."
+                        "$text": "A unit with this Adaptation gains the Fast (1) special rule. Units that already have the Fast (x) special rule increase the value of (x) by 1."
                       }
                     ]
                   }
@@ -28791,16 +28791,16 @@
                 ],
                 "infoLinks": [
                   {
-                    "name": "Sprint (X)",
-                    "id": "ca0a-718b-9bec-a685",
+                    "name": "Fast (X)",
+                    "id": "233a-9995-2006-5c01",
                     "hidden": false,
-                    "targetId": "fab7-de1d-723f-323f",
+                    "targetId": "069e-5e3f-b9b1-0db4",
                     "type": "rule",
                     "modifiers": [
                       {
                         "type": "set",
                         "field": "name",
-                        "value": "Sprint (1)"
+                        "value": "Fast (1)"
                       }
                     ]
                   }

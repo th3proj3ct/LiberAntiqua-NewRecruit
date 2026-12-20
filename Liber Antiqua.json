@@ -6,7 +6,7 @@
     "authorUrl": "",
     "authorContact": "",
     "battleScribeVersion": 2.03,
-    "revision": 43,
+    "revision": 44,
     "readme": "Liber Antiqua: every Warhammer faction from The Long War, played with Horus Heresy 3.0's rules and stat scale, HH 1.0/2.0 force organisation and Rites of War, and The Long War's psychic rules.",
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
@@ -3463,12 +3463,6 @@
         "id": "0edf-6313-5f45-40ef",
         "hidden": false,
         "description": "The unit may Run and still declare a charge in the same turn."
-      },
-      {
-        "name": "Sprint (X)",
-        "id": "fab7-de1d-723f-323f",
-        "hidden": false,
-        "description": "Add X\" to the unit's Run moves and charge distances."
       },
       {
         "name": "Fly",

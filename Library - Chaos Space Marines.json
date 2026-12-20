@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Library - Chaos Space Marines",
     "id": "9500-be64-5bbf-82ef",
-    "revision": 36,
+    "revision": 37,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": true,
     "type": "catalogue",
@@ -17052,7 +17052,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -17080,16 +17080,16 @@
                         ]
                       },
                       {
-                        "name": "Sprint (X)",
-                        "id": "7784-41bc-64ca-0dab",
+                        "name": "Fast (X)",
+                        "id": "3a87-2183-3973-5c91",
                         "hidden": false,
-                        "targetId": "fab7-de1d-723f-323f",
+                        "targetId": "069e-5e3f-b9b1-0db4",
                         "type": "rule",
                         "modifiers": [
                           {
                             "type": "set",
                             "field": "name",
-                            "value": "Sprint (1)"
+                            "value": "Fast (1)"
                           }
                         ]
                       }
@@ -21504,7 +21504,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -21532,16 +21532,16 @@
                         ]
                       },
                       {
-                        "name": "Sprint (X)",
-                        "id": "d108-bc3d-2e54-b0c7",
+                        "name": "Fast (X)",
+                        "id": "9b34-df48-9fc2-3c40",
                         "hidden": false,
-                        "targetId": "fab7-de1d-723f-323f",
+                        "targetId": "069e-5e3f-b9b1-0db4",
                         "type": "rule",
                         "modifiers": [
                           {
                             "type": "set",
                             "field": "name",
-                            "value": "Sprint (1)"
+                            "value": "Fast (1)"
                           }
                         ]
                       }
@@ -26302,7 +26302,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2) and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -26330,16 +26330,16 @@
                         ]
                       },
                       {
-                        "name": "Sprint (X)",
-                        "id": "ce56-6383-7341-2e22",
+                        "name": "Fast (X)",
+                        "id": "4939-8c60-8055-7883",
                         "hidden": false,
-                        "targetId": "fab7-de1d-723f-323f",
+                        "targetId": "069e-5e3f-b9b1-0db4",
                         "type": "rule",
                         "modifiers": [
                           {
                             "type": "set",
                             "field": "name",
-                            "value": "Sprint (1)"
+                            "value": "Fast (1)"
                           }
                         ]
                       }
@@ -31135,16 +31135,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "e7b1-b308-6443-1e29",
+            "name": "Fast (X)",
+            "id": "c8d3-7ab4-d172-780d",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -36323,16 +36323,16 @@
                     ]
                   },
                   {
-                    "name": "Sprint (X)",
-                    "id": "af9b-7a6a-14da-eaa1",
+                    "name": "Fast (X)",
+                    "id": "2bda-5865-455c-153d",
                     "hidden": false,
-                    "targetId": "fab7-de1d-723f-323f",
+                    "targetId": "069e-5e3f-b9b1-0db4",
                     "type": "rule",
                     "modifiers": [
                       {
                         "type": "set",
                         "field": "name",
-                        "value": "Sprint (1)"
+                        "value": "Fast (1)"
                       }
                     ]
                   }
@@ -78822,7 +78822,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Sprint (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
+                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Fast (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
                       }
                     ]
                   }
@@ -80183,7 +80183,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Sprint (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
+                        "$text": "A model with this wargear can opt to inject combat Drugs at the start of the turn. Until the start of your next turn, the equipped model gains the Fast (1), Furious Charge and Frenzy special rules. However, all weapons the model is equipped with gain the Gets Hot! special rule."
                       }
                     ]
                   }
@@ -83111,7 +83111,7 @@
         "name": "Let the Galaxy Burn",
         "id": "94a4-348e-7f59-9f7e",
         "hidden": false,
-        "description": "Chaos Space Marine unit with this rule gain +1 to the charge roll in the Charge Phase against a Charge Target for each of the following conditions met (to a max of +4. This is not cumulative with bonuses from the Sprint (x) special rule):\n\n- The Charge Target is Pinned.\n- The Charge Target is affected by Blind.\n- The Charge Target is affected by Concussive.\n- The Charge Target is Falling Back after failing a Panic test.\n- The Charge Target has a lower Leadership (LD) characteristic than the charging Chaos Space Marine unit.\n- The Charging Chaos Space Marine unit has more models in their unit than the Charge Target.\n\n(Bulky (x) units count as X number of models each for determining this bonus)."
+        "description": "Chaos Space Marine unit with this rule gain +1 to the charge roll in the Charge Phase against a Charge Target for each of the following conditions met (to a max of +4. This is not cumulative with bonuses from the Fast (x) special rule):\n\n- The Charge Target is Pinned.\n- The Charge Target is affected by Blind.\n- The Charge Target is affected by Concussive.\n- The Charge Target is Falling Back after failing a Panic test.\n- The Charge Target has a lower Leadership (LD) characteristic than the charging Chaos Space Marine unit.\n- The Charging Chaos Space Marine unit has more models in their unit than the Charge Target.\n\n(Bulky (x) units count as X number of models each for determining this bonus)."
       },
       {
         "name": "Lord of Damnation",
@@ -83147,7 +83147,7 @@
         "name": "Chaos Boons",
         "id": "2be2-7c9c-5506-8cdb",
         "hidden": false,
-        "description": "At the start of each Battle Round, you may select 1 Chaos Space Marine unit with this special rule. That unit may roll 2D6 on the Chaos Boon table below. That unit gains the listed benefit for the rest of the game. All effects stack if applicable:\n\n2D6\tResult\n2\tWarp Surge: The chosen unit gains +1 to its Movement (M) characteristic.\n3\tThird Eye: The chosen unit gains +1 to its Ballistic Skill (BS) characteristic.\n4\tPrecognition: The chosen unit gains +1 to its Weapon Skill (WS) characteristic.\n5\tIron Muscles: The chosen unit gains +1 to its Strength (S) characteristic.\n6\tLoping Grace: The chosen unit gains the Sprint (1) special rule. If they already have the Sprint (x) special rule, increase the value of X by 1.\n7\tUnnatural Resilience: The chosen unit gains +1 to its Toughness (T) characteristic.\n8\tBlood Rage: The chosen unit gains the Furious Charge special rule. If the unit already has the Furious Charge special rule, they instead gain +1 to their Attacks (A) characteristic.\n9\tMind Fortress: The chosen unit gains the Indomitable Spirit (3+) special rule.\n10\tHyper Reflexes: The chosen unit gains +1 to Initiative (I) characteristic.\n11\tPossession: The chosen unit gains the Daemon Special rule.\n12\tChampion of Chaos: The chosen unit may select which of the Chaos Boons above they receive."
+        "description": "At the start of each Battle Round, you may select 1 Chaos Space Marine unit with this special rule. That unit may roll 2D6 on the Chaos Boon table below. That unit gains the listed benefit for the rest of the game. All effects stack if applicable:\n\n2D6\tResult\n2\tWarp Surge: The chosen unit gains +1 to its Movement (M) characteristic.\n3\tThird Eye: The chosen unit gains +1 to its Ballistic Skill (BS) characteristic.\n4\tPrecognition: The chosen unit gains +1 to its Weapon Skill (WS) characteristic.\n5\tIron Muscles: The chosen unit gains +1 to its Strength (S) characteristic.\n6\tLoping Grace: The chosen unit gains the Fast (1) special rule. If they already have the Fast (x) special rule, increase the value of X by 1.\n7\tUnnatural Resilience: The chosen unit gains +1 to its Toughness (T) characteristic.\n8\tBlood Rage: The chosen unit gains the Furious Charge special rule. If the unit already has the Furious Charge special rule, they instead gain +1 to their Attacks (A) characteristic.\n9\tMind Fortress: The chosen unit gains the Indomitable Spirit (3+) special rule.\n10\tHyper Reflexes: The chosen unit gains +1 to Initiative (I) characteristic.\n11\tPossession: The chosen unit gains the Daemon Special rule.\n12\tChampion of Chaos: The chosen unit may select which of the Chaos Boons above they receive."
       },
       {
         "name": "Sorcerer",
@@ -83261,7 +83261,7 @@
         "name": "Red Corsairs",
         "id": "d9e1-59a9-f495-b5cf",
         "hidden": false,
-        "description": "All Space Marine units change their [Legion] keyword to Red Corsairs. All units with the Red Corsairs Keyword gain the Allegiance: Red Corsairs special rule. The Allegiance: Red Corsairs special rule consists of the following rules:\n\n- Piratical Raiders: Red Corsairs units gain the Sprint (1) special rule. If they already have the Sprint (x) special rule, increase the value of (x) by 1.\n- Tyrants of Badab: A Red Corsair army may not take Rapier Battery or Arquitor Bombards. If Huron Blackheart is in your army, he must be your Warlord."
+        "description": "All Space Marine units change their [Legion] keyword to Red Corsairs. All units with the Red Corsairs Keyword gain the Allegiance: Red Corsairs special rule. The Allegiance: Red Corsairs special rule consists of the following rules:\n\n- Piratical Raiders: Red Corsairs units gain the Fast (1) special rule. If they already have the Fast (x) special rule, increase the value of (x) by 1.\n- Tyrants of Badab: A Red Corsair army may not take Rapier Battery or Arquitor Bombards. If Huron Blackheart is in your army, he must be your Warlord."
       },
       {
         "name": "Renegade Master",

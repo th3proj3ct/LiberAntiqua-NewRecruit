@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Talons of the Emperor",
     "id": "cfce-4ce9-c055-d12d",
-    "revision": 22,
+    "revision": 23,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -565,16 +565,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "a880-d0db-db03-dc80",
+            "name": "Fast (X)",
+            "id": "f3b9-e7e8-660a-5089",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           }
@@ -722,7 +722,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A more mobile pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 4+ Invulnerable save. The Wearer gains Relentless, Bulky (3), Deep Strike and Sprint (1) special rules."
+                    "$text": "A more mobile pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 4+ Invulnerable save. The Wearer gains Relentless, Bulky (3), Deep Strike and Fast (1) special rules."
                   }
                 ]
               },
@@ -946,16 +946,16 @@
                 "type": "rule"
               },
               {
-                "name": "Sprint (X)",
-                "id": "725e-a69c-2619-a115",
+                "name": "Fast (X)",
+                "id": "faad-252d-edaf-722a",
                 "hidden": false,
-                "targetId": "fab7-de1d-723f-323f",
+                "targetId": "069e-5e3f-b9b1-0db4",
                 "type": "rule",
                 "modifiers": [
                   {
                     "type": "set",
                     "field": "name",
-                    "value": "Sprint (1)"
+                    "value": "Fast (1)"
                   }
                 ]
               }
@@ -1103,7 +1103,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A more mobile pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 4+ Invulnerable save. The Wearer gains Relentless, Bulky (3), Deep Strike and Sprint (1) special rules."
+                    "$text": "A more mobile pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 4+ Invulnerable save. The Wearer gains Relentless, Bulky (3), Deep Strike and Fast (1) special rules."
                   }
                 ]
               },
@@ -1274,16 +1274,16 @@
                 "type": "rule"
               },
               {
-                "name": "Sprint (X)",
-                "id": "77c9-f0d3-ef60-57e2",
+                "name": "Fast (X)",
+                "id": "889e-d9b7-0ed4-834e",
                 "hidden": false,
-                "targetId": "fab7-de1d-723f-323f",
+                "targetId": "069e-5e3f-b9b1-0db4",
                 "type": "rule",
                 "modifiers": [
                   {
                     "type": "set",
                     "field": "name",
-                    "value": "Sprint (1)"
+                    "value": "Fast (1)"
                   }
                 ]
               }
@@ -19238,7 +19238,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A more mobile pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 4+ Invulnerable save. The Wearer gains Relentless, Bulky (3), Deep Strike and Sprint (1) special rules."
+                        "$text": "A more mobile pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 4+ Invulnerable save. The Wearer gains Relentless, Bulky (3), Deep Strike and Fast (1) special rules."
                       }
                     ]
                   }
@@ -19280,16 +19280,16 @@
                     "type": "rule"
                   },
                   {
-                    "name": "Sprint (X)",
-                    "id": "160e-e614-99dd-e449",
+                    "name": "Fast (X)",
+                    "id": "7ca4-6775-45f6-a9ff",
                     "hidden": false,
-                    "targetId": "fab7-de1d-723f-323f",
+                    "targetId": "069e-5e3f-b9b1-0db4",
                     "type": "rule",
                     "modifiers": [
                       {
                         "type": "set",
                         "field": "name",
-                        "value": "Sprint (1)"
+                        "value": "Fast (1)"
                       }
                     ]
                   }

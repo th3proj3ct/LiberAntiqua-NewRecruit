@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Blood Angels",
     "id": "bd96-43c0-a604-1deb",
-    "revision": 47,
+    "revision": 48,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -6155,7 +6155,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear gains the Fear (2) and Sprint (1) special rules."
+                    "$text": "A model with this wargear gains the Fear (2) and Fast (1) special rules."
                   }
                 ]
               },
@@ -6407,16 +6407,16 @@
                 ]
               },
               {
-                "name": "Sprint (X)",
-                "id": "d4d5-b050-d7ab-0feb",
+                "name": "Fast (X)",
+                "id": "ce68-3f3a-be55-97ab",
                 "hidden": false,
-                "targetId": "fab7-de1d-723f-323f",
+                "targetId": "069e-5e3f-b9b1-0db4",
                 "type": "rule",
                 "modifiers": [
                   {
                     "type": "set",
                     "field": "name",
-                    "value": "Sprint (1)"
+                    "value": "Fast (1)"
                   }
                 ]
               }
@@ -7622,7 +7622,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear gains the Fear (2) and Sprint (1) special rules."
+                    "$text": "A model with this wargear gains the Fear (2) and Fast (1) special rules."
                   }
                 ]
               }
@@ -7832,16 +7832,16 @@
                 ]
               },
               {
-                "name": "Sprint (X)",
-                "id": "9e6c-0f46-976c-9f78",
+                "name": "Fast (X)",
+                "id": "909e-03a4-ddc1-c3c8",
                 "hidden": false,
-                "targetId": "fab7-de1d-723f-323f",
+                "targetId": "069e-5e3f-b9b1-0db4",
                 "type": "rule",
                 "modifiers": [
                   {
                     "type": "set",
                     "field": "name",
-                    "value": "Sprint (1)"
+                    "value": "Fast (1)"
                   }
                 ]
               }
@@ -26000,7 +26000,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2), and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2), and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -26028,16 +26028,16 @@
                         ]
                       },
                       {
-                        "name": "Sprint (X)",
-                        "id": "64f4-7199-dd8f-080d",
+                        "name": "Fast (X)",
+                        "id": "8faf-f165-d6ce-6c5d",
                         "hidden": false,
-                        "targetId": "fab7-de1d-723f-323f",
+                        "targetId": "069e-5e3f-b9b1-0db4",
                         "type": "rule",
                         "modifiers": [
                           {
                             "type": "set",
                             "field": "name",
-                            "value": "Sprint (1)"
+                            "value": "Fast (1)"
                           }
                         ]
                       }
@@ -62487,16 +62487,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "c93a-34d5-d0bc-f483",
+            "name": "Fast (X)",
+            "id": "b9c6-f53b-cec3-557b",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -62651,7 +62651,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2), and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                    "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2), and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                   }
                 ]
               }
@@ -63071,16 +63071,16 @@
                 ]
               },
               {
-                "name": "Sprint (X)",
-                "id": "5305-dca1-8e77-4f77",
+                "name": "Fast (X)",
+                "id": "7853-8189-56c3-0c96",
                 "hidden": false,
-                "targetId": "fab7-de1d-723f-323f",
+                "targetId": "069e-5e3f-b9b1-0db4",
                 "type": "rule",
                 "modifiers": [
                   {
                     "type": "set",
                     "field": "name",
-                    "value": "Sprint (1)"
+                    "value": "Fast (1)"
                   }
                 ]
               }
@@ -63301,7 +63301,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2), and Sprint (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                    "$text": "A more mobile ancient pattern of Terminator Armour rarely used. It provides a 2+ Armour Save and a 5+ Invulnerable save. The Wearer gains Relentless, Bulky (2), and Fast (1) special rules. It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                   }
                 ]
               }
@@ -63769,16 +63769,16 @@
                 ]
               },
               {
-                "name": "Sprint (X)",
-                "id": "444f-f010-c87a-f554",
+                "name": "Fast (X)",
+                "id": "bd65-8bb1-bf68-3086",
                 "hidden": false,
-                "targetId": "fab7-de1d-723f-323f",
+                "targetId": "069e-5e3f-b9b1-0db4",
                 "type": "rule",
                 "modifiers": [
                   {
                     "type": "set",
                     "field": "name",
-                    "value": "Sprint (1)"
+                    "value": "Fast (1)"
                   }
                 ]
               }
@@ -88809,7 +88809,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model may exchange its Jump Pack for this Relic wargear. The equipped model gains the Fade & Fire, Hit & Run and Sprint (1) special rules. In addition, this wargear counts as a Jump Pack and confers all the benefits of one. It replaces the model's Jump Pack."
+                    "$text": "A model may exchange its Jump Pack for this Relic wargear. The equipped model gains the Fade & Fire, Hit & Run and Fast (1) special rules. In addition, this wargear counts as a Jump Pack and confers all the benefits of one. It replaces the model's Jump Pack."
                   }
                 ]
               }

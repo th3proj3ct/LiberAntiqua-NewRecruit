@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Sisters of Battle",
     "id": "0c32-f0fc-c05c-265e",
-    "revision": 17,
+    "revision": 18,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",

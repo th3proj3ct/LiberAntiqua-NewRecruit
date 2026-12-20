@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Harlequins",
     "id": "9fcc-bd14-f086-b414",
-    "revision": 16,
+    "revision": 17,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -9762,7 +9762,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "A Warlord with this trait and any attached unit gains the Sprint (3) special rule."
+                    "$text": "A Warlord with this trait and any attached unit gains the Fast (3) special rule."
                   }
                 ]
               }

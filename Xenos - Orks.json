@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Orks",
     "id": "cb43-858f-1809-63a0",
-    "revision": 13,
+    "revision": 14,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -6327,16 +6327,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "0483-5f7c-b5a8-ee49",
+            "name": "Fast (X)",
+            "id": "3467-eb4a-91e7-5e4d",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           }
@@ -6512,7 +6512,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this wargear gains the Sprint (1) special rule."
+                    "$text": "A unit with this wargear gains the Fast (1) special rule."
                   }
                 ]
               }
@@ -8921,16 +8921,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "a831-d499-a550-8456",
+            "name": "Fast (X)",
+            "id": "4802-ab57-304e-000c",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           }
@@ -9069,7 +9069,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this wargear gains the Sprint (1) special rule."
+                    "$text": "A unit with this wargear gains the Fast (1) special rule."
                   }
                 ]
               }
@@ -9407,16 +9407,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "ed72-0a92-6628-ed00",
+            "name": "Fast (X)",
+            "id": "f489-6245-0410-6a08",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           }
@@ -9569,7 +9569,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this wargear gains the Sprint (1) special rule."
+                    "$text": "A unit with this wargear gains the Fast (1) special rule."
                   }
                 ]
               }
@@ -10201,7 +10201,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit that includes a model with this wargear gains the Sprint (1) special rule."
+                    "$text": "A unit that includes a model with this wargear gains the Fast (1) special rule."
                   }
                 ]
               }
@@ -14084,16 +14084,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "e8fc-e8c7-3b68-9da3",
+            "name": "Fast (X)",
+            "id": "6fd3-9a3d-d346-0566",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -14276,7 +14276,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this wargear gains the Sprint (1) special rule."
+                    "$text": "A unit with this wargear gains the Fast (1) special rule."
                   }
                 ]
               }
@@ -18495,16 +18495,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "44fb-80c1-dbe4-f982",
+            "name": "Fast (X)",
+            "id": "5a1a-8c0e-5239-d5db",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           }
@@ -18680,7 +18680,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this wargear gains the Sprint (1) special rule."
+                    "$text": "A unit with this wargear gains the Fast (1) special rule."
                   }
                 ]
               }
@@ -20239,16 +20239,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "92b9-50ca-bbf5-0db9",
+            "name": "Fast (X)",
+            "id": "c7c4-7f96-c1fd-d715",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -20380,7 +20380,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this wargear gains the Sprint (1) special rule."
+                    "$text": "A unit with this wargear gains the Fast (1) special rule."
                   }
                 ]
               },
@@ -20978,16 +20978,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "13eb-2557-43b8-7ffd",
+            "name": "Fast (X)",
+            "id": "914b-63bf-12f3-2b7c",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -21177,7 +21177,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this wargear gains the Sprint (1) special rule."
+                    "$text": "A unit with this wargear gains the Fast (1) special rule."
                   }
                 ]
               }
@@ -31774,16 +31774,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "7e00-1fd8-c2c4-3e33",
+            "name": "Fast (X)",
+            "id": "e059-1b3d-d90a-3051",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -32420,16 +32420,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "9174-4310-625a-3089",
+            "name": "Fast (X)",
+            "id": "8c48-9e2b-91d7-f454",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -32561,7 +32561,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A unit with this wargear gains the Sprint (1) special rule."
+                    "$text": "A unit with this wargear gains the Fast (1) special rule."
                   }
                 ]
               },
@@ -43335,7 +43335,7 @@
         "name": "Evil Sunz",
         "id": "b523-234e-5245-e087",
         "hidden": false,
-        "description": "All Ork units change their [Klan] keyword to Evil Sunz. All units with the Evil Sunz Keyword gain the Allegiance: Evil Sunz special rule. The Allegiance: Evil Sunz special rule consists of the following rules:\n\n- Stunt Driva's!: Evil Sunz units with the Vehicle, Aircraft, Jetbike, Bike or Cavalry type gain the Skilled Rider special rule. All other Evil Sunz units gain the Sprint (1) special rule.\n- Gotta go Fasta: Your army must include more Bikes and Vehicles type units than Infantry type units."
+        "description": "All Ork units change their [Klan] keyword to Evil Sunz. All units with the Evil Sunz Keyword gain the Allegiance: Evil Sunz special rule. The Allegiance: Evil Sunz special rule consists of the following rules:\n\n- Stunt Driva's!: Evil Sunz units with the Vehicle, Aircraft, Jetbike, Bike or Cavalry type gain the Skilled Rider special rule. All other Evil Sunz units gain the Fast (1) special rule.\n- Gotta go Fasta: Your army must include more Bikes and Vehicles type units than Infantry type units."
       },
       {
         "name": "Super Turbo",

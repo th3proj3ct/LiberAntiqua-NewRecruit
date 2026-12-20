@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Genestealer Cults",
     "id": "0047-f9bc-233a-01a0",
-    "revision": 18,
+    "revision": 19,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -18300,16 +18300,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "8628-cdba-8e51-01cc",
+            "name": "Fast (X)",
+            "id": "f775-6932-40f8-5859",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (2)"
+                "value": "Fast (2)"
               }
             ]
           },
@@ -24416,7 +24416,7 @@
         "name": "Adrenal Glands",
         "id": "c2b8-d703-76b6-5588",
         "hidden": false,
-        "description": "A unit with this upgrade gains the Sprint (1) special rule."
+        "description": "A unit with this upgrade gains the Fast (1) special rule."
       },
       {
         "name": "Caustic Blood",

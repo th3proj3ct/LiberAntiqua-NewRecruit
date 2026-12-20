@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Imperial Guard",
     "id": "7ed0-cc87-c396-3f41",
-    "revision": 21,
+    "revision": 22,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 43,
+    "gameSystemRevision": 44,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -21825,16 +21825,16 @@
             ]
           },
           {
-            "name": "Sprint (X)",
-            "id": "e7ea-a920-c8f9-7efc",
+            "name": "Fast (X)",
+            "id": "58c5-4121-7432-e506",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           },
@@ -64214,16 +64214,16 @@
             "type": "rule"
           },
           {
-            "name": "Sprint (X)",
-            "id": "f460-8c7e-9a9e-2db8",
+            "name": "Fast (X)",
+            "id": "0294-554b-b7e7-8eca",
             "hidden": false,
-            "targetId": "fab7-de1d-723f-323f",
+            "targetId": "069e-5e3f-b9b1-0db4",
             "type": "rule",
             "modifiers": [
               {
                 "type": "set",
                 "field": "name",
-                "value": "Sprint (1)"
+                "value": "Fast (1)"
               }
             ]
           }
@@ -76731,7 +76731,7 @@
         "name": "Unremembered Regiment",
         "id": "338e-05fb-a8d0-0bc6",
         "hidden": false,
-        "description": "All Imperial Guard units in your army replace the [Regiment] keyword with the Unremembered keyword. Units with the Unremembered keyword in your army gain the following special rules:\n\n- Regimental Training: Unremembered armies may include units that have a different [Regiment] Keyword. These units do not gain their appropriate Allegiance trait as normal. In addition, select one of the following Training Doctrines for your army to gain:\n    - Blitzkrieg: Vehicle, Bike and Cavalry units in your army gain the Scout special rule. Infantry units gain the Sprint (1) special rule. Infantry units within 6\" of a friendly Vehicle type unit gain the Sprint (2) special rule instead.\n    - Buzzsaw: Units in your army make 1 extra attack with Heavy Stubbers, Linked Heavy Stubbers, Punisher Gatling Cannons, Heavy Bolters and Linked Heavy Bolters they are equipped with.\n    - Jury Rig: Vehicle units in army gain the Battle Smith (1) special rule however, these units may only perform the Rite of Repair on themselves.\n    - Wave Tactics: At the start of the Movement Phase, you can spend 1 Command Point to rally Conscripts around a squad. Select 1 Conscript Squad within 18\" of a unit with the Officer special rule or as if issuing a Combat Order. The target unit regains D3 slain Conscript models. A Conscript Squad unit may not be targeted by this effect more than once per turn.\n- Unfavourable Deployment: During the first Battle Round, your army does not generate any Command Points."
+        "description": "All Imperial Guard units in your army replace the [Regiment] keyword with the Unremembered keyword. Units with the Unremembered keyword in your army gain the following special rules:\n\n- Regimental Training: Unremembered armies may include units that have a different [Regiment] Keyword. These units do not gain their appropriate Allegiance trait as normal. In addition, select one of the following Training Doctrines for your army to gain:\n    - Blitzkrieg: Vehicle, Bike and Cavalry units in your army gain the Scout special rule. Infantry units gain the Fast (1) special rule. Infantry units within 6\" of a friendly Vehicle type unit gain the Fast (2) special rule instead.\n    - Buzzsaw: Units in your army make 1 extra attack with Heavy Stubbers, Linked Heavy Stubbers, Punisher Gatling Cannons, Heavy Bolters and Linked Heavy Bolters they are equipped with.\n    - Jury Rig: Vehicle units in army gain the Battle Smith (1) special rule however, these units may only perform the Rite of Repair on themselves.\n    - Wave Tactics: At the start of the Movement Phase, you can spend 1 Command Point to rally Conscripts around a squad. Select 1 Conscript Squad within 18\" of a unit with the Officer special rule or as if issuing a Combat Order. The target unit regains D3 slain Conscript models. A Conscript Squad unit may not be targeted by this effect more than once per turn.\n- Unfavourable Deployment: During the first Battle Round, your army does not generate any Command Points."
       },
       {
         "name": "Vostroyan First Born",
