@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Harlequins",
     "id": "9fcc-bd14-f086-b414",
-    "revision": 13,
+    "revision": 14,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 41,
@@ -2300,7 +2300,7 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "type": "min",
-                "value": 3
+                "value": 2
               },
               {
                 "id": "3014-2518-1268-6259",
@@ -2309,7 +2309,7 @@
                 "shared": true,
                 "includeChildSelections": true,
                 "type": "max",
-                "value": 9
+                "value": 8
               }
             ],
             "categoryLinks": [
@@ -2474,34 +2474,6 @@
                   },
                   {
                     "id": "5327-8894-d61d-24e8",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ]
-              },
-              {
-                "name": "Phantasm Grenade Launcher",
-                "id": "5b47-641a-a5ea-182e",
-                "hidden": false,
-                "import": true,
-                "targetId": "e252-d845-5719-9108",
-                "type": "selectionEntry",
-                "constraints": [
-                  {
-                    "id": "9a73-e3ff-5147-be6a",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "min",
-                    "value": 1
-                  },
-                  {
-                    "id": "d039-e80d-2322-f010",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -2727,7 +2699,7 @@
               {
                 "name": "Points",
                 "typeId": "3eeb-bbbf-81ad-cd76",
-                "value": 32
+                "value": 22
               }
             ],
             "infoLinks": [
@@ -2760,13 +2732,402 @@
                 ]
               }
             ]
+          },
+          {
+            "type": "model",
+            "import": true,
+            "name": "Mime with Phantasm Grenade Launcher",
+            "id": "ab19-11a1-b844-a612",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "d6f9-51f0-f0d9-d8c0",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "6e7d-6a31-8e17-4c4b",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildSelections": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "categoryLinks": [
+              {
+                "name": "Infantry",
+                "id": "3d9f-09b7-6c11-d9db",
+                "hidden": false,
+                "targetId": "5f7d-5664-3dc8-824e",
+                "primary": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Mime with Phantasm Grenade Launcher",
+                "id": "4588-4e60-9075-d27a",
+                "hidden": false,
+                "typeId": "a5c3-1153-c322-6e7c",
+                "typeName": "Model",
+                "characteristics": [
+                  {
+                    "name": "Type",
+                    "typeId": "eca0-201e-b729-2e3c",
+                    "$text": "Infantry"
+                  },
+                  {
+                    "name": "M",
+                    "typeId": "06e2-e756-5432-e9ba",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "WS",
+                    "typeId": "c5cf-fa53-3752-defb",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "BS",
+                    "typeId": "5a8c-6055-2a7d-596c",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "79e8-4593-a64d-d4cf",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "T",
+                    "typeId": "1f6d-78eb-2fc6-5eb0",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "W",
+                    "typeId": "3610-a7ea-5bf1-5dd9",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "I",
+                    "typeId": "079a-37ec-3dad-5abf",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "e82c-52ce-4a2e-ef93",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "LD",
+                    "typeId": "391c-abc1-247f-ae05",
+                    "$text": "7"
+                  },
+                  {
+                    "name": "CL",
+                    "typeId": "9f2d-e4f5-05e9-26ce",
+                    "$text": "7"
+                  },
+                  {
+                    "name": "WP",
+                    "typeId": "617a-2273-b8d6-9c77",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "IN",
+                    "typeId": "c27c-500d-5944-3a8f",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "SAV",
+                    "typeId": "e9aa-6c4f-bb1a-6e63",
+                    "$text": "-"
+                  },
+                  {
+                    "name": "INV",
+                    "typeId": "98cf-9ee6-70e0-343c",
+                    "$text": "4+"
+                  },
+                  {
+                    "name": "OC",
+                    "typeId": "1751-d1b7-d248-8236",
+                    "$text": "2"
+                  }
+                ]
+              },
+              {
+                "name": "Holo Field",
+                "id": "d7cf-2f3f-16ab-f5b2",
+                "hidden": false,
+                "typeId": "efcf-5efa-7e75-dab5",
+                "typeName": "Wargear",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "0848-2579-01a2-b0e3",
+                    "$text": "A model with this wargear gains a 4+ Invulnerable save."
+                  }
+                ]
+              },
+              {
+                "name": "Flip Belt",
+                "id": "e9d9-4f48-1bf1-3390",
+                "hidden": false,
+                "typeId": "efcf-5efa-7e75-dab5",
+                "typeName": "Wargear",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "0848-2579-01a2-b0e3",
+                    "$text": "A model equipped with this wargear gains the Fly and Move Through Cover special rules."
+                  }
+                ]
+              },
+              {
+                "name": "Mirage Mask",
+                "id": "d4d5-6056-8404-5578",
+                "hidden": false,
+                "typeId": "efcf-5efa-7e75-dab5",
+                "typeName": "Wargear",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "0848-2579-01a2-b0e3",
+                    "$text": "A model equipped with this wargear has the Fear (1) special rule."
+                  }
+                ]
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Close combat weapon",
+                "id": "65a4-4d45-f7e0-eb99",
+                "hidden": false,
+                "import": true,
+                "targetId": "a8d4-720a-9c56-3309",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "e212-bf9a-f6de-f2a6",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "2d41-9639-1b98-6198",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Haywire grenades",
+                "id": "9e61-7d44-b286-d22e",
+                "hidden": false,
+                "import": true,
+                "targetId": "a767-72ae-f955-d988",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "e01d-54bf-0bc0-28f5",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "fb5c-01d0-6f48-742e",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Phantasm Grenade Launcher",
+                "id": "2054-6410-066d-daf7",
+                "hidden": false,
+                "import": true,
+                "targetId": "e252-d845-5719-9108",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "f5b7-2c0d-45d3-1fb9",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "07fb-90c8-2681-59f1",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Replace Shuriken Pistol",
+                "id": "22d4-5f5f-5862-e062",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "e25d-dbf6-6232-e94d",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "b02c-1857-755b-7e23",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "includeChildSelections": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Shuriken Pistol",
+                    "id": "fc38-f372-003a-b1de",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "385f-173d-a8f8-81d6",
+                    "type": "selectionEntry"
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Any Mime model may exchange its Shuriken Pistol for a",
+                    "id": "df8d-cfe5-fe0b-d4b3",
+                    "hidden": false,
+                    "constraints": [
+                      {
+                        "id": "12a3-99de-514f-3ef8",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "min",
+                        "value": 0
+                      },
+                      {
+                        "id": "a455-0b75-2746-a6e0",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "includeChildSelections": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Fusion Pistol",
+                        "id": "62f2-c8cc-b306-eb1f",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "b052-8974-318c-7b45",
+                        "type": "selectionEntry",
+                        "costs": [
+                          {
+                            "name": "Points",
+                            "typeId": "3eeb-bbbf-81ad-cd76",
+                            "value": 15
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Neuro Disruptor",
+                        "id": "fc35-8440-f819-5fe5",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "4a06-4814-510b-9609",
+                        "type": "selectionEntry",
+                        "costs": [
+                          {
+                            "name": "Points",
+                            "typeId": "3eeb-bbbf-81ad-cd76",
+                            "value": 10
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "defaultSelectionEntryId": "fc38-f372-003a-b1de"
+              }
+            ],
+            "costs": [
+              {
+                "name": "Points",
+                "typeId": "3eeb-bbbf-81ad-cd76",
+                "value": 0
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Fly",
+                "id": "b0b0-3f31-6f20-dd95",
+                "hidden": false,
+                "targetId": "fd7a-8ff2-5392-da4c",
+                "type": "rule"
+              },
+              {
+                "name": "Move Through Cover",
+                "id": "8839-2470-c9cc-c553",
+                "hidden": false,
+                "targetId": "658e-8fe4-d0b4-97c9",
+                "type": "rule"
+              },
+              {
+                "name": "Fear (X)",
+                "id": "e595-53f6-c866-33b2",
+                "hidden": false,
+                "targetId": "ec07-f188-f61c-da54",
+                "type": "rule",
+                "modifiers": [
+                  {
+                    "type": "set",
+                    "field": "name",
+                    "value": "Fear (1)"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "costs": [
           {
             "name": "Points",
             "typeId": "3eeb-bbbf-81ad-cd76",
-            "value": 14
+            "value": 46
           }
         ],
         "categoryLinks": [
