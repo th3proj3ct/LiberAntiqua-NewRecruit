@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Library - Weapons",
     "id": "0887-5494-3657-3904",
-    "revision": 76,
+    "revision": 77,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 41,
@@ -106063,59 +106063,6 @@
             "hidden": false,
             "targetId": "9a6c-2455-5276-2fac",
             "type": "rule"
-          }
-        ]
-      },
-      {
-        "type": "upgrade",
-        "import": true,
-        "name": "Phantasm Grenade",
-        "id": "e23c-6885-99db-67e7",
-        "hidden": false,
-        "profiles": [
-          {
-            "name": "Phantasm Grenade",
-            "id": "98e8-f573-4b68-7abc",
-            "hidden": false,
-            "typeId": "58cd-f0de-b2df-250b",
-            "typeName": "Ranged Weapon",
-            "characteristics": [
-              {
-                "name": "R",
-                "typeId": "0302-7c60-ddb0-0705",
-                "$text": "12"
-              },
-              {
-                "name": "A",
-                "typeId": "2766-08cc-4e12-7cbd",
-                "$text": "1"
-              },
-              {
-                "name": "S",
-                "typeId": "406e-4e7b-a00f-c71d",
-                "$text": "-"
-              },
-              {
-                "name": "AP",
-                "typeId": "b310-b3df-464e-2cdc",
-                "$text": "-"
-              },
-              {
-                "name": "D",
-                "typeId": "a4fd-5d10-337c-20ca",
-                "$text": "1"
-              },
-              {
-                "name": "Keywords",
-                "typeId": "a7c4-65da-cf1a-5ace",
-                "$text": "-"
-              },
-              {
-                "name": "Traits",
-                "typeId": "3594-1953-72e3-a720",
-                "$text": "Grenade"
-              }
-            ]
           }
         ]
       },

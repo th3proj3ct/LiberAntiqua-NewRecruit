@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Harlequins",
     "id": "9fcc-bd14-f086-b414",
-    "revision": 11,
+    "revision": 12,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 41,
@@ -2484,15 +2484,15 @@
                 ]
               },
               {
-                "name": "Phantasm Grenade",
-                "id": "efdd-cd8a-bcbc-d30e",
+                "name": "Phantasm Grenade Launcher",
+                "id": "5b47-641a-a5ea-182e",
                 "hidden": false,
                 "import": true,
-                "targetId": "e23c-6885-99db-67e7",
+                "targetId": "e252-d845-5719-9108",
                 "type": "selectionEntry",
                 "constraints": [
                   {
-                    "id": "0bd4-0d9a-4044-3da3",
+                    "id": "9a73-e3ff-5147-be6a",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -2501,7 +2501,7 @@
                     "value": 1
                   },
                   {
-                    "id": "4fe3-1fbf-fd33-9b0d",
+                    "id": "d039-e80d-2322-f010",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -3113,15 +3113,15 @@
                 ]
               },
               {
-                "name": "Phantasm Grenade",
-                "id": "b67c-b99e-687f-9195",
+                "name": "Phantasm Grenade Launcher",
+                "id": "0b01-b98e-d7fe-ec20",
                 "hidden": false,
                 "import": true,
-                "targetId": "e23c-6885-99db-67e7",
+                "targetId": "e252-d845-5719-9108",
                 "type": "selectionEntry",
                 "constraints": [
                   {
-                    "id": "4c32-ae39-ab0c-bc4e",
+                    "id": "ed0c-8c0f-a4e0-eb07",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -3130,7 +3130,7 @@
                     "value": 1
                   },
                   {
-                    "id": "33f3-31ac-6b79-d896",
+                    "id": "15ac-0d9c-3671-bee0",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
