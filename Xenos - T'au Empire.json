@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - T'au Empire",
     "id": "31c7-be92-dd52-3cb9",
-    "revision": 14,
+    "revision": 15,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -51421,7 +51421,7 @@
         "name": "Drone Port",
         "id": "e44d-c3a5-00cf-d9d9",
         "hidden": false,
-        "description": "A unit with this special rule gains the following:\n\n- It may transport 2 Drone type models as if it were a Transport. Any Drones in this unit start docked during deployment.\n- Embarked Drone models in this transport can shoot and Fight in the shooting Phase and Combat Phase while embarked in this model as if the model had the Assault Vehicle special rule.\n- Drones purchased as part of a unit with this special rule may disembark but are part of the unit it was purchased with and must maintain coherency with the model with this special rule. If the Model with the Drone Port is destroyed, the Drones become their own unit.\n- When the model with this special rule is destroyed, the Drone models must perform an emergency disembarkation following the standard rules for doing so found in the core rules. If the embarked Drones were purchased as part of the unit which had this special rule, any surviving Drones after performing emergency disembarkation become their own unit and may not embark on another unit with this special rule."
+        "description": "A unit with this special rule gains the following:\n\n- It may transport 2 Drone type models as if it were a Transport. Any Drones in this unit start docked during deployment.\n- Embarked Drone models in this transport can shoot and Fight in the shooting Phase and Combat Phase while embarked in this model.\n- Drones purchased as part of a unit with this special rule may disembark but are part of the unit it was purchased with and must maintain coherency with the model with this special rule. If the Model with the Drone Port is destroyed, the Drones become their own unit.\n- When the model with this special rule is destroyed, the Drone models must perform an emergency disembarkation following the standard rules for doing so found in the core rules. If the embarked Drones were purchased as part of the unit which had this special rule, any surviving Drones after performing emergency disembarkation become their own unit and may not embark on another unit with this special rule."
       },
       {
         "name": "Transport (Devilfish APC)",

@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Ultramarines",
     "id": "ab26-c729-1608-9dff",
-    "revision": 45,
+    "revision": 46,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -66518,13 +66518,6 @@
             "type": "rule"
           },
           {
-            "name": "Assault Vehicle",
-            "id": "bbee-f127-c3d3-3dc6",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
-            "type": "rule"
-          },
-          {
             "name": "Move Through Cover",
             "id": "1888-7cd8-d83c-9169",
             "hidden": false,
@@ -70377,13 +70370,6 @@
             "id": "8c07-f63b-ea25-4dd3",
             "hidden": false,
             "targetId": "fd7a-8ff2-5392-da4c",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "1fa1-9f2f-c8f0-f7d9",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],

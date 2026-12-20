@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Imperial Guard",
     "id": "7ed0-cc87-c396-3f41",
-    "revision": 19,
+    "revision": 20,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -731,13 +731,6 @@
             "id": "52d9-5c3d-096e-4d6f",
             "hidden": false,
             "targetId": "68ce-c4d5-bda7-fb59",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "f7c4-8031-c273-6cba",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],
@@ -8824,13 +8817,6 @@
             "id": "b3b0-bd60-9e16-ca8a",
             "hidden": false,
             "targetId": "ccac-edb2-ef02-7d9c",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "efc0-2f3e-1696-b5be",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],
@@ -76313,7 +76299,7 @@
         "name": "Firing Deck",
         "id": "eeca-c5ef-97df-1e63",
         "hidden": false,
-        "description": "This unit may transport up to 20 Infantry type models and gains the Transport Keyword. The unit gains the Assault Vehicle special rule."
+        "description": "This unit may transport up to 20 Infantry type models and gains the Transport Keyword."
       },
       {
         "name": "Garrison (Bastion)",

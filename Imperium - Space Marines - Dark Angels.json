@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Dark Angels",
     "id": "f6e3-f4ec-ca4d-375a",
-    "revision": 51,
+    "revision": 52,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -25996,13 +25996,6 @@
             "id": "590c-6f58-ee19-db0b",
             "hidden": false,
             "targetId": "177d-060a-18c6-a635",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "9336-b43b-2e39-a017",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           },
           {

@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Chaos - Renegades and Heretics",
     "id": "cbf0-38ef-ff80-e1ff",
-    "revision": 20,
+    "revision": 21,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -8202,13 +8202,6 @@
             "id": "e631-927d-ba04-2158",
             "hidden": false,
             "targetId": "17de-e7f3-11a8-1542",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "ee69-fd66-3d79-934d",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],
@@ -33719,13 +33712,6 @@
             "id": "ba02-e627-f368-f28f",
             "hidden": false,
             "targetId": "7d6d-67ce-b6c5-8301",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "cef0-0f58-9096-d424",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],
@@ -67451,7 +67437,7 @@
         "name": "Firing Deck",
         "id": "c11c-0a48-c4c4-2943",
         "hidden": false,
-        "description": "This unit may transport up to 20 Infantry type models and gains the Transport keyword. The unit gains the Assault Vehicle special rule."
+        "description": "This unit may transport up to 20 Infantry type models and gains the Transport keyword."
       },
       {
         "name": "Human Shields",

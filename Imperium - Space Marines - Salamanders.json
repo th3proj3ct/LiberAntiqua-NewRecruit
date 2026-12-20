@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Salamanders",
     "id": "2d40-f4cd-2bf0-ffdf",
-    "revision": 44,
+    "revision": 45,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -32368,13 +32368,6 @@
             "type": "rule"
           },
           {
-            "name": "Assault Vehicle",
-            "id": "5fac-aca4-332c-24af",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
-            "type": "rule"
-          },
-          {
             "name": "Move Through Cover",
             "id": "b774-6fc2-fdee-ea3c",
             "hidden": false,
@@ -41424,13 +41417,6 @@
             "id": "b553-42e6-b94d-45bc",
             "hidden": false,
             "targetId": "fd7a-8ff2-5392-da4c",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "e473-d7a9-6947-9b3e",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],

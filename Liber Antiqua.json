@@ -6,7 +6,7 @@
     "authorUrl": "",
     "authorContact": "",
     "battleScribeVersion": 2.03,
-    "revision": 41,
+    "revision": 42,
     "readme": "Liber Antiqua: every Warhammer faction from The Long War, played with Horus Heresy 3.0's rules and stat scale, HH 1.0/2.0 force organisation and Rites of War, and The Long War's psychic rules.",
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
@@ -3306,7 +3306,7 @@
         "name": "Fast (X)",
         "id": "069e-5e3f-b9b1-0db4",
         "hidden": false,
-        "description": "Add X\" to the unit's M."
+        "description": "Add X\" to the unit's Charges and Advances."
       },
       {
         "name": "Feel No Pain (X)",
@@ -3391,12 +3391,6 @@
         "id": "326e-0e90-0928-e295",
         "hidden": false,
         "description": "The model may join another friendly unit during deployment or the Movement phase, and leave it in a later Movement phase."
-      },
-      {
-        "name": "Assault Vehicle",
-        "id": "44a9-fdac-e08b-f7ec",
-        "hidden": false,
-        "description": "Units that disembark from this Vehicle may charge in the same turn."
       },
       {
         "name": "Auto-Repair (X)",

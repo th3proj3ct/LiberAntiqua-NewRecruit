@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Sisters of Battle",
     "id": "0c32-f0fc-c05c-265e",
-    "revision": 15,
+    "revision": 16,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -9112,13 +9112,6 @@
             "id": "599e-c1f4-2022-e275",
             "hidden": false,
             "targetId": "1578-b478-71e8-8efc",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "59bb-097d-97dc-6429",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],

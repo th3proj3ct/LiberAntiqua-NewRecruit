@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Raven Guard",
     "id": "3d63-a327-1d41-d22e",
-    "revision": 43,
+    "revision": 44,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -44000,13 +44000,6 @@
             "type": "rule"
           },
           {
-            "name": "Assault Vehicle",
-            "id": "58fd-b449-2718-3809",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
-            "type": "rule"
-          },
-          {
             "name": "Move Through Cover",
             "id": "2eca-ce7c-2451-e5e3",
             "hidden": false,
@@ -54098,13 +54091,6 @@
             "id": "5e4e-4193-a8d5-2ac7",
             "hidden": false,
             "targetId": "fd7a-8ff2-5392-da4c",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "df3f-91be-0a01-c24a",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],

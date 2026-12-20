@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Genestealer Cults",
     "id": "0047-f9bc-233a-01a0",
-    "revision": 16,
+    "revision": 17,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -7462,13 +7462,6 @@
             "hidden": false,
             "targetId": "b982-42a8-17ed-7590",
             "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "aa66-d143-4cf6-3bce",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
-            "type": "rule"
           }
         ],
         "selectionEntries": [
@@ -8041,13 +8034,6 @@
             "id": "4b2a-fbcc-f2ba-df5a",
             "hidden": false,
             "targetId": "e814-3595-b4f3-a4da",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "508e-fa3d-2e9b-aa51",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],

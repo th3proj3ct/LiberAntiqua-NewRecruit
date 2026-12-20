@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Harlequins",
     "id": "9fcc-bd14-f086-b414",
-    "revision": 14,
+    "revision": 15,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -5764,13 +5764,6 @@
             "id": "c4ea-cdf3-2ca2-6ba5",
             "hidden": false,
             "targetId": "fcb6-627a-541c-dd64",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "dc7c-5f03-6a86-ec3d",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],

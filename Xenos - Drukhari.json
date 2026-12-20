@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Drukhari",
     "id": "f168-34a3-ae73-a905",
-    "revision": 41,
+    "revision": 42,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -1125,13 +1125,6 @@
             "id": "78f3-6408-2601-317e",
             "hidden": false,
             "targetId": "555d-0935-40b0-2828",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "9a79-c6f5-5ed3-0cee",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           },
           {
@@ -16483,13 +16476,6 @@
             "type": "rule"
           },
           {
-            "name": "Assault Vehicle",
-            "id": "f886-360a-ab8a-1b74",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
-            "type": "rule"
-          },
-          {
             "name": "Firing Deck (X)",
             "id": "0277-b0f1-4340-51ad",
             "hidden": false,
@@ -24974,13 +24960,6 @@
             "type": "rule"
           },
           {
-            "name": "Assault Vehicle",
-            "id": "079a-e329-82c1-f6d4",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
-            "type": "rule"
-          },
-          {
             "name": "Super Heavy (X)",
             "id": "3cc3-3fa3-9614-de5a",
             "hidden": false,
@@ -26156,13 +26135,6 @@
             "id": "33c9-231b-336e-19af",
             "hidden": false,
             "targetId": "2397-3f1b-1a14-ffa4",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "3245-578d-7ca2-43fd",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           },
           {
@@ -27767,13 +27739,6 @@
             "id": "a0e4-7c5c-7307-e8ea",
             "hidden": false,
             "targetId": "ef63-866d-8283-2b23",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "33f7-4ce8-c9f4-2655",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],

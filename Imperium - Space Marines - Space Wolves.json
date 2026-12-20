@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Space Wolves",
     "id": "e070-62d2-5c1c-4aa5",
-    "revision": 45,
+    "revision": 46,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -50427,13 +50427,6 @@
             "type": "rule"
           },
           {
-            "name": "Assault Vehicle",
-            "id": "1e82-1ce5-237b-b33b",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
-            "type": "rule"
-          },
-          {
             "name": "Move Through Cover",
             "id": "637a-7615-bd94-b016",
             "hidden": false,
@@ -60536,13 +60529,6 @@
             "id": "32ad-a237-e2ad-9b77",
             "hidden": false,
             "targetId": "fd7a-8ff2-5392-da4c",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "6f23-e1af-12b6-eefe",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],

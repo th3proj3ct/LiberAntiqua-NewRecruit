@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Xenos - Orks",
     "id": "cb43-858f-1809-63a0",
-    "revision": 11,
+    "revision": 12,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -394,13 +394,6 @@
             "id": "1c69-eed9-b03f-0a8e",
             "hidden": false,
             "targetId": "177d-060a-18c6-a635",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "2dad-1da0-cbdb-b4d9",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           },
           {
@@ -2090,13 +2083,6 @@
             "id": "d323-a96d-5b59-5832",
             "hidden": false,
             "targetId": "177d-060a-18c6-a635",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "a9c7-b535-9857-4fa3",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           },
           {
@@ -5652,13 +5638,6 @@
             "hidden": false,
             "targetId": "082b-1877-aff7-6a99",
             "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "8dd9-22e8-5be4-8c3c",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
-            "type": "rule"
           }
         ],
         "selectionEntries": [
@@ -8022,13 +8001,6 @@
             "id": "6cf6-c2a1-aeb1-6010",
             "hidden": false,
             "targetId": "091c-57de-43f2-7d33",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "09c2-b391-eb35-1d14",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],
@@ -12437,13 +12409,6 @@
             "type": "rule"
           },
           {
-            "name": "Assault Vehicle",
-            "id": "a89d-2163-a07d-ccef",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
-            "type": "rule"
-          },
-          {
             "name": "Beast Snagga",
             "id": "6b22-d3d7-84b8-648c",
             "hidden": false,
@@ -13190,13 +13155,6 @@
             "id": "085e-74e5-68fa-7b8a",
             "hidden": false,
             "targetId": "9b61-452a-ee4a-3a76",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "c3c9-6dbf-96b1-491d",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           },
           {
@@ -32129,13 +32087,6 @@
             "hidden": false,
             "targetId": "472d-8867-ea1f-0486",
             "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "8e0f-3c6a-31fe-9b8f",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
-            "type": "rule"
           }
         ],
         "selectionEntries": [
@@ -34912,13 +34863,6 @@
             "id": "27f8-4a5c-cfc5-32e7",
             "hidden": false,
             "targetId": "177d-060a-18c6-a635",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "b3b8-355e-a54a-9b47",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           },
           {

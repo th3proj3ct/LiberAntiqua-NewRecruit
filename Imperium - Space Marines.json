@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines",
     "id": "3661-606e-31ff-7c49",
-    "revision": 64,
+    "revision": 65,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",

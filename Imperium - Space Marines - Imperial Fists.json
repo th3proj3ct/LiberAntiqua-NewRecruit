@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Imperial Fists",
     "id": "d963-3ff2-a40c-be24",
-    "revision": 44,
+    "revision": 45,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -67273,13 +67273,6 @@
             "type": "rule"
           },
           {
-            "name": "Assault Vehicle",
-            "id": "086d-021b-758c-7d5c",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
-            "type": "rule"
-          },
-          {
             "name": "Move Through Cover",
             "id": "bc52-11c7-bdef-7156",
             "hidden": false,
@@ -71426,13 +71419,6 @@
             "id": "aeae-746e-6d9c-d187",
             "hidden": false,
             "targetId": "fd7a-8ff2-5392-da4c",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "951c-93f1-e35d-c99c",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],

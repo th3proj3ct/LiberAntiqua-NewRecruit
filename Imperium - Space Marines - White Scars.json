@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Imperium - Space Marines - White Scars",
     "id": "4172-649a-52db-b476",
-    "revision": 45,
+    "revision": 46,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": false,
     "type": "catalogue",
@@ -33973,13 +33973,6 @@
             "id": "0c07-3b6d-be05-03b2",
             "hidden": false,
             "targetId": "177d-060a-18c6-a635",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "eb27-3d59-5e1f-b07a",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           },
           {
@@ -81332,13 +81325,6 @@
             "id": "ab5a-b105-3247-cce9",
             "hidden": false,
             "targetId": "fd7a-8ff2-5392-da4c",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "dd92-eeaa-c5ab-d254",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],

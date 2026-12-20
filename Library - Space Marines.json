@@ -2,10 +2,10 @@
   "catalogue": {
     "name": "Library - Space Marines",
     "id": "cea5-d7c4-675a-36dd",
-    "revision": 49,
+    "revision": 50,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
-    "gameSystemRevision": 41,
+    "gameSystemRevision": 42,
     "authorName": "",
     "library": true,
     "type": "catalogue",
@@ -18260,13 +18260,6 @@
             "type": "rule"
           },
           {
-            "name": "Assault Vehicle",
-            "id": "a6fc-38ff-8877-28ab",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
-            "type": "rule"
-          },
-          {
             "name": "Move Through Cover",
             "id": "92c4-5745-c43b-6f86",
             "hidden": false,
@@ -25226,13 +25219,6 @@
             "id": "bc69-62ab-df64-b35c",
             "hidden": false,
             "targetId": "fd7a-8ff2-5392-da4c",
-            "type": "rule"
-          },
-          {
-            "name": "Assault Vehicle",
-            "id": "39cd-6ac7-c490-5162",
-            "hidden": false,
-            "targetId": "44a9-fdac-e08b-f7ec",
             "type": "rule"
           }
         ],
