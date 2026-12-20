@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Chaos - Renegades and Heretics",
     "id": "cbf0-38ef-ff80-e1ff",
-    "revision": 19,
+    "revision": 20,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 41,
@@ -22313,88 +22313,6 @@
                     "hidden": false,
                     "targetId": "97a9-f1c2-ea25-7bd1",
                     "type": "rule"
-                  }
-                ]
-              },
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Plate Armour",
-                "id": "d760-b43c-6c69-1cc7",
-                "hidden": false,
-                "constraints": [
-                  {
-                    "id": "1cc6-ada7-e570-451b",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Plate Armour",
-                    "id": "9aa9-6228-54b1-2038",
-                    "hidden": false,
-                    "typeId": "efcf-5efa-7e75-dab5",
-                    "typeName": "Wargear",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "This armour is comprised of a single heavy front plate with additional padding around. It provides a 3+ Armor Save but the equipped model cannot perform Sweeping Advances."
-                      }
-                    ]
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Points",
-                    "typeId": "3eeb-bbbf-81ad-cd76",
-                    "value": 3
-                  }
-                ]
-              },
-              {
-                "type": "upgrade",
-                "import": true,
-                "name": "Power Armour",
-                "id": "01f0-f38a-eaaf-6b68",
-                "hidden": false,
-                "constraints": [
-                  {
-                    "id": "80c6-63bf-7326-2d23",
-                    "field": "selections",
-                    "scope": "parent",
-                    "shared": true,
-                    "includeChildSelections": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Power Armour",
-                    "id": "fd32-153f-e657-b238",
-                    "hidden": false,
-                    "typeId": "efcf-5efa-7e75-dab5",
-                    "typeName": "Wargear",
-                    "characteristics": [
-                      {
-                        "name": "Description",
-                        "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "Basic Power Armour. It provides a 3+ Armour Save."
-                      }
-                    ]
-                  }
-                ],
-                "costs": [
-                  {
-                    "name": "Points",
-                    "typeId": "3eeb-bbbf-81ad-cd76",
-                    "value": 5
                   }
                 ]
               },
