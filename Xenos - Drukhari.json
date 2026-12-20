@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Drukhari",
     "id": "f168-34a3-ae73-a905",
-    "revision": 38,
+    "revision": 39,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 41,
@@ -231,7 +231,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 5+ invulnerable save."
+                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 6+ invulnerable save."
                   }
                 ]
               },
@@ -6446,7 +6446,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 5+ invulnerable save."
+                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 6+ invulnerable save."
                   }
                 ]
               },
@@ -11098,7 +11098,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 5+ invulnerable save."
+                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 6+ invulnerable save."
                   }
                 ]
               }
@@ -11536,7 +11536,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 5+ invulnerable save."
+                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 6+ invulnerable save."
                   }
                 ]
               }
@@ -12130,7 +12130,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 5+ invulnerable save."
+                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 6+ invulnerable save."
                   }
                 ]
               }
@@ -18428,7 +18428,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model that is equipped with Wings increases its Movement (M) characteristic to 12\". The equipped unit gains the Hammer of Wrath (1), Fly, and Deep Strike special rules."
+                    "$text": "A model equipped with Wings has an increased Movement (M) characteristic, already included in its stat line. The equipped unit gains the Hammer of Wrath (1), Fly, and Deep Strike special rules."
                   }
                 ]
               }
@@ -21256,7 +21256,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 5+ invulnerable save."
+                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 6+ invulnerable save."
                   }
                 ]
               },
@@ -21270,7 +21270,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model that is equipped with Wings increases its Movement (M) characteristic to 12\". The equipped unit gains the Hammer of Wrath (1), Fly, and Deep Strike special rules."
+                    "$text": "A model equipped with Wings has an increased Movement (M) characteristic, already included in its stat line. The equipped unit gains the Hammer of Wrath (1), Fly, and Deep Strike special rules."
                   }
                 ]
               }
@@ -21642,7 +21642,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 5+ invulnerable save."
+                    "$text": "A high protection but high mobility suit. Confers a 4+ armour save and 6+ invulnerable save."
                   }
                 ]
               },
@@ -21656,7 +21656,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model that is equipped with Wings increases its Movement (M) characteristic to 12\". The equipped unit gains the Hammer of Wrath (1), Fly, and Deep Strike special rules."
+                    "$text": "A model equipped with Wings has an increased Movement (M) characteristic, already included in its stat line. The equipped unit gains the Hammer of Wrath (1), Fly, and Deep Strike special rules."
                   }
                 ]
               }
