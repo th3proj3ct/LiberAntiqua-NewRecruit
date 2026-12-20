@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Necrons",
     "id": "1a6f-aa58-81a0-cd02",
-    "revision": 53,
+    "revision": 54,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -2804,7 +2804,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "This unit may join Canoptek Scarab Swarm units as if it had the Character special rule. It may set to Spawn Scarabs in the shooting phase. It may set to perform this set action even though it has the Slow & Purposeful special rule but cannot perform any other set actions (8.1) unless under the effects of the Command Protocols special rule. At the end of the Opponent's Charge Phase, you can return 1 model back to an attached Canoptek Scarab Swarm unit with all of its wounds remaining."
+                    "$text": "This unit may join Canoptek Scarab Swarm units as if it had the Character special rule. It may set to Spawn Scarabs in the shooting phase. It may set to perform this set action even though it has the Slow and Purposeful special rule but cannot perform any other set actions (8.1) unless under the effects of the Command Protocols special rule. At the end of the Opponent's Charge Phase, you can return 1 model back to an attached Canoptek Scarab Swarm unit with all of its wounds remaining."
                   }
                 ]
               }
@@ -24828,7 +24828,7 @@
         "name": "Command Protocols",
         "id": "2390-a610-669e-593b",
         "hidden": false,
-        "description": "Any Necron Character unit with this special rule and any attached unit ignores the Slow & Purposeful special rule."
+        "description": "Any Necron Character unit with this special rule and any attached unit ignores the Slow and Purposeful special rule."
       },
       {
         "name": "Mind of the Machine",

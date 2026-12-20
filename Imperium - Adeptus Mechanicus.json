@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Imperium - Adeptus Mechanicus",
     "id": "3e9a-d4f4-e656-98d4",
-    "revision": 21,
+    "revision": 22,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -28858,7 +28858,7 @@
               {
                 "name": "Benefits",
                 "typeId": "4308-8d48-d7e7-26e8",
-                "$text": "You may field Sydonian Dragoons as Elites choices. All Skitarii Infantry and Cavalry type units in your army when targeted by a weapon with the Poison (x) special rule, have -1 to Wound them. (e.g. Poison (4+) becomes Poison (5+) for the purposes of wounding). At the beginning of the game, during deployment, you may place down D3 Rad Bombardment Markers. All terrain (including open terrain) within 6\" of these markers is treated as Dangerous Terrain."
+                "$text": "You may field Sydonian Dragoons as Elites choices. All Skitarii Infantry and Cavalry type units in your army when targeted by a weapon with the Poisoned (x) special rule, have -1 to Wound them. (e.g. Poisoned (4+) becomes Poisoned (5+) for the purposes of wounding). At the beginning of the game, during deployment, you may place down D3 Rad Bombardment Markers. All terrain (including open terrain) within 6\" of these markers is treated as Dangerous Terrain."
               },
               {
                 "name": "Restrictions",
@@ -29988,7 +29988,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "One Tech Priest unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. At the end of each Combat Phase, all enemy units within 12\" of a model with this Relic take 2D6, Strength 1, AP-, Poison (4+) automatic hits."
+                    "$text": "One Tech Priest unit in your army with the Character special rule that does not have the Unique keyword and no other Relic Wargear may purchase this wargear. At the end of each Combat Phase, all enemy units within 12\" of a model with this Relic take 2D6, Strength 1, AP-, Poisoned (4+) automatic hits."
                   }
                 ]
               }
@@ -30817,7 +30817,7 @@
         "name": "Beast Cortex",
         "id": "4050-ea22-41ec-d3c7",
         "hidden": false,
-        "description": "This unit has a Movement (M) characteristic of 10\" and is not subject to the Slow & Purposeful special rule."
+        "description": "This unit has a Movement (M) characteristic of 10\" and is not subject to the Slow and Purposeful special rule."
       },
       {
         "name": "Flank Speed",

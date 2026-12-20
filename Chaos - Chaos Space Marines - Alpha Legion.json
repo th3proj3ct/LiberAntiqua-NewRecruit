@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Chaos - Chaos Space Marines - Alpha Legion",
     "id": "f212-938c-ed07-fae0",
-    "revision": 36,
+    "revision": 37,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -3072,7 +3072,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                    "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                   }
                 ]
               }
@@ -23194,7 +23194,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -27938,7 +27938,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -33036,7 +33036,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -88153,7 +88153,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "A model with this Warlord trait and any attached unit gains the Skirmisher special rule. In addition, enemy units have -1 to hit your Warlord and any attached unit with Shooting Attacks."
+                    "$text": "A model with this Warlord trait and any attached unit gains the Skirmish special rule. In addition, enemy units have -1 to hit your Warlord and any attached unit with Shooting Attacks."
                   }
                 ]
               }

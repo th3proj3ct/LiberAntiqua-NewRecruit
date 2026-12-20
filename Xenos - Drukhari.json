@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Drukhari",
     "id": "f168-34a3-ae73-a905",
-    "revision": 46,
+    "revision": 47,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -33014,7 +33014,7 @@
               {
                 "name": "Benefits",
                 "typeId": "4308-8d48-d7e7-26e8",
-                "$text": "You may field Kabalite Trueborn as Troops choices. You gain access to Lady Malys below. All weapons in your army with the Poison (x) special rule improve the value of (x) by 1 to a max of 2+."
+                "$text": "You may field Kabalite Trueborn as Troops choices. You gain access to Lady Malys below. All weapons in your army with the Poisoned (x) special rule improve the value of (x) by 1 to a max of 2+."
               },
               {
                 "name": "Restrictions",
@@ -34461,7 +34461,7 @@
         "name": "The Serpent's Venom",
         "id": "8cfa-e55a-53a5-a9db",
         "hidden": false,
-        "description": "If Duke Sliscus is in your army, all weapons with the Poison (x) special rule re-roll wound rolls of 1."
+        "description": "If Duke Sliscus is in your army, all weapons with the Poisoned (x) special rule re-roll wound rolls of 1."
       },
       {
         "name": "Haemonculus Ancient",

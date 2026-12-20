@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Ultramarines",
     "id": "ab26-c729-1608-9dff",
-    "revision": 49,
+    "revision": 50,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -4054,7 +4054,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               },
@@ -13852,7 +13852,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Centurion Armour is a massive, powered suit of Armour worn over normal power Armour. It provides a 2+ Armour save. In addition, it grants the wearer +1 to their Wound (W), Strength (S) and Toughness (T) characteristics, as well as the Relentless, Bulky (3) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 2\"."
+                    "$text": "Centurion Armour is a massive, powered suit of Armour worn over normal power Armour. It provides a 2+ Armour save. In addition, it grants the wearer +1 to their Wound (W), Strength (S) and Toughness (T) characteristics, as well as the Relentless, Bulky (3) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 2\"."
                   }
                 ]
               },
@@ -14388,7 +14388,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Centurion Armour is a massive, powered suit of Armour worn over normal power Armour. It provides a 2+ Armour save. In addition, it grants the wearer +1 to their Wound (W), Strength (S) and Toughness (T) characteristics, as well as the Relentless, Bulky (3) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 2\"."
+                    "$text": "Centurion Armour is a massive, powered suit of Armour worn over normal power Armour. It provides a 2+ Armour save. In addition, it grants the wearer +1 to their Wound (W), Strength (S) and Toughness (T) characteristics, as well as the Relentless, Bulky (3) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 2\"."
                   }
                 ]
               },
@@ -38034,7 +38034,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                        "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                       }
                     ]
                   }
@@ -38732,7 +38732,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                        "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                       }
                     ]
                   }
@@ -39165,7 +39165,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               },
@@ -39675,7 +39675,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               },
@@ -40675,7 +40675,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               }
@@ -41862,7 +41862,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               }
@@ -43550,7 +43550,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                            "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                           }
                         ]
                       }
@@ -43809,7 +43809,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -70523,7 +70523,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               }

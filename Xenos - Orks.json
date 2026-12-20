@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Orks",
     "id": "cb43-858f-1809-63a0",
-    "revision": 16,
+    "revision": 17,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -8534,7 +8534,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "This confers a 2+ Armour Save and 6+ Invulnerable Save. The model equipped with this Wargear gains the Relentless, Bulky (2) and Slow & Purposeful Special Rules."
+                    "$text": "This confers a 2+ Armour Save and 6+ Invulnerable Save. The model equipped with this Wargear gains the Relentless, Bulky (2) and Slow and Purposeful Special Rules."
                   }
                 ]
               },
@@ -18985,7 +18985,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "This confers a 2+ Armour Save and 6+ Invulnerable Save. The model equipped with this Wargear gains the Relentless, Bulky (2) and Slow & Purposeful Special Rules."
+                    "$text": "This confers a 2+ Armour Save and 6+ Invulnerable Save. The model equipped with this Wargear gains the Relentless, Bulky (2) and Slow and Purposeful Special Rules."
                   }
                 ]
               }
@@ -22829,7 +22829,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "This confers a 2+ Armour Save and 6+ Invulnerable Save. The model equipped with this Wargear gains the Relentless, Bulky (2) and Slow & Purposeful Special Rules."
+                    "$text": "This confers a 2+ Armour Save and 6+ Invulnerable Save. The model equipped with this Wargear gains the Relentless, Bulky (2) and Slow and Purposeful Special Rules."
                   }
                 ]
               },
@@ -43149,7 +43149,7 @@
         "name": "Blood Axes",
         "id": "7c54-ec22-0a8e-e40c",
         "hidden": false,
-        "description": "All Ork units change their [Klan] keyword to Blood Axes. All units with the Blood Axes Keyword gain the Allegiance: Blood Axes special rule. The Allegiance: Blood Axes special rule consists of the following rules:\n\n- Smart Boyz: All Blood Axe Infantry, Jetbike, Cavalry & Bike units in your army gain the Skirmisher special rule.\n- Da Plan Ladz: Your army must include at least 1 unit of Kommandos for every 1000pts."
+        "description": "All Ork units change their [Klan] keyword to Blood Axes. All units with the Blood Axes Keyword gain the Allegiance: Blood Axes special rule. The Allegiance: Blood Axes special rule consists of the following rules:\n\n- Smart Boyz: All Blood Axe Infantry, Jetbike, Cavalry & Bike units in your army gain the Skirmish special rule.\n- Da Plan Ladz: Your army must include at least 1 unit of Kommandos for every 1000pts."
       },
       {
         "name": "Goffs",

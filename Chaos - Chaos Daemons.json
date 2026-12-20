@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Chaos - Chaos Daemons",
     "id": "7cbb-03d0-5dde-bcde",
-    "revision": 18,
+    "revision": 19,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -28366,7 +28366,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "A model with this Warlord trait gains the Shred special rule on any weapons it is equipped with that have the Poison (x) special rule."
+                    "$text": "A model with this Warlord trait gains the Shred special rule on any weapons it is equipped with that have the Poisoned (x) special rule."
                   }
                 ]
               }
@@ -28562,7 +28562,7 @@
                   {
                     "name": "Effect",
                     "typeId": "ddff-f6f9-46a6-2cf2",
-                    "$text": "When this power is cast, the Psyker and any attached unit gain the Poison (4+) special rule on all Melee weapons they are equipped with until the start of your next Shooting Phase. If an effected model is equipped with a Melee type weapon with the Poison (x) special rule, it becomes Poison (2+) instead."
+                    "$text": "When this power is cast, the Psyker and any attached unit gain the Poisoned (4+) special rule on all Melee weapons they are equipped with until the start of your next Shooting Phase. If an effected model is equipped with a Melee type weapon with the Poisoned (x) special rule, it becomes Poisoned (2+) instead."
                   }
                 ]
               }

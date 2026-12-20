@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Genestealer Cults",
     "id": "0047-f9bc-233a-01a0",
-    "revision": 20,
+    "revision": 21,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -2071,7 +2071,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -2570,7 +2570,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -3077,7 +3077,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               },
@@ -3438,7 +3438,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               },
@@ -4049,7 +4049,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               },
@@ -4598,7 +4598,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               },
@@ -5790,7 +5790,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -6200,7 +6200,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               },
@@ -7247,7 +7247,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -9804,7 +9804,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               },
@@ -10261,7 +10261,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -11375,7 +11375,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -11728,7 +11728,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               },
@@ -13846,7 +13846,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -14325,7 +14325,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -14834,7 +14834,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -15299,7 +15299,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -15968,7 +15968,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -16651,7 +16651,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -17781,7 +17781,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               },
@@ -19031,7 +19031,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               }
@@ -19454,7 +19454,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poison special rule."
+                    "$text": "Basic Combat armour which can be sealed for hazardous environments. It provides a 5+ Armour Save. An equipped model may re-roll Armour Save rolls against weapons with the Poisoned special rule."
                   }
                 ]
               },
@@ -24410,7 +24410,7 @@
         "name": "Toxin Sacs",
         "id": "b908-70e0-78ba-22a4",
         "hidden": false,
-        "description": "A unit with this upgrade gains the Poison (4+) special rule on all Melee type weapons it is equipped with."
+        "description": "A unit with this upgrade gains the Poisoned (4+) special rule on all Melee type weapons it is equipped with."
       },
       {
         "name": "Adrenal Glands",
@@ -24440,7 +24440,7 @@
         "name": "Hive Fleet Trait",
         "id": "9780-52a0-378d-3a79",
         "hidden": false,
-        "description": "When this upgrade is purchased, select one of the following benefits to apply to this unit:\n\n- Behemoth: The Patriarch and any attached unit gain the Rage special rule.\n- Kraken: The Patriarch and any attached unit gain the Crusader special rule.\n- Leviathan: The Patriarch and any attached unit gain the Stubborn special rule.\n- Jormangandr: The Patriarch and any attached unit are treated as rolling a 6 on all Deep Strike rolls.\n- Hydra: The Patriarch and any attached unit gain +1 to their Weapon Skill (WS) while the Patriarch is attached to a unit.\n- Gorgon: The Patriarch and any attached unit gain the Poison (4+) special rule on any equipped Melee weapons. If an equipped weapon already has the Poison (x) special rule, it gains the Shred special rule.\n- Kronos: The Patriarch and any attached unit gain the Indomitable Spirit (4+) special rule."
+        "description": "When this upgrade is purchased, select one of the following benefits to apply to this unit:\n\n- Behemoth: The Patriarch and any attached unit gain the Rage special rule.\n- Kraken: The Patriarch and any attached unit gain the Crusader special rule.\n- Leviathan: The Patriarch and any attached unit gain the Stubborn special rule.\n- Jormangandr: The Patriarch and any attached unit are treated as rolling a 6 on all Deep Strike rolls.\n- Hydra: The Patriarch and any attached unit gain +1 to their Weapon Skill (WS) while the Patriarch is attached to a unit.\n- Gorgon: The Patriarch and any attached unit gain the Poisoned (4+) special rule on any equipped Melee weapons. If an equipped weapon already has the Poisoned (x) special rule, it gains the Shred special rule.\n- Kronos: The Patriarch and any attached unit gain the Indomitable Spirit (4+) special rule."
       },
       {
         "name": "Cult Demagogue",

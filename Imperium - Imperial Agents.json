@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Imperium - Imperial Agents",
     "id": "038e-4fda-cf5c-9386",
-    "revision": 19,
+    "revision": 20,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -55442,7 +55442,7 @@
                   {
                     "name": "Description",
                     "typeId": "b45c-9def-fe56-4843",
-                    "$text": "If this unit is your warlord, you gain one of the following (selected when mustering your army)\n\n- Your Warlord always counts as holding an Objective regardless of the number of enemy models contesting it.\n- Gain the Skilled Rider special rule.\n- Your Warlord may re-roll hit rolls of 1 with \"Bolt\" and \"Chain\" weapons.\n- Your Warlord gains the Night Vision special rule.\n- Your Warlord gains the Zealot special rule.\n- Your Warlord gains the Rage special rule.\n- Your Warlord gains the Relentless special rule.\n- Your Warlord gains the Fire & Fade special rule.\n- Your Warlord gains +1 to their Strength (S) characteristic.\n- Your Warlord gains the Skirmisher special rule."
+                    "$text": "If this unit is your warlord, you gain one of the following (selected when mustering your army)\n\n- Your Warlord always counts as holding an Objective regardless of the number of enemy models contesting it.\n- Gain the Skilled Rider special rule.\n- Your Warlord may re-roll hit rolls of 1 with \"Bolt\" and \"Chain\" weapons.\n- Your Warlord gains the Night Vision special rule.\n- Your Warlord gains the Zealot special rule.\n- Your Warlord gains the Rage special rule.\n- Your Warlord gains the Relentless special rule.\n- Your Warlord gains the Fire & Fade special rule.\n- Your Warlord gains +1 to their Strength (S) characteristic.\n- Your Warlord gains the Skirmish special rule."
                   }
                 ]
               }
@@ -56976,7 +56976,7 @@
         "name": "Special Issue Ammunition",
         "id": "d846-8aaf-6ba9-59e2",
         "hidden": false,
-        "description": "A unit with this special rule when firing with an equipped Boltgun, Storm Bolter or Heavy Boltgun, Hurricane Bolter may apply one of the following special ammunition types. All models in the unit must use that same Ammo type during a Shooting Phase.\n\n- Kraken Rounds: The weapons gain the Rending (6+) special rule.\n- Dragonfire Rounds: The weapons gain the Ignores Cover special rule.\n- Hellfire Rounds: The weapons gain the Poison (4+) special rule this phase."
+        "description": "A unit with this special rule when firing with an equipped Boltgun, Storm Bolter or Heavy Boltgun, Hurricane Bolter may apply one of the following special ammunition types. All models in the unit must use that same Ammo type during a Shooting Phase.\n\n- Kraken Rounds: The weapons gain the Rending (6+) special rule.\n- Dragonfire Rounds: The weapons gain the Ignores Cover special rule.\n- Hellfire Rounds: The weapons gain the Poisoned (4+) special rule this phase."
       },
       {
         "name": "Transport (Corvus Blackstar)",

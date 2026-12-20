@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Chaos - Chaos Space Marines - Thousand Sons",
     "id": "8150-9e9a-e307-b17f",
-    "revision": 36,
+    "revision": 37,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -19680,7 +19680,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -24439,7 +24439,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -29584,7 +29584,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -85866,7 +85866,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "One unit in your army with the Character & Psyker (x) special rule that does not have the Unique keyword and no other Relic Wargear may purchase this relic. A model equipped with this Relic Wargear and any attached unit may Set to Overwatch even of they have the Slow & Purposeful special rule."
+                    "$text": "One unit in your army with the Character & Psyker (x) special rule that does not have the Unique keyword and no other Relic Wargear may purchase this relic. A model equipped with this Relic Wargear and any attached unit may Set to Overwatch even of they have the Slow and Purposeful special rule."
                   }
                 ]
               }
@@ -86635,7 +86635,7 @@
         "name": "All is Dust",
         "id": "d8a4-0746-c70e-8cc9",
         "hidden": false,
-        "description": "A unit with this special rule ignores the restrictions on Automata unit having to Shoot and Charge at the closest enemy units so long as the Aspiring Sorcerer model in the unit is alive or a Thousand Sons unit with the Character special rule is attached. In addition, the unit may only cast Psychic Powers and make attacks with Psychic Weapons while the Aspiring Sorcerer model in the unit is alive. The Psychic Weapons are always considered to be equipped by the Aspiring Sorcerer model only and all measurements and visibility are drawn from the Aspiring Sorcerer model. If the Aspiring Sorcerer model in the unit is slain, the unit can no longer cast Psychic Powers and is no longer considered a Psyker with the Psychic (x) special rule. Infantry type units may join units with this special rule even if they do not have the Automata type. The Automata unit does not have the Firing Protocol (x) special rule normally provided to the Automata type but counts as Infantry type for the purposes of Transport special rule."
+        "description": "A unit with this special rule ignores the restrictions on Automata unit having to Shoot and Charge at the closest enemy units so long as the Aspiring Sorcerer model in the unit is alive or a Thousand Sons unit with the Character special rule is attached. In addition, the unit may only cast Psychic Powers and make attacks with Psychic Weapons while the Aspiring Sorcerer model in the unit is alive. The Psychic Weapons are always considered to be equipped by the Aspiring Sorcerer model only and all measurements and visibility are drawn from the Aspiring Sorcerer model. If the Aspiring Sorcerer model in the unit is slain, the unit can no longer cast Psychic Powers and is no longer considered a Psyker with the Psychic (x) special rule. Infantry type units may join units with this special rule even if they do not have the Automata type. The Automata unit does not have the Firing Protocols (x) special rule normally provided to the Automata type but counts as Infantry type for the purposes of Transport special rule."
       },
       {
         "name": "Runes of Obfuscation",

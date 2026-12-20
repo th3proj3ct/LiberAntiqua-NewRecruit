@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Library - Space Marines",
     "id": "cea5-d7c4-675a-36dd",
-    "revision": 53,
+    "revision": 54,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -8448,7 +8448,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Centurion Armour is a massive, powered suit of Armour worn over normal power Armour. It provides a 2+ Armour save. In addition, it grants the wearer +1 to their Wound (W), Strength (S) and Toughness (T) characteristics, as well as the Relentless, Bulky (3) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 2\"."
+                    "$text": "Centurion Armour is a massive, powered suit of Armour worn over normal power Armour. It provides a 2+ Armour save. In addition, it grants the wearer +1 to their Wound (W), Strength (S) and Toughness (T) characteristics, as well as the Relentless, Bulky (3) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 2\"."
                   }
                 ]
               },
@@ -8984,7 +8984,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Centurion Armour is a massive, powered suit of Armour worn over normal power Armour. It provides a 2+ Armour save. In addition, it grants the wearer +1 to their Wound (W), Strength (S) and Toughness (T) characteristics, as well as the Relentless, Bulky (3) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 2\"."
+                    "$text": "Centurion Armour is a massive, powered suit of Armour worn over normal power Armour. It provides a 2+ Armour save. In addition, it grants the wearer +1 to their Wound (W), Strength (S) and Toughness (T) characteristics, as well as the Relentless, Bulky (3) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 2\"."
                   }
                 ]
               },
@@ -25372,7 +25372,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               }
@@ -39744,7 +39744,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                        "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                       }
                     ]
                   }
@@ -40442,7 +40442,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                        "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                       }
                     ]
                   }
@@ -42797,7 +42797,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               },
@@ -43307,7 +43307,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               },
@@ -44214,7 +44214,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               }
@@ -45359,7 +45359,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               }
@@ -47857,7 +47857,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                            "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                           }
                         ]
                       }
@@ -48116,7 +48116,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -71649,7 +71649,7 @@
         "name": "Tech-Marine",
         "id": "8e2b-f037-1a5e-e3dd",
         "hidden": false,
-        "description": "A model with this upgrade gains the Battle Smith (1) and Relentless special rules. The Tech-Marine exchanges its Close Combat Weapon for an Omnissian Axe and Servo Arm.\n\n- The Tech-Marine may become Battle Smith (2) for 10pts.\n- The Tech-Marine may take an extra Servo Arm, Plasma Pistol, Flamer and Firing Protocols (3) special rule for 10pts.\n- The Tech-Marine may take a Thunderfire Cannon and Slow & Purposeful special rule for 20pts.\n- A Tech-Marine may:\n    - Exchange their Power Armour, Bolt Pistol, Frag Grenades, Krak Grenades and Boltgun for Indomitus Terminator Armour and Storm Bolter for 10pts.\n    - Exchange their Power Armour for Gravis Armour for 5pts."
+        "description": "A model with this upgrade gains the Battle Smith (1) and Relentless special rules. The Tech-Marine exchanges its Close Combat Weapon for an Omnissian Axe and Servo Arm.\n\n- The Tech-Marine may become Battle Smith (2) for 10pts.\n- The Tech-Marine may take an extra Servo Arm, Plasma Pistol, Flamer and Firing Protocols (3) special rule for 10pts.\n- The Tech-Marine may take a Thunderfire Cannon and Slow and Purposeful special rule for 20pts.\n- A Tech-Marine may:\n    - Exchange their Power Armour, Bolt Pistol, Frag Grenades, Krak Grenades and Boltgun for Indomitus Terminator Armour and Storm Bolter for 10pts.\n    - Exchange their Power Armour for Gravis Armour for 5pts."
       },
       {
         "name": "Transport (Mastodon)",

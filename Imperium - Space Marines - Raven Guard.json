@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Imperium - Space Marines - Raven Guard",
     "id": "3d63-a327-1d41-d22e",
-    "revision": 47,
+    "revision": 48,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -17966,7 +17966,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                            "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                           }
                         ]
                       }
@@ -18225,7 +18225,7 @@
                           {
                             "name": "Description",
                             "typeId": "0848-2579-01a2-b0e3",
-                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                            "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                           }
                         ]
                       }
@@ -30501,7 +30501,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Centurion Armour is a massive, powered suit of Armour worn over normal power Armour. It provides a 2+ Armour save. In addition, it grants the wearer +1 to their Wound (W), Strength (S) and Toughness (T) characteristics, as well as the Relentless, Bulky (3) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 2\"."
+                    "$text": "Centurion Armour is a massive, powered suit of Armour worn over normal power Armour. It provides a 2+ Armour save. In addition, it grants the wearer +1 to their Wound (W), Strength (S) and Toughness (T) characteristics, as well as the Relentless, Bulky (3) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 2\"."
                   }
                 ]
               },
@@ -31037,7 +31037,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Centurion Armour is a massive, powered suit of Armour worn over normal power Armour. It provides a 2+ Armour save. In addition, it grants the wearer +1 to their Wound (W), Strength (S) and Toughness (T) characteristics, as well as the Relentless, Bulky (3) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 2\"."
+                    "$text": "Centurion Armour is a massive, powered suit of Armour worn over normal power Armour. It provides a 2+ Armour save. In addition, it grants the wearer +1 to their Wound (W), Strength (S) and Toughness (T) characteristics, as well as the Relentless, Bulky (3) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 2\"."
                   }
                 ]
               },
@@ -54244,7 +54244,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               }
@@ -60829,7 +60829,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                        "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                       }
                     ]
                   }
@@ -61527,7 +61527,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
+                        "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2) and Slow and Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1\". It grants the Terminator Keyword. A model with the Character special rule wearing it also has the Veteran keyword. A model with the Character special rule wearing it also has the Veteran keyword."
                       }
                     ]
                   }
@@ -65194,7 +65194,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               },
@@ -65695,7 +65695,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               },
@@ -66882,7 +66882,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               }
@@ -68052,7 +68052,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules."
+                    "$text": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmish special rules."
                   }
                 ]
               }
@@ -92532,7 +92532,7 @@
               {
                 "name": "Benefits",
                 "typeId": "4308-8d48-d7e7-26e8",
-                "$text": "1 in every 2 units in your army may be from Codex - Imperial Guard as part of your primary detachment. Allied Imperial Guard units' in your Primary Detachment gain the Skirmisher special rule. You may select a second friendly Imperial Character in your army to be your Warlord. They generate a Warlord trait from a relevant codex. Both Warlords must be slain for your opponent to score Slay the Warlord."
+                "$text": "1 in every 2 units in your army may be from Codex - Imperial Guard as part of your primary detachment. Allied Imperial Guard units' in your Primary Detachment gain the Skirmish special rule. You may select a second friendly Imperial Character in your army to be your Warlord. They generate a Warlord trait from a relevant codex. Both Warlords must be slain for your opponent to score Slay the Warlord."
               },
               {
                 "name": "Restrictions",
@@ -93307,7 +93307,7 @@
         "name": "Allegiance: Raven Guard",
         "id": "b083-af28-97fb-0af0",
         "hidden": false,
-        "description": "All units with the Raven Guard Keyword gain the Allegiance: Raven Guard special rule. The Allegiance: Raven Guard special rule consists of the following rules:\n\n- The Tri-Fold Path of Shadow:\n    - Raven Guard units gain the Skirmisher special rule. Raven Guard units with the Bulky (X) special rule gain the Hammer of Wrath (x) special rule instead of the Skirmisher special rule. If they already have Hammer of Wrath (x), increase the value of X by 1 (this is included in Raven Guard specific units).\n    - Raven Guard Aircraft type units gain the benefit of Light Cover. If it is already benefiting from Light Cover, it gains the benefit of Heavy Cover instead.\n    - A Raven Guard army may field Incursors at Troops choices with the Support Squad special rule.\n- Flesh over Steel:\n    - A Raven Guard army must include more units with the Infantry type than the Vehicle or Walker type.\n    - Raven Guard Space Marine Captains may not purchase the Chapter Master upgrade.\n    - Your army must include at least 1 unit with the Infiltrate special rule."
+        "description": "All units with the Raven Guard Keyword gain the Allegiance: Raven Guard special rule. The Allegiance: Raven Guard special rule consists of the following rules:\n\n- The Tri-Fold Path of Shadow:\n    - Raven Guard units gain the Skirmish special rule. Raven Guard units with the Bulky (X) special rule gain the Hammer of Wrath (x) special rule instead of the Skirmish special rule. If they already have Hammer of Wrath (x), increase the value of X by 1 (this is included in Raven Guard specific units).\n    - Raven Guard Aircraft type units gain the benefit of Light Cover. If it is already benefiting from Light Cover, it gains the benefit of Heavy Cover instead.\n    - A Raven Guard army may field Incursors at Troops choices with the Support Squad special rule.\n- Flesh over Steel:\n    - A Raven Guard army must include more units with the Infantry type than the Vehicle or Walker type.\n    - Raven Guard Space Marine Captains may not purchase the Chapter Master upgrade.\n    - Your army must include at least 1 unit with the Infiltrate special rule."
       },
       {
         "name": "Transport (Dark Wing Storm Eagle Gunship)",

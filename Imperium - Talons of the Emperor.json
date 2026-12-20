@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Imperium - Talons of the Emperor",
     "id": "cfce-4ce9-c055-d12d",
-    "revision": 24,
+    "revision": 25,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -1707,7 +1707,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 3+ Invulnerable save. The Wearer gains the Relentless, Slow & Purposeful, Bulky (3), and Deep Strike special rules."
+                    "$text": "An ancient heavier pattern of Terminator Armour rarely used. It provides a 2+ Armour save and a 3+ Invulnerable save. The Wearer gains the Relentless, Slow and Purposeful, Bulky (3), and Deep Strike special rules."
                   }
                 ]
               },

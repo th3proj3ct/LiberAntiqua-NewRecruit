@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Chaos - Renegades and Heretics",
     "id": "cbf0-38ef-ff80-e1ff",
-    "revision": 24,
+    "revision": 25,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -11992,7 +11992,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poison (x) special rule."
+                        "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poisoned (x) special rule."
                       }
                     ]
                   }
@@ -13829,7 +13829,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poison (x) special rule."
+                        "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poisoned (x) special rule."
                       }
                     ]
                   }
@@ -17463,7 +17463,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poison (x) special rule."
+                        "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poisoned (x) special rule."
                       }
                     ]
                   }
@@ -19209,7 +19209,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poison (x) special rule."
+                        "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poisoned (x) special rule."
                       }
                     ]
                   }
@@ -20969,7 +20969,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poison (x) special rule."
+                        "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poisoned (x) special rule."
                       }
                     ]
                   }
@@ -22690,7 +22690,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poison (x) special rule."
+                        "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poisoned (x) special rule."
                       }
                     ]
                   }
@@ -46737,7 +46737,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poison (x) special rule."
+                    "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poisoned (x) special rule."
                   }
                 ]
               }
@@ -47476,7 +47476,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poison (x) special rule."
+                    "$text": "A model equipped with this wargear may re-roll Armor save rolls against weapons with the Poisoned (x) special rule."
                   }
                 ]
               }
@@ -66149,7 +66149,7 @@
                   {
                     "name": "Effect",
                     "typeId": "ddff-f6f9-46a6-2cf2",
-                    "$text": "When this power is cast, the Psyker and any attached unit gain the Poison (4+) special rule on all Melee weapons they are equipped with until the start of your next Shooting Phase. If an effected model is equipped with a Melee type weapon with the Poison (x) special rule, it becomes Poison (2+) instead."
+                    "$text": "When this power is cast, the Psyker and any attached unit gain the Poisoned (4+) special rule on all Melee weapons they are equipped with until the start of your next Shooting Phase. If an effected model is equipped with a Melee type weapon with the Poisoned (x) special rule, it becomes Poisoned (2+) instead."
                   }
                 ]
               }
@@ -67497,7 +67497,7 @@
         "name": "Poison Weapons",
         "id": "fec6-8fbd-5027-bb83",
         "hidden": false,
-        "description": "All melee type weapons the unit is equipped with gains the Poison (4+) special rule."
+        "description": "All melee type weapons the unit is equipped with gains the Poisoned (4+) special rule."
       },
       {
         "name": "Blasphemous Oracle",
@@ -67677,7 +67677,7 @@
         "name": "Infectious",
         "id": "6618-64e7-fca7-718b",
         "hidden": false,
-        "description": "All Melee weapons this unit is equipped with gain the Poison (4+) special rule."
+        "description": "All Melee weapons this unit is equipped with gain the Poisoned (4+) special rule."
       },
       {
         "name": "Mindless",
@@ -67755,7 +67755,7 @@
         "name": "Plague Furnace",
         "id": "a2a4-b529-08cb-db2e",
         "hidden": false,
-        "description": "At the start of the Combat Phase, all enemy units within 3\" of this unit take D3+3 automatic hits. These hits are resolved at Strength 1, AP- with the Poison (4+) special rule. Saves may be taken as normal."
+        "description": "At the start of the Combat Phase, all enemy units within 3\" of this unit take D3+3 automatic hits. These hits are resolved at Strength 1, AP- with the Poisoned (4+) special rule. Saves may be taken as normal."
       },
       {
         "name": "Flank Speed",

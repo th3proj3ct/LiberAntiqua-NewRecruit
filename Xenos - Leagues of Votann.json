@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Leagues of Votann",
     "id": "9e35-0791-f7cd-f033",
-    "revision": 16,
+    "revision": 17,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -1141,7 +1141,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "Instead of Setting to 8.1.1 - Overwatch, this unit may set to Scanning Sweep. When this unit sets to do a Scanning Sweep, you may select a single friendly Leagues of Votann unit within 6\". That unit gains +1 to its Ballistic Skill (BS) Characteristic until the end of the phase. A unit may set to this Reaction even if it has the Slow & Purposeful special rule."
+                    "$text": "Instead of Setting to 8.1.1 - Overwatch, this unit may set to Scanning Sweep. When this unit sets to do a Scanning Sweep, you may select a single friendly Leagues of Votann unit within 6\". That unit gains +1 to its Ballistic Skill (BS) Characteristic until the end of the phase. A unit may set to this Reaction even if it has the Slow and Purposeful special rule."
                   }
                 ]
               },
@@ -1938,7 +1938,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A large reinforced powered frame. This confers a 3+ Armour save. A model equipped with this wargear gains the Bulky (3), Relentless and Slow & Purposeful special rules. A model with this wargear gains +1 to its Toughness (T) and Wounds (W) characteristic."
+                    "$text": "A large reinforced powered frame. This confers a 3+ Armour save. A model equipped with this wargear gains the Bulky (3), Relentless and Slow and Purposeful special rules. A model with this wargear gains +1 to its Toughness (T) and Wounds (W) characteristic."
                   }
                 ]
               },
@@ -13716,7 +13716,7 @@
         "name": "Appraising Glare (Kâhl)",
         "id": "52ff-e587-9d7d-83d5",
         "hidden": false,
-        "description": "Instead of Setting to 8.1.1 - Overwatch, this unit may set to appraise. When this unit sets to Appraise, place 1 Grudge Token on an enemy unit that is visible to this unit. A unit may set to this Reaction even if it has the Slow & Purposeful special rule."
+        "description": "Instead of Setting to 8.1.1 - Overwatch, this unit may set to appraise. When this unit sets to Appraise, place 1 Grudge Token on an enemy unit that is visible to this unit. A unit may set to this Reaction even if it has the Slow and Purposeful special rule."
       },
       {
         "name": "High Kâhl",
@@ -13728,13 +13728,13 @@
         "name": "Greater Thurian League",
         "id": "d9d5-32d8-0b0e-bc9d",
         "hidden": false,
-        "description": "All Votann units change their [League] keyword to Greater Thurian. All units with the Greater Thurian Keyword gain the Allegiance: Greater Thurian special rule. The Allegiance: Greater Thurian special rule consists of the following rules:\n\n- Ruthless Efficiency: Greater Thurian units always count as controlling an objective regardless of how many models are contesting the objective.\n- Grim & Methodical: Greater Thurian units in your army have the Slow & Purposeful special rule."
+        "description": "All Votann units change their [League] keyword to Greater Thurian. All units with the Greater Thurian Keyword gain the Allegiance: Greater Thurian special rule. The Allegiance: Greater Thurian special rule consists of the following rules:\n\n- Ruthless Efficiency: Greater Thurian units always count as controlling an objective regardless of how many models are contesting the objective.\n- Grim & Methodical: Greater Thurian units in your army have the Slow and Purposeful special rule."
       },
       {
         "name": "Appraising Glare (Kâhl Uthar the Destined)",
         "id": "772e-4278-776f-a493",
         "hidden": false,
-        "description": "Instead of Setting to 8.1.1 - Overwatch, this unit may set to appraise. When this unit sets to Appraise, place 2 Grudge Tokens on two different enemy units that are visible to this unit. A unit may set to this Reaction even if it has the Slow & Purposeful special rule."
+        "description": "Instead of Setting to 8.1.1 - Overwatch, this unit may set to appraise. When this unit sets to Appraise, place 2 Grudge Tokens on two different enemy units that are visible to this unit. A unit may set to this Reaction even if it has the Slow and Purposeful special rule."
       },
       {
         "name": "Transport (Kapricus Carrier)",
@@ -13752,7 +13752,7 @@
         "name": "Master of Strategy",
         "id": "b4d3-723d-25d7-0399",
         "hidden": false,
-        "description": "During Deployment, select one of the following effects for this unit and any attached unit to gain:\n\n- The units gain the Outflank special rule.\n- The units gain the Tank Hunter special rule.\n- The units gain the Scout special rule.\n- The units gain the Monster Hunter special rule.\n- The units gain the Skirmisher special rule."
+        "description": "During Deployment, select one of the following effects for this unit and any attached unit to gain:\n\n- The units gain the Outflank special rule.\n- The units gain the Tank Hunter special rule.\n- The units gain the Scout special rule.\n- The units gain the Monster Hunter special rule.\n- The units gain the Skirmish special rule."
       },
       {
         "name": "Transport (Sagutar ATV)",

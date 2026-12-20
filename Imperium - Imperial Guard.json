@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Imperium - Imperial Guard",
     "id": "7ed0-cc87-c396-3f41",
-    "revision": 24,
+    "revision": 25,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -1330,7 +1330,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear may re-roll save rolls (Armour only) against wounds caused by weapons with the Poison (x) special rule."
+                    "$text": "A model with this wargear may re-roll save rolls (Armour only) against wounds caused by weapons with the Poisoned (x) special rule."
                   }
                 ]
               }
@@ -1828,7 +1828,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear may re-roll save rolls (Armour only) against wounds caused by weapons with the Poison (x) special rule."
+                    "$text": "A model with this wargear may re-roll save rolls (Armour only) against wounds caused by weapons with the Poisoned (x) special rule."
                   }
                 ]
               }
@@ -32161,7 +32161,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A unit with this upgrade gains the Poison (2+) special rule on all equipped Shotguns."
+                        "$text": "A unit with this upgrade gains the Poisoned (2+) special rule on all equipped Shotguns."
                       }
                     ]
                   }
@@ -32708,7 +32708,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A unit with this upgrade gains the Poison (2+) special rule on all equipped Shotguns."
+                        "$text": "A unit with this upgrade gains the Poisoned (2+) special rule on all equipped Shotguns."
                       }
                     ]
                   }
@@ -35471,7 +35471,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear may re-roll save rolls (Armour only) against wounds caused by weapons with the Poison (x) special rule."
+                    "$text": "A model with this wargear may re-roll save rolls (Armour only) against wounds caused by weapons with the Poisoned (x) special rule."
                   }
                 ]
               }
@@ -35927,7 +35927,7 @@
                   {
                     "name": "Description",
                     "typeId": "0848-2579-01a2-b0e3",
-                    "$text": "A model with this wargear may re-roll save rolls (Armour only) against wounds caused by weapons with the Poison (x) special rule."
+                    "$text": "A model with this wargear may re-roll save rolls (Armour only) against wounds caused by weapons with the Poisoned (x) special rule."
                   }
                 ]
               }
@@ -76395,7 +76395,7 @@
         "name": "Tanith First & Only",
         "id": "9f4c-4a25-42a4-245d",
         "hidden": false,
-        "description": "All Imperial Guard units in your army replace the [Regiment] keyword with the Tanith First & Only keyword. Units with the Tanith First & Only keyword in your army gain the following special rules:\n\n- Light Infantry Tactics: All Tanith First & Only Infantry and Walker units gain the Skirmisher special rule.\n- Preferred Doctrine: If your army is not using the Infantry Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War. You may not take the Tempestus Drop Force Rite of War."
+        "description": "All Imperial Guard units in your army replace the [Regiment] keyword with the Tanith First & Only keyword. Units with the Tanith First & Only keyword in your army gain the following special rules:\n\n- Light Infantry Tactics: All Tanith First & Only Infantry and Walker units gain the Skirmish special rule.\n- Preferred Doctrine: If your army is not using the Infantry Company Rite of War (See Rites of War section) you do not gain the first listed benefit under the Rite of War. You may not take the Tempestus Drop Force Rite of War."
       },
       {
         "name": "Execution",
@@ -76683,7 +76683,7 @@
         "name": "Veteran Training",
         "id": "ac9c-1bb7-3ca9-439d",
         "hidden": false,
-        "description": "A unit with this special rule may issue Orders (see Combat Orders) to itself even if it does not have a Sergeant model.\n\nIn addition, when mustering your army, each Veteran Squad in your army must select one of the following Veteran Skills:\n\n- Marksmen: A unit with this Veteran Skill gains the Precision Hits & Rending (6+) special rule on all Las Guns they are equipped with.\n- Grenadiers: All models in a unit with this Veteran Skill gains the Krak Grenade wargear and exchanges their Flak Armour for Carapace Armour.\n- Sappers: All models in a unit with this Veteran Skill gain the Melta Bomb wargear. The unit gains the Infiltrate and Siege Attacker special rules.\n- Survivalists: All models in a unit with this Veteran Skill gain the Move Through Cover, Skirmisher and Feel No Pain (6+) special rules."
+        "description": "A unit with this special rule may issue Orders (see Combat Orders) to itself even if it does not have a Sergeant model.\n\nIn addition, when mustering your army, each Veteran Squad in your army must select one of the following Veteran Skills:\n\n- Marksmen: A unit with this Veteran Skill gains the Precision Hits & Rending (6+) special rule on all Las Guns they are equipped with.\n- Grenadiers: All models in a unit with this Veteran Skill gains the Krak Grenade wargear and exchanges their Flak Armour for Carapace Armour.\n- Sappers: All models in a unit with this Veteran Skill gain the Melta Bomb wargear. The unit gains the Infiltrate and Siege Attacker special rules.\n- Survivalists: All models in a unit with this Veteran Skill gain the Move Through Cover, Skirmish and Feel No Pain (6+) special rules."
       },
       {
         "name": "Combat Orders",

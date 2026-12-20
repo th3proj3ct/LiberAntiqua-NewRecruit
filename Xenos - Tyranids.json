@@ -2,7 +2,7 @@
   "catalogue": {
     "name": "Xenos - Tyranids",
     "id": "9269-86be-2894-7432",
-    "revision": 36,
+    "revision": 37,
     "battleScribeVersion": 2.03,
     "gameSystemId": "sys-whf0-0000-0000-0002",
     "gameSystemRevision": 45,
@@ -2089,7 +2089,7 @@
                       {
                         "name": "Description",
                         "typeId": "0848-2579-01a2-b0e3",
-                        "$text": "A model with this wargear gains +1 to its Ballistic Skill (BS) characteristic and the Firing Protocol (All) special rule."
+                        "$text": "A model with this wargear gains +1 to its Ballistic Skill (BS) characteristic and the Firing Protocols (All) special rule."
                       }
                     ]
                   }
@@ -28834,7 +28834,7 @@
                       {
                         "name": "Description",
                         "typeId": "e0c0-c7dd-5450-7050",
-                        "$text": "All units with this Adaptation gain the Poison (4+) special rule on all weapons they are equipped with. If the unit already has the Poison (x) special rule this is increased by 1 to a max of Poison (3+)."
+                        "$text": "All units with this Adaptation gain the Poisoned (4+) special rule on all weapons they are equipped with. If the unit already has the Poisoned (x) special rule this is increased by 1 to a max of Poisoned (3+)."
                       }
                     ]
                   }
@@ -30080,7 +30080,7 @@
         "name": "Felltalon Strain",
         "id": "8154-5005-51d5-b392",
         "hidden": false,
-        "description": "A model upgraded to a Felltaln Strain gains the Poison (4+) special rule on all equipped Melee weapons."
+        "description": "A model upgraded to a Felltaln Strain gains the Poisoned (4+) special rule on all equipped Melee weapons."
       },
       {
         "name": "Tremorscythe Strain",
